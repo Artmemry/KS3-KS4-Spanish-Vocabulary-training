@@ -78,7 +78,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.9",
      "t": "birthdays / age (others)",
-     "n": 3
+     "n": 20
     },
     {
      "l": "Y7U1.10",
@@ -339,7 +339,7 @@ window.BBA_INDEX = {
     {
      "l": "Y8U4.15",
      "t": "Numbers",
-     "n": 5
+     "n": 23
     },
     {
      "l": "Y8U4.16",
@@ -888,7 +888,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.17",
      "t": "1.1 · Role Play: at the cinema / theatre / Actuación: al cine / al teatro",
-     "n": 5
+     "n": 25
     },
     {
      "l": "Y10U1.18",
@@ -990,7 +990,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.18",
      "t": "Common vocabulary & revision (Family, friends, relationships)",
-     "n": 3
+     "n": 20
     }
    ]
   },
@@ -1283,7 +1283,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.7",
      "t": "6.1 · Shopping — What have you bought recently? ¿Qué compraste recientemente?",
-     "n": 5
+     "n": 20
     },
     {
      "l": "Y11U6.8",
@@ -1313,12 +1313,12 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.13",
      "t": "6.1 · Places in Town — What have you done recently in town? ¿Qué hiciste recientemente en tu ciudad?",
-     "n": 4
+     "n": 19
     },
     {
      "l": "Y11U6.14",
      "t": "6.1 · Shopping — Role Play – in the market. Actuación: en el mercado.",
-     "n": 4
+     "n": 15
     },
     {
      "l": "Y11U6.15",
@@ -1333,12 +1333,12 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.17",
      "t": "6.1 · Places in Town — What is there for tourists in your town? ¿Qué hay para los turistas en tu ciudad?",
-     "n": 4
+     "n": 20
     },
     {
      "l": "Y11U6.18",
      "t": "6.1 · The Natural World/Environment — What are the biggest problems globally? ¿Cuáles son los problemas más grandes a nivel mundial?",
-     "n": 4
+     "n": 13
     },
     {
      "l": "Y11U6.19",
