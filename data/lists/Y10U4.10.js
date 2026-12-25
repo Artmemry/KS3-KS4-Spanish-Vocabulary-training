@@ -13,6 +13,5 @@ BBA.list("Y10U4.10", [
   ["mediodía", "midday"],
   ["segundo", "second"],
   ["minuto", "minute"],
-  ["clases", "lessons"],
-  ["las clases", "lessons;class rooms"]
+  ["clases;las clases", "lessons;class rooms"]
 ]);

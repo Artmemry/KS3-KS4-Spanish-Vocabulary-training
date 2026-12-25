@@ -5,8 +5,6 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.5", [
-  ["La Tomatina", "La Tomatina"],
-  ["Las Fallas", "Las Fallas"],
   ["Nochevieja", "New Year's Eve"],
   ["era", "he was;I was;she was;it was;you were"],
   ["alojamos", "we rent;we rented"],
@@ -34,5 +32,7 @@ BBA.list("Y11UX.5", [
   ["robar", "to steal;to rob"],
   ["He perdido", "I have lost"],
   ["me han robado", "They have stolen my"],
-  ["la casa", "the house"]
+  ["la casa", "the house"],
+  ["ir", "to go"],
+  ["descansar", "to rest;to relax"]
 ]);

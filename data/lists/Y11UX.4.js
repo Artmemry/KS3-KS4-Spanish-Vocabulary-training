@@ -5,11 +5,9 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.4", [
-  ["el signo", "the sign"],
   ["el cuadro", "the painting;the picture"],
   ["la exposición", "the exhibition"],
   ["el peso", "the peso;the weight"],
-  ["Spanish", "English"],
   ["di", "I gave"],
   ["traje", "I brought"],
   ["tuve que", "I had to"],
@@ -18,8 +16,8 @@ BBA.list("Y11UX.4", [
   ["he estado", "I have been"],
   ["inolvidable", "unforgettable"],
   ["pasamos", "we spend;we spent"],
-  ["la Tomatina", "the Tomatina"],
-  ["las Fallas", "the Fallas"],
+  ["La Tomatina", "La Tomatina"],
+  ["Las Fallas", "Las Fallas"],
   ["la Nochevieja", "the New Year's Eve"],
   ["el desfile", "the parade"],
   ["fue extraordinario", "it was extraordinary"],

@@ -9,5 +9,15 @@ BBA.list("Y10U2.12", [
   ["el ordenador", "computer"],
   ["cómodo", "comfortable"],
   ["el vuestro", "yours"],
-  ["incómodo", "uncomfortable"]
+  ["incómodo", "uncomfortable"],
+  ["la cama;una cama", "bed"],
+  ["la mesa;una mesa", "table"],
+  ["la puerta;una puerta", "door"],
+  ["la silla;una silla", "chair"],
+  ["compartir", "to share"],
+  ["propio;propia", "own"],
+  ["el mío;la mía;los míos;las mías", "mine"],
+  ["el tuyo;la tuya;los tuyos;las tuyas", "yours (one person);yours"],
+  ["el suyo;la suya;los suyos;las suyas", "his;hers;theirs"],
+  ["el nuestro;la nuestra;los nuestros;las nuestras", "ours"]
 ]);

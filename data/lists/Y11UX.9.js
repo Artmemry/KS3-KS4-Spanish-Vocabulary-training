@@ -5,10 +5,6 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.9", [
-  ["busqué", "I looked for"],
-  ["buscamos", "we looked for"],
-  ["encontré", "I found"],
-  ["pagué", "I paid"],
   ["pagamos", "we paid"],
   ["elegí", "I chose"],
   ["cerrado", "closed"],
@@ -22,7 +18,6 @@ BBA.list("Y11UX.9", [
   ["necesitamos", "we need"],
   ["busco", "I am looking for"],
   ["busca", "he is looking for;she is looking for"],
-  ["buscamos", "we are looking for"],
   ["quiere", "he wants;she wants;you want polite?"],
   ["necesita", "he needs;she needs"],
   ["el este", "the east"],
@@ -34,5 +29,10 @@ BBA.list("Y11UX.9", [
   ["sobrevivir", "to survive;survive"],
   ["nos gustaría", "we would like"],
   ["yo estaría", "I would be"],
-  ["nosotros estaríamos", "we would be"]
+  ["nosotros estaríamos", "we would be"],
+  ["yo preferiría", "I would prefer"],
+  ["yo elegiría", "I would choose"],
+  ["¿Dónde te gustaría vivir?", "Where would you like to live?"],
+  ["¿Por qué elegirías...?", "Why would you choose...?"],
+  ["Sueño con...", "I dream of..."]
 ]);

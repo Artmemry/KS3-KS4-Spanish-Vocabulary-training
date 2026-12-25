@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.2", [
   ["buen", "good"],
-  ["el teatro", "theater"],
+  ["el teatro", "theatre"],
   ["español", "Spanish"],
   ["es bueno para bailar", "it's good for dancing"],
   ["bueno", "good"],
@@ -19,7 +19,7 @@ BBA.list("Y10U4.2", [
   ["estás", "you are"],
   ["el idioma", "language"],
   ["el profesor", "teacher"],
-  ["profesora", "teacher"],
+  ["profesora;la profesora", "teacher"],
   ["esa", "that"],
   ["ese", "that"],
   ["esos", "those"],
@@ -34,7 +34,6 @@ BBA.list("Y10U4.2", [
   ["genial", "great"],
   ["preferido", "favourite"],
   ["prestas", "you lend"],
-  ["la profesora", "teacher"],
   ["estaría permitido", "it would be allowed"],
   ["estaría prohibido", "it would be forbidden"],
   ["los profesores", "teachers"]

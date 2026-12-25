@@ -5,14 +5,13 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.13", [
-  ["hacer", "to do;to make"],
+  ["hacer", "to do;to make;do;doing;make;making"],
   ["mañana", "morning;tomorrow"],
   ["montar", "to ride;ride;riding"],
   ["deber", "to have to;must"],
-  ["querer", "to be able to;can"],
-  ["poder", "to want;to love"],
+  ["querer", "to want;to love"],
+  ["poder", "to be able to;can"],
   ["claro", "of course"],
-  ["mañana", "tomorrow"],
   ["me da igual", "I don't mind;I'm not bothered"],
   ["conmigo", "with me"],
   ["contigo", "with you"],

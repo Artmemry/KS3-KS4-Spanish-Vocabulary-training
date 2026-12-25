@@ -15,5 +15,6 @@ BBA.list("Y7U2.13", [
   ["Los fines de semana, me encanta ir al centro comercial", "At weekends, I love to go to the shopping centre"],
   ["Vamos al centro comercial en tren porque no es caro", "We go to the shopping centre by train because it is not expensive"],
   ["Me gusta jugar en el parque con mi hermano pequeño también", "I like to play in the park with my little brother too"],
-  ["me encanta comer con mi familia porque es muy divertido", "I love to eat with my family because it is very fun"]
+  ["me encanta comer con mi familia porque es muy divertido", "I love to eat with my family because it is very fun"],
+  ["el fin de semana", "the weekend"]
 ]);

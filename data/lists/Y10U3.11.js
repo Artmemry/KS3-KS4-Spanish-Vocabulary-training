@@ -12,7 +12,7 @@ BBA.list("Y10U3.11", [
   ["quemar (se)", "to burn oneself"],
   ["romper (se)", "break (to)"],
   ["roto", "broken"],
-  ["cansado", "tired, tiring"],
-  ["enfermo", "ill, sick"],
+  ["cansado", "tired;tiring"],
+  ["enfermo", "ill;sick"],
   ["ayer", "yesterday"]
 ]);

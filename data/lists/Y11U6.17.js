@@ -5,11 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.17", [
-  ["el monumento", "the monument"],
-  ["la plaza", "the square"],
-  ["el museo", "the museum"],
-  ["se puede", "you can;one can"],
-  ["la plaza", "square;place;vacancy"],
-  ["el museo", "museum"],
-  ["el monumento", "monument"]
+  ["el monumento", "the monument;monument"],
+  ["la plaza", "the square;square;place;vacancy;the plaza"],
+  ["el museo", "the museum;museum"],
+  ["se puede", "you can;one can"]
 ]);

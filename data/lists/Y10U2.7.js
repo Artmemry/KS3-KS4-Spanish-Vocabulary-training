@@ -5,9 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.7", [
-  ["el fin de semana", "weekend"],
+  ["el fin de semana", "weekend;the weekend"],
   ["antes de ir", "before going"],
-  ["el fin de semana", "the weekend;weekend"],
   ["noche", "night;evening"],
   ["exactamente", "exactly"],
   ["juntos", "together"],

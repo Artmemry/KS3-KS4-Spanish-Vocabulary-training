@@ -9,16 +9,11 @@ BBA.list("Y10U1.12", [
   ["peligroso", "dangerous"],
   ["actual", "current"],
   ["virtual", "virtual"],
-  ["los datos", "the data"],
-  ["el mundo", "the world"],
+  ["los datos", "the data;data"],
+  ["el mundo", "the world;world"],
   ["la publicación", "the post;publication"],
-  ["la seguridad", "the security"],
-  ["la contraseña", "the password"],
+  ["la seguridad", "the security;security"],
+  ["la contraseña", "the password;password"],
   ["publicar", "to publish"],
-  ["colgar", "to post;to hang;to publish"],
-  ["los datos", "data"],
-  ["el mundo", "world"],
-  ["la publicación", "publication"],
-  ["la seguridad", "security"],
-  ["la contraseña", "password"]
+  ["colgar", "to post;to hang;to publish"]
 ]);

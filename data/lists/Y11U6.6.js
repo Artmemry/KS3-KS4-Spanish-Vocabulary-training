@@ -6,15 +6,13 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.6", [
   ["urbano", "urban;city;town"],
-  ["el tráfico;un tráfico", "the traffic;the congestion"],
+  ["el tráfico;un tráfico;tráfico", "the traffic;the congestion;traffic"],
   ["nos encontramos con", "we met up with"],
-  ["el camino", "path;way;route"],
+  ["el camino;camino", "path;way;route;road"],
   ["encontramos", "we found"],
   ["económico;económica;económicos;económicas", "economical;cheap"],
-  ["tráfico", "traffic"],
   ["lento", "slow"],
   ["rápido;rápida;rápidos;rápidas", "fast;quick"],
-  ["camino", "road;way;path"],
   ["carretera", "road;highway"],
   ["contra", "against"],
   ["sentarse", "to sit down;to sit"],

@@ -6,18 +6,16 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U1.3", [
   ["bien", "well;good"],
-  ["peor", "worse;worst"],
+  ["peor;la peor", "worse;worst;the worst"],
   ["británico", "British"],
   ["clásico", "classical"],
   ["europeo", "European"],
   ["internacional", "international"],
   ["latino", "Latin"],
-  ["la peor", "the worst"],
-  ["todo", "all;everything"],
+  ["todo;toda", "all;everything;every"],
   ["general", "general"],
   ["el pop;la música pop", "pop;pop music"],
   ["el rock", "rock"],
-  ["todo", "everything"],
   ["se me da bien", "I am good at"],
   ["peores", "worst"],
   ["sería peor", "it would be worse"]

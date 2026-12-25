@@ -5,13 +5,12 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U1.14", [
-  ["el sonido", "sound"],
+  ["el sonido", "sound;the sound"],
   ["decepcionante", "disappointing"],
   ["el concierto", "concert"],
   ["el evento", "event"],
   ["la versión", "version"],
   ["fuimos", "we went;we were"],
   ["llegué", "I arrived"],
-  ["había", "there was;there were"],
-  ["el sonido", "the sound"]
+  ["había", "there was;there were"]
 ]);

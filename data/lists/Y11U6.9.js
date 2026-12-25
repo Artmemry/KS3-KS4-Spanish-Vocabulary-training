@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.9", [
-  ["mundial", "global;worldwide;world"],
+  ["mundial;mundiales", "global;worldwide;world"],
   ["la inundación;una inundación", "the flood;a flood"],
   ["la tierra;una tierra;el suelo;un suelo", "the earth;the land;the ground;the soil"],
   ["el riesgo;un riesgo;el peligro;un peligro", "the risk;a risk;the danger;a danger;the hazard;a hazard"],
@@ -21,7 +21,6 @@ BBA.list("Y11U6.9", [
   ["existir", "to exist;exist"],
   ["desaparecer", "to disappear"],
   ["merecer", "to deserve;to merit"],
-  ["mundial;mundiales", "world;worldwide;global"],
   ["anterior;anteriores", "previous;former"],
   ["entero;entera;enteros;enteras", "entire;whole"],
   ["la pérdida", "the loss"],

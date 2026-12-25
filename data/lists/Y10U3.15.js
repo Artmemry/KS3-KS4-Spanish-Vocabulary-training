@@ -10,8 +10,8 @@ BBA.list("Y10U3.15", [
   ["pequeño", "small;little;young"],
   ["salir", "to leave;to depart;to go out;leaving;departing;going out"],
   ["joven", "young person"],
-  ["Actualmente", "Currently"],
-  ["Hoy", "Today"],
-  ["Comer", "To eat"],
+  ["actualmente", "currently"],
+  ["hoy", "today"],
+  ["comer", "to eat"],
   ["era pequeño", "it was small"]
 ]);

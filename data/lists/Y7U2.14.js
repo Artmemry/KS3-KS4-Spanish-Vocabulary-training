@@ -6,8 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y7U2.14", [
   ["¿Qué se puede hacer en tu ciudad?", "What can you do in your city?"],
-  ["se puede", "you can"],
-  ["se puede", "one can"],
+  ["se puede", "you can;one can"],
   ["visitar museos", "to visit museums"],
   ["pasear por el parque", "to walk through the park"],
   ["comprar en las tiendas", "to shop in the shops"],

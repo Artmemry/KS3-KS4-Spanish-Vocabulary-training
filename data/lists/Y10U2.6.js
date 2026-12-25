@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.6", [
   ["discutir", "to argue;to discuss;argue;discuss"],
-  ["hablar", "to speak;speak"],
+  ["hablar", "to speak;speak;to talk"],
   ["respetar", "to respect;respect"],
   ["luchar", "to fight"],
   ["molestar", "to annoy"],

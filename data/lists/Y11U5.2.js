@@ -1,4 +1,4 @@
-/* Y11U5.2 — Lesson Title: What type of accommodation do you prefer and why? ¿Qué tipo de alojamiento prefieres y por qué?
+/* Y11U5.2 — What type of accommodation do you prefer and why? ¿Qué tipo de alojamiento prefieres y por qué?
    Year 11 · Unidad 5 — Los viajes y el turismo — travel and tourism
    One pair per line: ["Spanish", "English"]. Separate interchangeable
    forms with a semicolon — "el chico;un chico" / "the boy;a boy;boy".
@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U5.2", [
   ["el camping", "the campsite;the camping"],
-  ["el hotel", "the hotel"],
+  ["el hotel", "the hotel;hotel"],
   ["doble", "double"],
   ["individual", "single;individual"],
   ["privado", "private"],
@@ -14,6 +14,5 @@ BBA.list("Y11U5.2", [
   ["seguro;segura;seguros;seguras", "safe;sure"],
   ["el alojamiento", "the accommodation"],
   ["el apartamento", "the flat;the apartment"],
-  ["el hotel", "hotel"],
   ["¿Prefieres...?", "Do you prefer...?"]
 ]);

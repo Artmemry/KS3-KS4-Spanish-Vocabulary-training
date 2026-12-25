@@ -5,17 +5,15 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.19", [
-  ["apagar", "to turn off;to switch off;to shut down"],
+  ["apagar", "to turn off;to switch off;to shut down;to put out"],
   ["proteger;defender", "to protect;to defend;to safeguard"],
   ["el planeta;un planeta", "the planet;a planet"],
   ["reciclar", "to recycle"],
-  ["el reciclaje;un reciclaje", "the recycling;recycling"],
+  ["el reciclaje;un reciclaje;reciclaje", "the recycling;recycling"],
   ["inmediatamente", "immediately"],
   ["rápidamente", "quickly;rapidly"],
   ["protección", "protection"],
-  ["reciclaje", "recycling"],
-  ["solución", "solution"],
+  ["solución;la solución", "solution;the solution"],
   ["evitar", "to avoid"],
-  ["ahorrar", "to save money;to save up;energy;to conserve;to save"],
-  ["la solución", "the solution"]
+  ["ahorrar", "to save money;to save up;energy;to conserve;to save"]
 ]);

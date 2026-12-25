@@ -7,16 +7,15 @@
 BBA.list("Y10U4.11", [
   ["¡Buenas noches!", "Good evening!"],
   ["día", "day;daytime"],
-  ["tarde", "afternoon;evening"],
+  ["tarde", "afternoon;evening;late"],
   ["escolar", "school;school-related"],
   ["durar", "to last"],
   ["pronto", "soon"],
-  ["tarde", "late"],
   ["temprano", "early"],
   ["escuela", "school"],
   ["instituto", "high school"],
   ["comienzo", "start"],
-  ["colegio", "school"],
+  ["colegio;el colegio", "school"],
   ["lunes", "Monday"],
   ["martes", "Tuesday"],
   ["miércoles", "Wednesday"],
@@ -28,6 +27,5 @@ BBA.list("Y10U4.11", [
   ["sonar", "to ring"],
   ["horario", "timetable"],
   ["principio", "beginning"],
-  ["la escuela primaria", "primary school"],
-  ["el colegio", "school"]
+  ["la escuela primaria", "primary school"]
 ]);

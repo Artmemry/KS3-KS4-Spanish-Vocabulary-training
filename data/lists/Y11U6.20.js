@@ -18,7 +18,6 @@ BBA.list("Y11U6.20", [
   ["voy a explorar", "I am going to explore"],
   ["vamos a explorar", "we are going to explore"],
   ["vamos a viajar", "we are going to travel"],
-  ["la manifestación", "the demonstration;the protest"],
   ["aumentar", "to increase"],
   ["la década", "the decade"],
   ["el siglo", "the century"]

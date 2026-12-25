@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U1.8", [
   ["uso", "I use"],
-  ["hago", "I do not like;I make"],
+  ["hago", "I do not like;I make;I do"],
   ["social", "social"],
   ["electrónico", "electronic"],
   ["los medios", "the media"],
@@ -16,7 +16,6 @@ BBA.list("Y10U1.8", [
   ["el uso", "the use"],
   ["el aparato", "the device"],
   ["la búsqueda", "the search"],
-  ["hago", "I do"],
   ["cargar", "to upload"],
   ["chatear", "to chat;chat"],
   ["mandar", "to send"],

@@ -6,9 +6,9 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.3", [
   ["la letra", "lyrics"],
-  ["los deberes", "the homework"],
+  ["los deberes;deberes", "the homework;homework"],
   ["saber", "to know"],
-  ["alumno", "pupil"],
+  ["alumno;el alumno", "pupil"],
   ["alumna", "pupil"],
   ["señor", "Mr"],
   ["señora", "Mrs;lady;madam;ms"],
@@ -17,14 +17,10 @@ BBA.list("Y10U4.3", [
   ["repetir", "to repeat"],
   ["estudiante", "student"],
   ["bolígrafo", "pen"],
-  ["regla", "ruler"],
-  ["deberes", "homework"],
+  ["regla", "ruler;rule"],
   ["examen", "exam"],
   ["lista", "list"],
   ["palabra", "word"],
-  ["detalle", "detail"],
-  ["sentado", "sitting"],
-  ["el detalle", "detail"],
-  ["el alumno", "pupil"],
-  ["regla", "rule"]
+  ["detalle;el detalle", "detail"],
+  ["sentado", "sitting"]
 ]);

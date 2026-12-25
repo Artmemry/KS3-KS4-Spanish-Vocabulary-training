@@ -16,5 +16,6 @@ BBA.list("Y7U2.10", [
   ["caro", "expensive"],
   ["cara", "expensive"],
   ["favorito", "favourite"],
-  ["favorita", "favourite"]
+  ["favorita", "favourite"],
+  ["prefiero", "I prefer"]
 ]);

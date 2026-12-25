@@ -5,10 +5,6 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.8", [
-  ["el hospital", "hospital"],
-  ["la oficina", "office"],
-  ["el comercio", "trade;business (shop)"],
-  ["la provincia", "province"],
   ["el patio", "playground;courtyard"],
   ["la silla", "chair;seat"],
   ["la exposición", "exhibition;display"],
@@ -34,5 +30,9 @@ BBA.list("Y11UX.8", [
   ["nos gustó", "we liked"],
   ["gasté", "I spent money"],
   ["gastó", "he spent money;she spent money"],
-  ["gastamos", "we spent money"]
+  ["gastamos", "we spent money"],
+  ["busqué", "I looked for"],
+  ["buscamos", "we looked for;we are looking for"],
+  ["encontré", "I found"],
+  ["pagué", "I paid"]
 ]);

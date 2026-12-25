@@ -5,19 +5,18 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U5.1", [
-  ["argentino", "Argentinian"],
+  ["argentino;argentina;argentinos;argentinas", "Argentinian;Argentine"],
   ["chileno", "Chilean"],
   ["colombiano", "Colombian"],
   ["cubano", "Cuban"],
   ["mexicano", "Mexican"],
   ["peruano", "Peruvian"],
   ["América Latina", "Latin America"],
-  ["las Islas Canarias", "the Canary Islands"],
+  ["las Islas Canarias;Islas Canarias", "the Canary Islands;Canary Islands"],
   ["África", "Africa"],
   ["Asia", "Asia"],
   ["Bolivia", "Bolivia"],
   ["Ecuador", "Ecuador"],
   ["España", "Spain"],
-  ["Venezuela", "Venezuela"],
-  ["Islas Canarias", "Canary Islands"]
+  ["Venezuela", "Venezuela"]
 ]);

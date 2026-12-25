@@ -18,7 +18,5 @@ BBA.list("Y7U1.10", [
   ["el primo", "the cousin"],
   ["mi", "my"],
   ["tu", "your"],
-  ["su", "his"],
-  ["su", "her"],
-  ["su", "their"]
+  ["su", "his;her;their"]
 ]);

@@ -1,4 +1,4 @@
-/* Y11U5.12 — Lesson Title: Where are you going to go on holiday in the future? ¿Adónde vas a ir de vacaciones en el futuro?
+/* Y11U5.12 — Where are you going to go on holiday in the future? ¿Adónde vas a ir de vacaciones en el futuro?
    Year 11 · Unidad 5 — Los viajes y el turismo — travel and tourism
    One pair per line: ["Spanish", "English"]. Separate interchangeable
    forms with a semicolon — "el chico;un chico" / "the boy;a boy;boy".

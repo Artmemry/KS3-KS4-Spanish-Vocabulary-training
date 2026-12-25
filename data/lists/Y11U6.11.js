@@ -5,13 +5,11 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.11", [
-  ["una falta de;falta de", "a lack of;lack of"],
-  ["la falta de", "the lack of;the shortage of"],
+  ["una falta de;falta de;la falta de", "a lack of;lack of;the lack of;the shortage of"],
   ["algún;alguno;alguna", "some;any"],
   ["algunos;algunas", "some;any"],
   ["ningún;ninguno;ninguna", "no;none;not any"],
   ["por todas partes", "everywhere"],
-  ["mejoraría", "I would improve"],
-  ["mejoraría", "he would improve;she would improve"],
+  ["mejoraría", "I would improve;he would improve;she would improve"],
   ["mejoraríamos", "we would improve"]
 ]);

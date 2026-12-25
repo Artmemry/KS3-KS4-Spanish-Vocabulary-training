@@ -8,7 +8,7 @@ BBA.list("Y10U2.4", [
   ["representar", "to represent"],
   ["además", "also;besides;as well"],
   ["así", "like this;like that"],
-  ["desde", "from, since"],
+  ["desde", "from;since"],
   ["conocer", "to know;know"],
   ["desde hace", "for"],
   ["desde hace un año", "for a year;for one year"]

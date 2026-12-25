@@ -11,7 +11,7 @@ BBA.list("Y10U1.7", [
   ["la cadena", "channel"],
   ["la cámara", "camera"],
   ["el canal", "channel"],
-  ["la crítica", "critic"],
+  ["la crítica", "critic;criticism"],
   ["el delito", "crime"],
   ["el modelo", "model"],
   ["el personaje", "character"],
@@ -19,6 +19,5 @@ BBA.list("Y10U1.7", [
   ["la violencia", "violence"],
   ["actuar", "to act"],
   ["veo", "I see;i watch"],
-  ["la crítica", "criticism"],
   ["la veo", "I see her"]
 ]);

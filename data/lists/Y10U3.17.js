@@ -5,7 +5,18 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.17", [
-  ["Agrio", "Sour"],
-  ["Típico", "Typical"],
-  ["Vegetariano", "Vegetarian"]
+  ["agrio", "sour"],
+  ["típico", "typical"],
+  ["vegetariano", "vegetarian"],
+  ["la bebida;una bebida", "drink"],
+  ["la comida;una comida", "food;meal;lunch"],
+  ["el desayuno;un desayuno", "breakfast"],
+  ["el almuerzo;un almuerzo", "lunch;mid-morning snack"],
+  ["la merienda;una merienda", "afternoon snack;snack;tea"],
+  ["el postre;un postre", "dessert;pudding"],
+  ["rico;rica", "delicious;tasty;rich"],
+  ["vegano;vegana", "vegan"],
+  ["auténtico;auténtica", "authentic;real"],
+  ["fresco;fresca", "fresh;cool"],
+  ["el plato;un plato", "dish;plate;course"]
 ]);

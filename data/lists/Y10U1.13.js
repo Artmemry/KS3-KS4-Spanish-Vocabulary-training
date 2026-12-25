@@ -5,9 +5,9 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U1.13", [
-  ["favorito", "favorite"],
+  ["favorito;el favorito", "favourite"],
   ["la pasión", "passion"],
-  ["la película", "film"],
+  ["la película", "film;the film"],
   ["la acción", "action"],
   ["la aventura", "adventure"],
   ["la cultura", "culture"],
@@ -18,15 +18,12 @@ BBA.list("Y10U1.13", [
   ["sonreír", "to smile"],
   ["dar miedo", "to be scary"],
   ["da miedo", "it's scary"],
-  ["el cine", "cinema"],
+  ["el cine", "cinema;the cinema"],
   ["me hace llorar", "it makes me cry"],
-  ["la película", "the movie;the film"],
-  ["el cine", "the cinema"],
   ["de acción", "action"],
   ["de aventura", "adventure"],
-  ["de terror", "terror"],
+  ["de terror", "horror;horror (film)"],
   ["me hacen llorar", "they make me cry"],
   ["me hacen sonreír", "they make me smile"],
-  ["me dan miedo", "they scare me"],
-  ["el favorito", "favorite"]
+  ["me dan miedo", "they scare me"]
 ]);

@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.5", [
-  ["bajo", "I download"],
+  ["bajo", "I download;short;low"],
   ["tengo miedo", "I'm scared"],
   ["llamarse", "to be called"],
   ["tengo", "I have"],
@@ -16,7 +16,6 @@ BBA.list("Y10U2.5", [
   ["corto", "short;brief"],
   ["mediano", "medium-sized"],
   ["alto", "tall;high;loud"],
-  ["bajo", "short;low"],
   ["aspecto", "aspect;appearance"],
   ["tengo malas notas", "I get bad grades"]
 ]);

@@ -7,7 +7,7 @@
 BBA.list("Y10U1.15", [
   ["el comentario", "the comment"],
   ["el sitio", "the site"],
-  ["el riesgo", "the risk"],
+  ["el riesgo", "the risk;risk"],
   ["casi", "almost"],
   ["falso", "FALSE"],
   ["verdadero", "TRUE"],
@@ -17,6 +17,5 @@ BBA.list("Y10U1.15", [
   ["el debate", "the debate"],
   ["comparar", "to compare;compare"],
   ["las redes sociales", "the social networks"],
-  ["nuevo", "new"],
-  ["el riesgo", "risk"]
+  ["nuevo", "new"]
 ]);

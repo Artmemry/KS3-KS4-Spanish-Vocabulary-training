@@ -18,13 +18,11 @@ BBA.list("Y11U6.8", [
   ["buscar", "to look for;to search"],
   ["cruzar", "to cross"],
   ["situar;situarse", "to place;to be located"],
-  ["la esquina", "the corner"],
-  ["el kilómetro", "the kilometre"],
+  ["la esquina", "the corner;corner"],
+  ["el kilómetro", "the kilometre;kilometre"],
   ["el sentido", "the sense;the direction"],
-  ["atravesar", "to cross;to go through"],
+  ["atravesar", "to cross;to go through;cross;crossing"],
   ["cercano", "close;closely-related;nearby"],
-  ["el kilómetro", "kilometer"],
-  ["la esquina", "corner"],
   ["yo buscaría;buscaría", "I would look for;I would try"],
   ["nosotros buscaríamos", "we would look for"]
 ]);

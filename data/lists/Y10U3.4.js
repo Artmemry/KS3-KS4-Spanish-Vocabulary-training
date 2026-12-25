@@ -12,7 +12,7 @@ BBA.list("Y10U3.4", [
   ["de vez en cuando", "from time to time"],
   ["actividad", "activity"],
   ["capitán", "captain"],
-  ["club", "club;society"],
+  ["club;el club", "club;society"],
   ["competición", "competition;contest"],
   ["equipo", "team;equipment"],
   ["partido", "match;political party"],
@@ -21,6 +21,5 @@ BBA.list("Y10U3.4", [
   ["ganar", "to win;to earn;winning;earning"],
   ["participar", "to participate;participating"],
   ["pasar", "to spend time;spending time;to pass by;passing by;to happen;happening"],
-  ["soler", "to usually do;to tend to do"],
-  ["el club", "club"]
+  ["soler", "to usually do;to tend to do"]
 ]);

@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.17", [
-  ["son", "is;are"],
+  ["son", "is;are;they are"],
   ["parecer", "to seem"],
   ["parecerse a", "to resemble"],
   ["grande", "big;great"],
@@ -18,9 +18,9 @@ BBA.list("Y10U2.17", [
   ["mujer", "woman;wife"],
   ["niño", "child;young boy"],
   ["niña", "child;young girl"],
-  ["son", "they are"],
   ["tan grande como", "as tall as"],
   ["describir", "to describe;describe"],
   ["era grande", "it was big"],
-  ["era moderno", "it was modern"]
+  ["era moderno", "it was modern"],
+  ["es;son", "is;are"]
 ]);

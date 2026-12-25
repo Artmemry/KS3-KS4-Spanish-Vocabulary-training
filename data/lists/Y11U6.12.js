@@ -17,7 +17,6 @@ BBA.list("Y11U6.12", [
   ["rebajas", "sales;reductions"],
   ["vidrio", "glass"],
   ["atender", "to serve;to attend to"],
-  ["quisiera", "I would like"],
-  ["quisiéramos", "we would like"],
-  ["quisiera", "he would like;she would like"]
+  ["quisiera", "I would like;he would like;she would like"],
+  ["quisiéramos", "we would like"]
 ]);

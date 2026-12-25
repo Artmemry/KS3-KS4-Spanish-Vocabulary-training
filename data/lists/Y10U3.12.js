@@ -5,9 +5,9 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.12", [
-  ["acuerdo", "agreement, in agreement"],
-  ["hot, calor", "heat, warmth"],
-  ["dolor", "pain, ache"],
+  ["acuerdo", "agreement;in agreement"],
+  ["el calor", "heat;warmth"],
+  ["dolor", "pain;ache"],
   ["droga", "drug"],
   ["farmacia", "pharmacy"],
   ["fiebre", "fever"],

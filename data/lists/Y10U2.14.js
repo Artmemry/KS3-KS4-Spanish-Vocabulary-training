@@ -5,8 +5,12 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.14", [
-  ["dar", "to give"],
+  ["dar", "to give;giving"],
   ["reciente", "recent"],
   ["regalo", "present;gift"],
-  ["fiesta", "party;bank holiday;festival"]
+  ["fiesta", "party;bank holiday;festival"],
+  ["la tradición;una tradición", "tradition"],
+  ["la comunidad;una comunidad", "community"],
+  ["la religión;una religión", "religion"],
+  ["la fe", "faith"]
 ]);

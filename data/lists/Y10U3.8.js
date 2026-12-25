@@ -6,5 +6,15 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.8", [
   ["para", "for"],
-  ["separarse", "to separate sort split up"]
+  ["separarse", "to separate;to split up"],
+  ["se puede", "you can;one can"],
+  ["si", "if"],
+  ["la forma;una forma", "shape;form;way"],
+  ["mantener la forma física", "to keep fit;to stay in shape"],
+  ["el momento;un momento", "moment"],
+  ["la vez;una vez", "time;occasion"],
+  ["simplemente", "simply"],
+  ["evidente", "obvious;evident"],
+  ["esencial", "essential"],
+  ["físico;física", "physical"]
 ]);

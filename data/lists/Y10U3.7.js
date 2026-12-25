@@ -9,7 +9,7 @@ BBA.list("Y10U3.7", [
   ["debo", "I must;I have to"],
   ["debes", "you must;you have to"],
   ["debe", "he must;she must;he has to;she has to"],
-  ["debemos", "we must we have to"],
+  ["debemos", "we must;we have to"],
   ["debéis", "you must;you all must;you have to;you all have to"],
   ["deben", "they must;they have to"],
   ["quiero", "I want;I love"],

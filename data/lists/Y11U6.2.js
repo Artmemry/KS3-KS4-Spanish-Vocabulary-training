@@ -5,18 +5,15 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.2", [
-  ["gastar", "to spend (money)"],
+  ["gastar", "to spend (money);to spend money;to waste"],
   ["allá", "there;over there"],
   ["allí", "there"],
   ["aquí", "here"],
-  ["la tienda", "shop;tent"],
-  ["el centro comercial", "shopping centre;mall"],
-  ["gastar", "to spend money;to waste"],
+  ["la tienda;tienda", "shop;tent;store"],
+  ["el centro comercial;centro comercial", "shopping centre;mall"],
   ["ir de compras", "to go shopping"],
   ["moda", "fashion"],
   ["ropa", "clothes;clothing"],
-  ["tienda", "shop;store"],
-  ["centro comercial", "shopping centre;mall"],
   ["bolsillo", "pocket"],
   ["calidad", "quality"],
   ["camiseta", "T-shirt"],

@@ -5,12 +5,12 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.1", [
-  ["la historia", "story;history;plot"],
+  ["la historia;historia", "story;history;plot"],
   ["importante", "important"],
   ["la música", "music"],
   ["diferente", "different"],
   ["la ciencia-ficción", "the science fiction"],
-  ["la tecnología", "the technology"],
+  ["la tecnología", "the technology;Design and Technology;D&T"],
   ["la asignatura", "subject"],
   ["el estudio", "study"],
   ["difícil", "difficult"],
@@ -29,7 +29,5 @@ BBA.list("Y10U4.1", [
   ["las matemáticas", "maths;Mathematics"],
   ["educativo", "educational"],
   ["diseño", "design"],
-  ["historia", "history"],
-  ["la tecnología", "Design and Technology;D&T"],
   ["las asignaturas", "subjects"]
 ]);

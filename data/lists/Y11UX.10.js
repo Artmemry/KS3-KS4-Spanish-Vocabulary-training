@@ -5,11 +5,6 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.10", [
-  ["yo preferiría", "I would prefer"],
-  ["yo elegiría", "I would choose"],
-  ["¿Dónde te gustaría vivir?", "Where would you like to live?"],
-  ["¿Por qué elegirías...?", "Why would you choose...?"],
-  ["Sueño con...", "I dream of..."],
   ["Podría", "I could;I would be able to"],
   ["Debería", "I should"],
   ["Me importaría...", "I would care about..."],

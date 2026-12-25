@@ -34,5 +34,5 @@ BBA.list("Y11UX.3", [
   ["el palacio", "the palace"],
   ["entrar", "to enter;to go in"],
   ["la arquitectura", "the architecture"],
-  ["el plano", "the map;the plan"]
+  ["el signo", "the sign"]
 ]);

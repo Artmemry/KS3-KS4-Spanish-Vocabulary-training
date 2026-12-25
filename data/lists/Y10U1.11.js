@@ -11,6 +11,5 @@ BBA.list("Y10U1.11", [
   ["la banda", "band"],
   ["la voz", "voice"],
   ["el grupo", "group"],
-  ["el miembro", "member"],
-  ["miembro", "member"]
+  ["el miembro;miembro", "member"]
 ]);

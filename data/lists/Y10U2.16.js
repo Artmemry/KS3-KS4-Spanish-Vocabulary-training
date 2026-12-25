@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.16", [
-  ["por", "by;through;for"],
+  ["por", "by;through;for;around;because of;in;at;per"],
   ["último", "last;latest"],
   ["pues", "so;well;well then"],
   ["durante", "during"],

@@ -5,10 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.14", [
-  ["el mercado", "the market"],
-  ["el puesto", "the stall;the position"],
-  ["el mercado", "market"],
-  ["el puesto", "position;stall;stand;place"],
+  ["el mercado", "the market;market"],
+  ["el puesto", "the stall;the position;position;stall;stand;place"],
   ["la fruta", "the fruit"],
   ["la verdura", "the vegetable"]
 ]);

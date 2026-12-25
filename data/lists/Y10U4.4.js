@@ -6,12 +6,12 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.4", [
   ["el papel", "role"],
-  ["usar", "to use"],
+  ["usar", "to use;using"],
   ["leer", "to read"],
   ["la página", "the page"],
   ["estudiar", "to study;to learn"],
   ["aprender", "to learn"],
-  ["la clase", "class"],
+  ["la clase", "class;lesson;class room"],
   ["trabajar", "to work"],
   ["pregunta", "question"],
   ["escribir", "to write"],
@@ -31,6 +31,5 @@ BBA.list("Y10U4.4", [
   ["conocimiento", "knowledge"],
   ["explicación", "explanation"],
   ["fila", "row"],
-  ["control", "test"],
-  ["la clase", "lesson;class room"]
+  ["control", "test"]
 ]);

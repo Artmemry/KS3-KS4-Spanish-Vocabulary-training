@@ -5,10 +5,6 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.7", [
-  ["vimos", "we saw"],
-  ["bebí", "I drank"],
-  ["bebió", "he drank;she drank"],
-  ["bebimos", "we drank"],
   ["me encontré con", "I met up with"],
   ["se encontró con", "he met up with;she met up with"],
   ["pasó", "he spent time;she spent time"],
@@ -34,5 +30,9 @@ BBA.list("Y11UX.7", [
   ["el edificio", "building"],
   ["el cine", "cinema"],
   ["el café", "coffee;café"],
-  ["la altura", "height"]
+  ["la altura", "height"],
+  ["el hospital", "hospital"],
+  ["la oficina", "office"],
+  ["el comercio", "trade;business (shop)"],
+  ["la provincia", "province"]
 ]);

@@ -14,6 +14,5 @@ BBA.list("Y10U3.21", [
   ["doctor", "doctor"],
   ["jugué", "I played"],
   ["jugaste", "you played"],
-  ["el patio", "playground"],
-  ["jugaba", "I used to play"]
+  ["el patio", "playground"]
 ]);

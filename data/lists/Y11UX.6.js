@@ -5,8 +5,6 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.6", [
-  ["ir", "to go"],
-  ["descansar", "to rest;to relax"],
   ["explorar", "to explore"],
   ["estaría", "I would be;it would be"],
   ["estarías", "you would be"],
@@ -29,10 +27,12 @@ BBA.list("Y11UX.6", [
   ["entre", "between;among"],
   ["hacia", "towards"],
   ["través;a través de", "through;across"],
-  ["habría", "there would be"],
-  ["habría", "he would have;she would have;it would have"],
-  ["construiría", "I would build"],
-  ["construiría", "he would build;she would build"],
-  ["vi", "I saw;i watched"],
-  ["vio", "he saw;she saw"]
+  ["habría", "there would be;he would have;she would have;it would have"],
+  ["construiría", "I would build;he would build;she would build"],
+  ["vi", "I saw;I watched"],
+  ["vio", "he saw;she saw"],
+  ["vimos", "we saw"],
+  ["bebí", "I drank"],
+  ["bebió", "he drank;she drank"],
+  ["bebimos", "we drank"]
 ]);
