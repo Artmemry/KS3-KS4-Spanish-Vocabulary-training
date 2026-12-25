@@ -23,7 +23,7 @@ BBA.list("Y8U6.8", [
   ["importancia", "importance"],
   ["proyecto", "project"],
   ["servicio", "service"],
-  ["información;la información;una información", "information;the information;an information"],
+  ["información;la información", "information;the information"],
   ["organizar", "to organise"],
   ["participar", "to participate"],
   ["ayudar", "to help"],

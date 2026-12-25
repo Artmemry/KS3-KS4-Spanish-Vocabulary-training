@@ -7,5 +7,22 @@
 BBA.list("Y7U1.9", [
   ["Su cumpleaños es el … de …", "His/her birthday is on the … of …"],
   ["¿Cuándo es su cumpleaños?", "When is his/her birthday?"],
-  ["Tiene ___ años", "He/she is ___ years old"]
+  ["Tiene ___ años", "He/she is ___ years old"],
+  ["tiene", "he has;she has"],
+  ["se llama", "he/she is called"],
+  ["enero", "January"],
+  ["febrero", "February"],
+  ["marzo", "March"],
+  ["abril", "April"],
+  ["mayo", "May"],
+  ["junio", "June"],
+  ["julio", "July"],
+  ["agosto", "August"],
+  ["septiembre", "September"],
+  ["octubre", "October"],
+  ["noviembre", "November"],
+  ["diciembre", "December"],
+  ["primero", "first"],
+  ["el hermano", "the brother"],
+  ["la hermana", "the sister"]
 ]);

@@ -8,5 +8,14 @@ BBA.list("Y11U6.18", [
   ["el conflicto;un conflicto", "the conflict;a conflict;the dispute;a dispute"],
   ["el hambre;un hambre", "the hunger;hunger;the famine;famine;starvation"],
   ["¿Qué?", "What?"],
-  ["¿Cuál?", "Which...?"]
+  ["¿Cuál?", "Which...?"],
+  ["común;comunes", "common"],
+  ["muerto;muerta", "dead"],
+  ["el fuego;un fuego", "fire"],
+  ["el grado;un grado", "degree"],
+  ["el planeta;un planeta", "planet"],
+  ["grave;graves", "serious"],
+  ["universal;universales", "universal"],
+  ["basarse en", "to be based on"],
+  ["equivocarse", "to be wrong;to make a mistake"]
 ]);

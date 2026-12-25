@@ -9,5 +9,20 @@ BBA.list("Y11U6.7", [
   ["compré", "I bought"],
   ["compramos", "we bought"],
   ["compró", "he bought;she bought"],
-  ["el precio", "the price"]
+  ["el precio", "the price"],
+  ["gastar", "to spend (money);to spend money;to waste"],
+  ["ir de compras", "to go shopping"],
+  ["la ropa", "clothes;clothing"],
+  ["la tienda;una tienda", "shop;store;the shop;a shop"],
+  ["el centro comercial;centro comercial", "shopping centre;mall"],
+  ["la camiseta", "t-shirt;shirt"],
+  ["la chaqueta", "jacket"],
+  ["el vestido", "dress"],
+  ["la marca", "the brand;brand"],
+  ["caro", "expensive"],
+  ["barato", "cheap"],
+  ["ayer", "yesterday"],
+  ["primero", "first"],
+  ["después", "then"],
+  ["finalmente", "finally"]
 ]);

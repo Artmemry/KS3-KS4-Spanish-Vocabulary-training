@@ -10,7 +10,7 @@ BBA.list("Y8U4.7", [
   ["quiere", "he wants;she wants;it wants"],
   ["queremos", "we want"],
   ["quieren", "they want;they want (masc);they want (fem)"],
-  ["el cine;un cine", "cinema;film theatre;the cinema;a cinema"],
+  ["el cine;un cine", "cinema;the cinema;a cinema"],
   ["¿Puedes venir?", "Can you come?"],
   ["Vale", "Okay"],
   ["Hola, quiero comprar entradas para la película, por favor.", "Hello, I want to buy tickets for the film, please."],

@@ -20,7 +20,7 @@ BBA.list("Y8U4.9", [
   ["dinero o tarjeta", "cash or card"],
   ["hacer deberes", "do homework"],
   ["lo siento", "I'm sorry"],
-  ["el dinero;un dinero", "the money;a money;money"],
+  ["el dinero", "the money;money"],
   ["Lo siento, no", "I'm sorry, no"],
   ["Lo siento, no me gusta el fútbol. Prefiero el baloncesto.", "I'm sorry, I don't like football. I prefer basketball."],
   ["¿Puedes venir conmigo?", "Can you come with me?"],

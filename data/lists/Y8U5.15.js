@@ -31,7 +31,7 @@ BBA.list("Y8U5.15", [
   ["el error;un error", "the error;mistake;an error;a mistake;error"],
   ["estropeado;estropeada", "broken;damaged;out of order"],
   ["el problema;un problema", "the problem;a problem;problem"],
-  ["el agua;un agua", "the water;a water;water"],
+  ["el agua", "the water;water"],
   ["frío", "cold"],
   ["la toalla;una toalla", "the towel;a towel;towel"],
   ["el jabón;un jabón", "the soap;a soap;soap"],

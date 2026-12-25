@@ -7,5 +7,22 @@
 BBA.list("Y10U2.18", [
   ["hermana", "sister"],
   ["novia", "girlfriend"],
-  ["novio", "boyfriend"]
+  ["novio", "boyfriend"],
+  ["el hermano", "the brother"],
+  ["el padre", "the father"],
+  ["la madre", "the mother"],
+  ["los padres", "parents"],
+  ["el amigo", "the friend"],
+  ["la amiga", "the friend"],
+  ["la familia", "the family"],
+  ["el abuelo", "the grandfather"],
+  ["la abuela", "the grandmother"],
+  ["el tío", "the uncle"],
+  ["la tía", "the aunt"],
+  ["el primo", "the cousin"],
+  ["la prima", "the cousin"],
+  ["amable", "kind"],
+  ["simpático", "nice"],
+  ["simpática", "nice"],
+  ["divertido", "fun"]
 ]);

@@ -16,7 +16,7 @@ BBA.list("Y8U5.17", [
   ["la comida;una comida", "the lunch;meal;food;a lunch;a meal;a food;lunch"],
   ["la merienda;una merienda", "the snack;afternoon snack;a snack;an afternoon snack;snack"],
   ["la pasta;una pasta", "the pasta;a pasta;pasta"],
-  ["el arroz;un arroz", "the rice;a rice;rice"],
+  ["el arroz", "the rice;rice"],
   ["el bocadillo;un bocadillo", "the sandwich;baguette;a sandwich;a baguette;sandwich"],
   ["la botella;una botella", "the bottle;a bottle;bottle"],
   ["la carne;una carne", "the meat;a meat;meat"],

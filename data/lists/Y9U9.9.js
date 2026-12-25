@@ -13,7 +13,7 @@ BBA.list("Y9U9.9", [
   ["el público", "the audience;the crowd;audience;crowd"],
   ["la entrada", "the ticket;ticket"],
   ["la actuación", "the performance;performance"],
-  ["el telonero;la telonera", "the support act m;the support act f;support act"],
+  ["el telonero;la telonera", "the support act;support act"],
   ["en vivo", "live"],
   ["apasionante", "thrilling;exciting"],
   ["impresionante", "impressive;amazing"],

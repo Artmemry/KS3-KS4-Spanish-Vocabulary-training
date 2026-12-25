@@ -8,5 +8,16 @@ BBA.list("Y11U6.14", [
   ["el mercado", "the market;market"],
   ["el puesto", "the stall;the position;position;stall;stand;place"],
   ["la fruta", "the fruit"],
-  ["la verdura", "the vegetable"]
+  ["la verdura", "the vegetable"],
+  ["el precio", "price"],
+  ["abierto", "open"],
+  ["caro", "expensive"],
+  ["barato", "cheap"],
+  ["fresco;fresca", "fresh;cool"],
+  ["¿Cuánto cuesta?", "How much does it cost?;how much is it?"],
+  ["quisiera", "I would like"],
+  ["por favor", "please"],
+  ["gracias", "thank you"],
+  ["vender", "to sell;sell"],
+  ["comprar", "to buy"]
 ]);
