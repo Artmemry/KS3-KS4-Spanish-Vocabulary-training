@@ -63,7 +63,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.6",
      "t": "verb - tener (age)",
-     "n": 9
+     "n": 8
     },
     {
      "l": "Y7U1.7",
@@ -83,7 +83,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.10",
      "t": "Family members (1)",
-     "n": 16
+     "n": 14
     },
     {
      "l": "Y7U1.11",
@@ -103,7 +103,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.14",
      "t": "Verb ser and height",
-     "n": 13
+     "n": 12
     },
     {
      "l": "Y7U1.15",
@@ -145,12 +145,12 @@ window.BBA_INDEX = {
     {
      "l": "Y7U2.4",
      "t": "¿Cómo es tu piso / casa?",
-     "n": 32
+     "n": 28
     },
     {
      "l": "Y7U2.5",
      "t": "¿Cómo es tu dormitorio?",
-     "n": 19
+     "n": 18
     },
     {
      "l": "Y7U2.6",
@@ -160,22 +160,22 @@ window.BBA_INDEX = {
     {
      "l": "Y7U2.7",
      "t": "¿Te gusta tu dormitorio?",
-     "n": 17
+     "n": 21
     },
     {
      "l": "Y7U2.8",
      "t": "¿Qué haces por la tarde en casa?",
-     "n": 28
+     "n": 26
     },
     {
      "l": "Y7U2.9",
      "t": "¿Cómo vas al centro?",
-     "n": 21
+     "n": 20
     },
     {
      "l": "Y7U2.10",
      "t": "¿Qué tipo de transporte prefieres?",
-     "n": 12
+     "n": 13
     },
     {
      "l": "Y7U2.11",
@@ -190,27 +190,27 @@ window.BBA_INDEX = {
     {
      "l": "Y7U2.13",
      "t": "¿Qué haces el fin de semana?",
-     "n": 11
+     "n": 12
     },
     {
      "l": "Y7U2.14",
      "t": "¿Qué se puede hacer en tu barrio / ciudad?",
-     "n": 16
+     "n": 15
     },
     {
      "l": "Y7U2.15",
      "t": "Directions / ¿Dónde está / Para ir … ?",
-     "n": 28
+     "n": 29
     },
     {
      "l": "Y7U2.16",
      "t": "(Revision & Extended Writing)",
-     "n": 26
+     "n": 25
     },
     {
      "l": "Y7U2.17",
      "t": "SUM1 Rooms of the home, furniture (New GCSE)",
-     "n": 13
+     "n": 14
     }
    ]
   },
@@ -227,17 +227,17 @@ window.BBA_INDEX = {
     {
      "l": "Y7U3.2",
      "t": "3.1 School – Subject Preferences – ¿Por qué?",
-     "n": 42
+     "n": 56
     },
     {
      "l": "Y7U3.3",
      "t": "3.2 School Day – ¿Qué hora es? / Describe un día típico al colegio",
-     "n": 41
+     "n": 47
     },
     {
      "l": "Y7U3.4",
      "t": "3.3 School Equipment / School building",
-     "n": 28
+     "n": 32
     },
     {
      "l": "Y7U3.5",
@@ -247,7 +247,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U3.6",
      "t": "3.5 School Rules & Teachers – ¿Tu colegio?",
-     "n": 49
+     "n": 55
     },
     {
      "l": "Y7U3.7",
@@ -257,7 +257,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U3.8",
      "t": "Pre-NDA verb practice (Summer term revision)",
-     "n": 79
+     "n": 59
     }
    ]
   },
@@ -269,7 +269,7 @@ window.BBA_INDEX = {
     {
      "l": "Y8U4.1",
      "t": "Mi modelo se llama",
-     "n": 23
+     "n": 30
     },
     {
      "l": "Y8U4.2",
@@ -278,33 +278,33 @@ window.BBA_INDEX = {
     },
     {
      "l": "Y8U4.3",
-     "t": "ir and opionions",
-     "n": 7
+     "t": "ir and opinions",
+     "n": 11
     },
     {
      "l": "Y8U4.4",
      "t": "sports and verb conjugations",
-     "n": 6
+     "n": 36
     },
     {
      "l": "Y8U4.5",
      "t": "hacer - jugar - sports",
-     "n": 19
+     "n": 18
     },
     {
      "l": "Y8U4.6",
      "t": "Hobbies - conjugating ER verbs",
-     "n": 17
+     "n": 39
     },
     {
      "l": "Y8U4.7",
      "t": "¿quieres? sí, quiero - conjugate wanting to do things and go places",
-     "n": 33
+     "n": 29
     },
     {
      "l": "Y8U4.8",
      "t": "¿Puedes salir mañana? No, lo siento, no puedo.",
-     "n": 16
+     "n": 13
     },
     {
      "l": "Y8U4.9",
@@ -314,52 +314,52 @@ window.BBA_INDEX = {
     {
      "l": "Y8U4.10",
      "t": "weather - hace calor, hay nubes, llueve",
-     "n": 33
+     "n": 34
     },
     {
      "l": "Y8U4.11",
      "t": "cuando hace sol me baño en el mar",
-     "n": 21
+     "n": 23
     },
     {
      "l": "Y8U4.12",
      "t": "Si hace calor voy a bañarme",
-     "n": 15
+     "n": 14
     },
     {
      "l": "Y8U4.13",
      "t": "cinema films opinions and justifications",
-     "n": 22
+     "n": 20
     },
     {
      "l": "Y8U4.14",
      "t": "Making plans to go to the cinema",
-     "n": 18
+     "n": 16
     },
     {
      "l": "Y8U4.15",
      "t": "Numbers",
-     "n": 1
+     "n": 5
     },
     {
      "l": "Y8U4.16",
-     "t": "cuánto cuesta - practicing numbers and dialogue",
+     "t": "cuánto cuesta - practising numbers and dialogue",
      "n": 20
     },
     {
      "l": "Y8U4.17",
      "t": "Me gusta ir de compras",
-     "n": 16
+     "n": 15
     },
     {
      "l": "Y8U4.18",
      "t": "quiero comprar camiseta",
-     "n": 16
+     "n": 24
     },
     {
      "l": "Y8U4.19",
      "t": "qué vas a hacer este fin de semana",
-     "n": 26
+     "n": 29
     },
     {
      "l": "Y8U4.20",
@@ -376,32 +376,32 @@ window.BBA_INDEX = {
     {
      "l": "Y8U5.1",
      "t": "¿Adónde quieres ir de vacaciones?",
-     "n": 11
+     "n": 32
     },
     {
      "l": "Y8U5.2",
      "t": "¿Dónde quieres visitar?",
-     "n": 9
+     "n": 33
     },
     {
      "l": "Y8U5.3",
      "t": "¿Dónde quieres visitar? (Barcelona)",
-     "n": 10
+     "n": 50
     },
     {
      "l": "Y8U5.4",
      "t": "¿Cómo es?",
-     "n": 12
+     "n": 32
     },
     {
      "l": "Y8U5.5",
      "t": "Preterite Tense of regular 'ar' verbs",
-     "n": 41
+     "n": 36
     },
     {
      "l": "Y8U5.6",
      "t": "Preterite Tense of regular 'er/ir' verbs",
-     "n": 38
+     "n": 34
     },
     {
      "l": "Y8U5.7",
@@ -411,57 +411,57 @@ window.BBA_INDEX = {
     {
      "l": "Y8U5.8",
      "t": "Common irregular verbs in the Preterite Tense",
-     "n": 38
+     "n": 33
     },
     {
      "l": "Y8U5.9",
      "t": "Describe una visita",
-     "n": 23
+     "n": 32
     },
     {
      "l": "Y8U5.10",
      "t": "Antes de viajar",
-     "n": 4
+     "n": 30
     },
     {
      "l": "Y8U5.11",
      "t": "¿Cómo viajas?",
-     "n": 22
+     "n": 42
     },
     {
      "l": "Y8U5.12",
      "t": "Actuación: el viaje",
-     "n": 16
+     "n": 38
     },
     {
      "l": "Y8U5.13",
      "t": "¿Dónde te alojaste? ¿Cómo fue?",
-     "n": 7
+     "n": 30
     },
     {
      "l": "Y8U5.14",
      "t": "Actuación: al hotel",
-     "n": 15
+     "n": 30
     },
     {
      "l": "Y8U5.15",
      "t": "¿Hay un problema?",
-     "n": 20
+     "n": 32
     },
     {
      "l": "Y8U5.16",
      "t": "El desayuno",
-     "n": 4
+     "n": 29
     },
     {
      "l": "Y8U5.17",
      "t": "La comida / la cena",
-     "n": 7
+     "n": 31
     },
     {
      "l": "Y8U5.18",
      "t": "Actuación: al restaurante",
-     "n": 20
+     "n": 35
     }
    ]
   },
@@ -473,12 +473,12 @@ window.BBA_INDEX = {
     {
      "l": "Y8U6.1",
      "t": "Mi colegio no es grande",
-     "n": 23
+     "n": 22
     },
     {
      "l": "Y8U6.2",
      "t": "¿prefieres educación física o arte?",
-     "n": 26
+     "n": 32
     },
     {
      "l": "Y8U6.3",
@@ -488,17 +488,17 @@ window.BBA_INDEX = {
     {
      "l": "Y8U6.4",
      "t": "¿Qué vas a hacer después de los GCSEs?",
-     "n": 42
+     "n": 50
     },
     {
      "l": "Y8U6.5",
-     "t": "Lesson Title: Immediate Future: jobs. ¿Qué trabajo vas a hacer en el futuro?",
-     "n": 20
+     "t": "Immediate Future: jobs. ¿Qué trabajo vas a hacer en el futuro?",
+     "n": 35
     },
     {
      "l": "Y8U6.6",
      "t": "¿Dónde vas a trabajar? ¿por qué?",
-     "n": 16
+     "n": 30
     },
     {
      "l": "Y8U6.7",
@@ -508,17 +508,17 @@ window.BBA_INDEX = {
     {
      "l": "Y8U6.8",
      "t": "Mi trabajo ideal",
-     "n": 30
+     "n": 29
     },
     {
      "l": "Y8U6.9",
      "t": "Photo Description Work",
-     "n": 17
+     "n": 24
     },
     {
      "l": "Y8U6.10",
      "t": "I want to work in a hospital",
-     "n": 7
+     "n": 16
     }
    ]
   },
@@ -530,72 +530,12 @@ window.BBA_INDEX = {
     {
      "l": "Y8UX.1",
      "t": "Vocabulario adicional 1 — extra words, not yet in a lesson",
-     "n": 30
+     "n": 29
     },
     {
      "l": "Y8UX.2",
      "t": "Vocabulario adicional 2 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.3",
-     "t": "Vocabulario adicional 3 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.4",
-     "t": "Vocabulario adicional 4 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.5",
-     "t": "Vocabulario adicional 5 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.6",
-     "t": "Vocabulario adicional 6 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.7",
-     "t": "Vocabulario adicional 7 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.8",
-     "t": "Vocabulario adicional 8 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.9",
-     "t": "Vocabulario adicional 9 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.10",
-     "t": "Vocabulario adicional 10 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.11",
-     "t": "Vocabulario adicional 11 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.12",
-     "t": "Vocabulario adicional 12 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.13",
-     "t": "Vocabulario adicional 13 — extra words, not yet in a lesson",
-     "n": 30
-    },
-    {
-     "l": "Y8UX.14",
-     "t": "Vocabulario adicional 14 — extra words, not yet in a lesson",
-     "n": 29
+     "n": 11
     }
    ]
   },
@@ -632,7 +572,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.6",
      "t": "Healthy living: recap: sports",
-     "n": 43
+     "n": 44
     },
     {
      "l": "Y9U7.7",
@@ -642,7 +582,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.8",
      "t": "Introduce ways of staying physically / mentally healthy",
-     "n": 22
+     "n": 23
     },
     {
      "l": "Y9U7.9",
@@ -652,22 +592,22 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.10",
      "t": "Past Tense description of a festival",
-     "n": 29
+     "n": 31
     },
     {
      "l": "Y9U7.11",
      "t": "(Lesson 12 in sequence): SP Y9 Unit 7 — Photocard description of a wedding",
-     "n": 28
+     "n": 29
     },
     {
      "l": "Y9U7.12",
      "t": "(Lesson 13 in sequence): SP Y9 Unit 7 — How to talk about best friend",
-     "n": 35
+     "n": 36
     },
     {
      "l": "Y9U7.13",
      "t": "(Lesson 14 in sequence): SP Y9 Unit 7 — How to talk about friendships",
-     "n": 14
+     "n": 24
     },
     {
      "l": "Y9U7.14",
@@ -677,7 +617,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.15",
      "t": "(Lesson 16 in sequence): SP Y9 Unit 7 — Introduce some adjectives related to identity",
-     "n": 18
+     "n": 26
     },
     {
      "l": "Y9U7.16",
@@ -687,17 +627,17 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.17",
      "t": "(Lesson 18 in sequence): SP Y9 Unit 7 — How to say something hurts / injuries",
-     "n": 16
+     "n": 19
     },
     {
      "l": "Y9U7.18",
      "t": "(Lesson 21 in sequence): SP Y9 Unit 7 — Role-play - at the doctor/pharmacy",
-     "n": 24
+     "n": 25
     },
     {
      "l": "Y9U7.19",
      "t": "(Lesson 22 in sequence): SP Y9 Unit 7 — How to describe an accident",
-     "n": 28
+     "n": 33
     }
    ]
   },
@@ -709,42 +649,42 @@ window.BBA_INDEX = {
     {
      "l": "Y9U8.1",
      "t": "Recap places",
-     "n": 25
+     "n": 26
     },
     {
      "l": "Y9U8.2",
      "t": "Environmental vocabulary",
-     "n": 20
+     "n": 33
     },
     {
      "l": "Y9U8.3",
      "t": "Environmental problems",
-     "n": 24
+     "n": 25
     },
     {
      "l": "Y9U8.4",
      "t": "Opinions about environmental problems",
-     "n": 23
+     "n": 26
     },
     {
      "l": "Y9U8.5",
      "t": "Solutions to environmental problems",
-     "n": 24
+     "n": 27
     },
     {
      "l": "Y9U8.6",
      "t": "Conditional of common verbs",
-     "n": 20
+     "n": 18
     },
     {
      "l": "Y9U8.7",
      "t": "The importance of protecting the environment",
-     "n": 20
+     "n": 24
     },
     {
      "l": "Y9U8.8",
      "t": "Impersonal Verbs for Environmental Solutions",
-     "n": 27
+     "n": 30
     },
     {
      "l": "Y9U8.9",
@@ -754,37 +694,37 @@ window.BBA_INDEX = {
     {
      "l": "Y9U8.10",
      "t": "Global Environmental Issues",
-     "n": 28
+     "n": 32
     },
     {
      "l": "Y9U8.11",
      "t": "Environmental Problems in the Spanish-Speaking World",
-     "n": 22
+     "n": 27
     },
     {
      "l": "Y9U8.12",
      "t": "Problems in Different Spanish-speaking Countries",
-     "n": 16
+     "n": 27
     },
     {
      "l": "Y9U8.13",
      "t": "Accessibility in Town",
-     "n": 20
+     "n": 25
     },
     {
      "l": "Y9U8.14",
      "t": "Social Issues Across the Spanish-speaking World",
-     "n": 24
+     "n": 25
     },
     {
      "l": "Y9U8.15",
      "t": "Crime in the Spanish-speaking World",
-     "n": 24
+     "n": 25
     },
     {
      "l": "Y9U8.16",
      "t": "Reducing Problems in the Spanish-speaking World",
-     "n": 16
+     "n": 26
     }
    ]
   },
@@ -801,7 +741,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U9.2",
      "t": "¿Qué aplicaciones usas?",
-     "n": 29
+     "n": 30
     },
     {
      "l": "Y9U9.3",
@@ -816,12 +756,12 @@ window.BBA_INDEX = {
     {
      "l": "Y9U9.5",
      "t": "Los Móviles",
-     "n": 52
+     "n": 54
     },
     {
      "l": "Y9U9.6",
      "t": "Las Redes Sociales",
-     "n": 55
+     "n": 57
     },
     {
      "l": "Y9U9.7",
@@ -836,7 +776,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U9.9",
      "t": "La Música y los Conciertos (Opiniones)",
-     "n": 27
+     "n": 28
     },
     {
      "l": "Y9U9.10",
@@ -851,12 +791,12 @@ window.BBA_INDEX = {
     {
      "l": "Y9U9.12",
      "t": "Describe la Foto (1)",
-     "n": 26
+     "n": 27
     },
     {
      "l": "Y9U9.13",
      "t": "Describe la Foto (2)",
-     "n": 28
+     "n": 30
     }
    ]
   },
@@ -878,12 +818,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.3",
      "t": "1.2 · What sort of music do you prefer? / ¿Qué tipo de música prefieres?",
-     "n": 16
+     "n": 14
     },
     {
      "l": "Y10U1.4",
      "t": "1.1 · What shows do you like / why? / ¿Qué tipo de programa te gusta? ¿Por qué?",
-     "n": 15
+     "n": 14
     },
     {
      "l": "Y10U1.5",
@@ -898,52 +838,52 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.7",
      "t": "1.1 · Describe a TV show. / Describe un programa que te gusta",
-     "n": 16
+     "n": 15
     },
     {
      "l": "Y10U1.8",
      "t": "1.3 · What do you use the internet for? / ¿Para qué usas Internet?",
-     "n": 16
+     "n": 15
     },
     {
      "l": "Y10U1.9",
      "t": "1.2 · Is music important for you? / La música, ¿es importante para ti?",
-     "n": 2
+     "n": 17
     },
     {
      "l": "Y10U1.10",
      "t": "1.1 · How do you watch TV? / ¿Cómo ves la tele?",
-     "n": 22
+     "n": 14
     },
     {
      "l": "Y10U1.11",
      "t": "1.2 · Who is your favourite singer/group? / Háblame de tu cantante / grupo favorito.",
-     "n": 8
+     "n": 7
     },
     {
      "l": "Y10U1.12",
      "t": "1.3 · What are the dangers of the Internet? / ¿Qué piensas de Internet? ¿Es peligroso?",
-     "n": 16
+     "n": 11
     },
     {
      "l": "Y10U1.13",
      "t": "1.1 · What sort of films do you like? / ¿Qué tipo de películas te gusta?",
-     "n": 24
+     "n": 21
     },
     {
      "l": "Y10U1.14",
      "t": "1.2 · Describe a concert you have been to / Describe un concierto.",
-     "n": 9
+     "n": 8
     },
     {
      "l": "Y10U1.15",
      "t": "1.3 · What's the impact of social media? / ¿Qué piensas de la influencia de las redes sociales?",
-     "n": 14
+     "n": 13
     },
     {
      "l": "Y10U1.16",
      "t": "1.1 · Describe a visit to the cinema / Describe una visita al cine",
-     "n": 16
+     "n": 13
     },
     {
      "l": "Y10U1.17",
@@ -953,7 +893,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.18",
      "t": "Common vocabulary & revision (Media & technology)",
-     "n": 194
+     "n": 191
     }
    ]
   },
@@ -985,7 +925,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.5",
      "t": "2.1.2 Describe yourself – hair, eyes and height. ¿Cómo eres?",
-     "n": 14
+     "n": 13
     },
     {
      "l": "Y10U2.6",
@@ -995,7 +935,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.7",
      "t": "2.2.3 What would you like to do at the weekend with your friend(s)? ¿Qué te gustaría hacer el fin de semana próximo con tus amigo.as?",
-     "n": 9
+     "n": 8
     },
     {
      "l": "Y10U2.8",
@@ -1005,7 +945,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.9",
      "t": "2.1.3 Who are the members of your family? People and pets. Háblame de tu familia",
-     "n": 3
+     "n": 37
     },
     {
      "l": "Y10U2.10",
@@ -1015,12 +955,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.11",
      "t": "2.1.4 Where do you live? – homes, rooms.¿Dónde vives? ¿Cómo es tu casa?",
-     "n": 2
+     "n": 22
     },
     {
      "l": "Y10U2.12",
      "t": "2.1.5 Describe your bedroom. Describe tu habitación.",
-     "n": 5
+     "n": 15
     },
     {
      "l": "Y10U2.13",
@@ -1030,12 +970,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.14",
      "t": "2.3.6 Describe your favourite festival / tradition. Describe tu fiesta o festival preferido.",
-     "n": 4
+     "n": 8
     },
     {
      "l": "Y10U2.15",
      "t": "2.1.6 What do you do at home? ¿Qué haces en casa?",
-     "n": 3
+     "n": 23
     },
     {
      "l": "Y10U2.16",
@@ -1062,12 +1002,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.1",
      "t": "3.4 · What are the causes of stress? (Mental well-being)",
-     "n": 1
+     "n": 8
     },
     {
      "l": "Y10U3.2",
      "t": "3.5 · 2.14 21st century society (Equality)",
-     "n": 1
+     "n": 22
     },
     {
      "l": "Y10U3.3",
@@ -1077,17 +1017,17 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.4",
      "t": "3.1 · 2.2 Are you a member of a club? ¿Eres miembro de un club?",
-     "n": 18
+     "n": 17
     },
     {
      "l": "Y10U3.5",
      "t": "3.4 · What helps mental well being?",
-     "n": 3
+     "n": 17
     },
     {
      "l": "Y10U3.6",
      "t": "3.3 · What do you do to stay healthy?",
-     "n": 1
+     "n": 22
     },
     {
      "l": "Y10U3.7",
@@ -1097,12 +1037,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.8",
      "t": "3.3 · What can one do to stay healthy?",
-     "n": 2
+     "n": 12
     },
     {
      "l": "Y10U3.9",
      "t": "3.3 · Describe an accident",
-     "n": 2
+     "n": 10
     },
     {
      "l": "Y10U3.10",
@@ -1122,12 +1062,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.13",
      "t": "3.1 · 2.4 Modal verbs: ¿Quieres … ?",
-     "n": 18
+     "n": 17
     },
     {
      "l": "Y10U3.14",
      "t": "3.1 · 2.5 Imperfect Tense",
-     "n": 12
+     "n": 9
     },
     {
      "l": "Y10U3.15",
@@ -1142,12 +1082,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.17",
      "t": "3.2 · 2.8 What do you like to eat for different meals / why? ¿Qué comes durante el día – el desayuno, la comida, la cena?",
-     "n": 3
+     "n": 14
     },
     {
      "l": "Y10U3.18",
      "t": "3.2 · 2.9 Role-Play – at the restaurant. Al restaurante",
-     "n": 40
+     "n": 37
     },
     {
      "l": "Y10U3.19",
@@ -1157,12 +1097,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.20",
      "t": "3.2 · 2.11 Describe a visit to a restaurant. Describe una visita al restaurante.",
-     "n": 2
+     "n": 21
     },
     {
      "l": "Y10U3.21",
      "t": "Common vocabulary & revision (Lifestyle & well-being)",
-     "n": 11
+     "n": 10
     }
    ]
   },
@@ -1174,57 +1114,57 @@ window.BBA_INDEX = {
     {
      "l": "Y10U4.1",
      "t": "4.1 — What subjects do you study and why? ¿Qué asignaturas estudias? ¿Por qué?",
-     "n": 27
+     "n": 25
     },
     {
      "l": "Y10U4.2",
      "t": "4.1 — What subjects do you like and why? ¿Qué asignaturas te gustan? ¿Por qué?",
-     "n": 33
+     "n": 32
     },
     {
      "l": "Y10U4.3",
      "t": "4.1 — What do you do in lessons? ¿Qué haces normalmente en clase?",
-     "n": 22
+     "n": 18
     },
     {
      "l": "Y10U4.4",
      "t": "4.1 — Higher only: What do you have to do in class? ¿Qué se debe hacer en clase?",
-     "n": 28
+     "n": 27
     },
     {
      "l": "Y10U4.5",
      "t": "4.2 · 3: (Simple / Inflectional) Future Tense",
-     "n": 1
+     "n": 21
     },
     {
      "l": "Y10U4.6",
      "t": "4.2 · 4: Will you go to university? / ¿Vas a ir / ¿Irás a la universidad?",
-     "n": 5
+     "n": 13
     },
     {
      "l": "Y10U4.7",
      "t": "4.2 · 5: (Higher only) Will you go to university? / ¿Irás a la universidad?",
-     "n": 1
+     "n": 17
     },
     {
      "l": "Y10U4.8",
      "t": "4.2 · 8: Conditional Tense",
-     "n": 1
+     "n": 19
     },
     {
      "l": "Y10U4.9",
      "t": "4.2 · 2: What are your plans post-GCSE? / ¿Qué vas a hacer después de los GCSEs?",
-     "n": 2
+     "n": 18
     },
     {
      "l": "Y10U4.10",
      "t": "4.1 — What time is it? ¿Qué hora es?",
-     "n": 10
+     "n": 9
     },
     {
      "l": "Y10U4.11",
      "t": "4.1 — What's a typical school day like? How's your ideal school day? Describe un día típico al colegio. ¿Cómo sería un día perfecto para tí?",
-     "n": 25
+     "n": 23
     },
     {
      "l": "Y10U4.12",
@@ -1241,67 +1181,67 @@ window.BBA_INDEX = {
     {
      "l": "Y11U5.1",
      "t": "Would you like to visit a Spanish-speaking country?",
-     "n": 15
+     "n": 14
     },
     {
      "l": "Y11U5.2",
-     "t": "Lesson Title: What type of accommodation do you prefer and why? ¿Qué tipo de alojamiento prefieres y por qué?",
-     "n": 11
+     "t": "What type of accommodation do you prefer and why? ¿Qué tipo de alojamiento prefieres y por qué?",
+     "n": 10
     },
     {
      "l": "Y11U5.3",
      "t": "Where do you like to spend your holidays and why? ¿Dónde te gusta pasar las vacaciones?",
-     "n": 18
+     "n": 15
     },
     {
      "l": "Y11U5.4",
-     "t": "Lesson Title: Describing a hotel / campsite. Describe un hotel / un camping.",
-     "n": 14
+     "t": "Describing a hotel / campsite. Describe un hotel / un camping.",
+     "n": 12
     },
     {
      "l": "Y11U5.5",
      "t": "What can tourists do in a city? ¿Qué hay por los turistas en una ciudad?",
-     "n": 12
+     "n": 10
     },
     {
      "l": "Y11U5.6",
-     "t": "Lesson Title: Role Play – at the hotel / campsite (reservations, information). Actuación: al hotel / camping (reservas, información).",
-     "n": 13
+     "t": "Role Play – at the hotel / campsite (reservations, information). Actuación: al hotel / camping (reservas, información).",
+     "n": 12
     },
     {
      "l": "Y11U5.7",
-     "t": "Lesson Title: Past - Preterite",
-     "n": 21
+     "t": "Past - Preterite",
+     "n": 19
     },
     {
      "l": "Y11U5.8",
-     "t": "Lesson Title: Role Play – at the hotel / campsite (problems). Actuación: problemas en el hotel / camping.",
+     "t": "Role Play – at the hotel / campsite (problems). Actuación: problemas en el hotel / camping.",
      "n": 11
     },
     {
      "l": "Y11U5.9",
-     "t": "Lesson Title: Past - Perfect",
-     "n": 15
+     "t": "Past - Perfect",
+     "n": 14
     },
     {
      "l": "Y11U5.10",
-     "t": "Lesson Title: How did you prepare for a recent holiday? ¿Cómo te preparaste para unas vacaciones recientes?",
-     "n": 16
+     "t": "How did you prepare for a recent holiday? ¿Cómo te preparaste para unas vacaciones recientes?",
+     "n": 13
     },
     {
      "l": "Y11U5.11",
-     "t": "Lesson Title: Describe your favourite day of a recent holiday. Describe tu día favorito de unas vacaciones recientes.",
-     "n": 9
+     "t": "Describe your favourite day of a recent holiday. Describe tu día favorito de unas vacaciones recientes.",
+     "n": 8
     },
     {
      "l": "Y11U5.12",
-     "t": "Lesson Title: Where are you going to go on holiday in the future? ¿Adónde vas a ir de vacaciones en el futuro?",
+     "t": "Where are you going to go on holiday in the future? ¿Adónde vas a ir de vacaciones en el futuro?",
      "n": 6
     },
     {
      "l": "Y11U5.13",
-     "t": "Lesson Title: Describe your dream holiday. Describe tus vacaciones ideales.",
-     "n": 17
+     "t": "Describe your dream holiday. Describe tus vacaciones ideales.",
+     "n": 16
     }
    ]
   },
@@ -1313,32 +1253,32 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.1",
      "t": "6.1 · Transport — How do you usually travel? How did you used to travel? ¿Cómo viajas normalmente? ¿Cómo viajabas?",
-     "n": 20
+     "n": 14
     },
     {
      "l": "Y11U6.2",
      "t": "6.1 · Shopping — Do you like shopping? ¿Te gusta ir de compras?",
-     "n": 24
+     "n": 21
     },
     {
      "l": "Y11U6.3",
      "t": "6.1 · The Natural World/Environment — What's the climate like in your region? What's your favourite season and why? ¿Cómo es el clima en tu región? ¿Cuál es tu estación favorita?",
-     "n": 22
+     "n": 21
     },
     {
      "l": "Y11U6.4",
      "t": "6.1 · Places in Town — Describe your town. Describe tu ciudad.",
-     "n": 26
+     "n": 14
     },
     {
      "l": "Y11U6.5",
      "t": "6.1 · The Natural World/Environment — Do you prefer the town or the countryside and why? ¿Prefieres la ciudad o el campo?",
-     "n": 12
+     "n": 10
     },
     {
      "l": "Y11U6.6",
      "t": "6.1 · Transport — What do you think of public transport? ¿Qué piensas del transporte público?",
-     "n": 17
+     "n": 15
     },
     {
      "l": "Y11U6.7",
@@ -1348,27 +1288,27 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.8",
      "t": "6.1 · Places in Town — Role Play – directions in town. Actuación: direcciones.",
-     "n": 22
+     "n": 20
     },
     {
      "l": "Y11U6.9",
      "t": "6.1 · The Natural World/Environment — Is climate change a big problem? El cambio climático ¿es un gran problema?",
-     "n": 23
+     "n": 22
     },
     {
      "l": "Y11U6.10",
      "t": "6.1 · Transport — Role Play – at the train station (reservations, information). Actuación: a la estación de tren.",
-     "n": 31
+     "n": 20
     },
     {
      "l": "Y11U6.11",
      "t": "6.1 · Places in Town — Town Problems & Improvements. ¿Qué problemas hay en tu ciudad? ¿Cómo se podrían mejorar?",
-     "n": 9
+     "n": 7
     },
     {
      "l": "Y11U6.12",
      "t": "6.1 · Shopping — Role Play – in the shop / shopping centre. Actuación: en la tienda / el centro comercial.",
-     "n": 15
+     "n": 14
     },
     {
      "l": "Y11U6.13",
@@ -1378,7 +1318,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.14",
      "t": "6.1 · Shopping — Role Play – in the market. Actuación: en el mercado.",
-     "n": 6
+     "n": 4
     },
     {
      "l": "Y11U6.15",
@@ -1393,7 +1333,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.17",
      "t": "6.1 · Places in Town — What is there for tourists in your town? ¿Qué hay para los turistas en tu ciudad?",
-     "n": 7
+     "n": 4
     },
     {
      "l": "Y11U6.18",
@@ -1403,17 +1343,17 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.19",
      "t": "6.1 · The Natural World/Environment — What can we do to protect the planet? ¿Qué se puede hacer para proteger el planeta?",
-     "n": 13
+     "n": 11
     },
     {
      "l": "Y11U6.20",
      "t": "6.1 · The Natural World/Environment — What are you going to do in the future to improve the environment? ¿Qué vas a hacer en el futuro para mejorar el medio ambiente?",
-     "n": 17
+     "n": 16
     },
     {
      "l": "Y11U6.21",
      "t": "6.1 · Places in Town (Higher) — lugares y sitios en mi ciudad",
-     "n": 28
+     "n": 22
     }
    ]
   },
@@ -1440,7 +1380,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11UX.4",
      "t": "Vocabulario adicional 4 — extra words, not yet in a lesson",
-     "n": 30
+     "n": 28
     },
     {
      "l": "Y11UX.5",
@@ -1470,7 +1410,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11UX.10",
      "t": "Vocabulario adicional 10 — extra words, not yet in a lesson",
-     "n": 22
+     "n": 17
     }
    ]
   }
