@@ -1450,6 +1450,7 @@ async function startLesson(uid,lid){
   v.append(
     el("div",{class:"session-bar"},el("button",{class:"btn small ghost",onclick:renderAccueil},T.back)),
     el("h2",null,T.lessonLine(lid.split(".")[1],L.title,L.ids.length)),
+    !L.ids.length ? el("div",{class:"card"},el("p",{style:"margin:0"},"This list has not arrived on the site yet. Tell your teacher, and choose another list for now.")) :
     el("div",{class:"card"},
       el("h3",null,T.dirLabel),
       pills([["enfr",T.dirEnFr],["fren",T.dirFrEn],["mixte",T.dirMix],["dict",T.dirDict,!ttsOK]],lessonPrefs.dir,d=>lessonPrefs.dir=d),
