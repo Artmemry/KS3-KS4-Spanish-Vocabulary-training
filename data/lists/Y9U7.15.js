@@ -22,5 +22,13 @@ BBA.list("Y9U7.15", [
   ["complejo;compleja", "complex"],
   ["comprender", "to understand"],
   ["sentir", "to feel"],
-  ["siento;me siento", "I feel"]
+  ["siento;me siento", "I feel"],
+  ["la identidad", "identity"],
+  ["la igualdad", "equality"],
+  ["diverso;diversa", "diverse"],
+  ["igual", "equal"],
+  ["incluido;incluida", "included"],
+  ["el género", "gender"],
+  ["el racismo", "racism"],
+  ["el sexismo", "sexism"]
 ]);

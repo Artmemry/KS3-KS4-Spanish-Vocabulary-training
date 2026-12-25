@@ -23,7 +23,7 @@ BBA.list("Y8U6.8", [
   ["importancia", "importance"],
   ["proyecto", "project"],
   ["servicio", "service"],
-  ["información", "information"],
+  ["información;la información;una información", "information;the information;an information"],
   ["organizar", "to organise"],
   ["participar", "to participate"],
   ["ayudar", "to help"],
@@ -33,6 +33,5 @@ BBA.list("Y8U6.8", [
   ["explicar", "to explain"],
   ["preguntar", "to ask"],
   ["para ayudar", "in order to help;to help"],
-  ["la Comunidad Autónoma;una Comunidad Autónoma", "the Autonomous Community;an Autonomous Community;Autonomous Community"],
-  ["la información;una información", "the information;an information;information"]
+  ["la Comunidad Autónoma;una Comunidad Autónoma", "the Autonomous Community;an Autonomous Community;Autonomous Community"]
 ]);

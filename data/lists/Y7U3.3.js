@@ -45,5 +45,11 @@ BBA.list("Y7U3.3", [
   ["contento", "happy"],
   ["contenta", "happy"],
   ["¿Qué haces cuando llueve?", "What do you do when it rains?"],
-  ["¿Qué haces cuando hace buen tiempo?", "What do you do when the weather is nice?"]
+  ["¿Qué haces cuando hace buen tiempo?", "What do you do when the weather is nice?"],
+  ["luego", "later"],
+  ["el descanso", "the break"],
+  ["el final", "the end"],
+  ["tarde", "late"],
+  ["llegar", "to arrive"],
+  ["durar", "to last"]
 ]);

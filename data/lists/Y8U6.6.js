@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U6.6", [
   ["la compañía;la empresa", "the company;the business;the enterprise"],
-  ["la oficina", "the office"],
+  ["la oficina;oficina", "the office;office"],
   ["sentado", "sitting"],
   ["de pie", "standing"],
   ["fuera", "outside"],
@@ -19,6 +19,20 @@ BBA.list("Y8U6.6", [
   ["empresa personal", "personal company"],
   ["oficina ordinaria", "ordinary office"],
   ["para ganar más", "in order to earn more"],
-  ["oficina", "office"],
-  ["hospital", "hospital"]
+  ["hospital", "hospital"],
+  ["la organización", "the organisation"],
+  ["el salario", "the salary"],
+  ["trabajamos", "we work"],
+  ["el empleado", "the employee"],
+  ["la reunión", "the meeting"],
+  ["el horario", "the schedule"],
+  ["el contrato", "the contract"],
+  ["el puesto", "the position"],
+  ["la entrevista", "the interview"],
+  ["el ascenso", "the promotion"],
+  ["el despido", "the dismissal"],
+  ["el currículum", "the CV"],
+  ["el sueldo", "the wage"],
+  ["la jornada laboral", "the workday"],
+  ["la tarea", "the task"]
 ]);

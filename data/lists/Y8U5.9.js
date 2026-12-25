@@ -8,7 +8,7 @@ BBA.list("Y8U5.9", [
   ["y luego", "and then"],
   ["¿Y después?", "And afterwards?"],
   ["también", "also;as well;too"],
-  ["después", "afterwards;after"],
+  ["después", "afterwards;after;then"],
   ["luego", "then;later"],
   ["reciente", "recent"],
   ["recientemente", "recently"],
@@ -27,5 +27,14 @@ BBA.list("Y8U5.9", [
   ["me gustó mucho", "I liked it a lot"],
   ["valió la pena", "it was worth it;worthwhile"],
   ["recomiendo", "I recommend"],
-  ["el mejor día", "the best day"]
+  ["el mejor día", "the best day"],
+  ["pasado;pasada;el pasado;un pasado", "past;last;the past;a past"],
+  ["ayer", "yesterday"],
+  ["fue inolvidable", "it was unforgettable"],
+  ["el viaje;un viaje", "the trip;journey;a trip;a journey;trip"],
+  ["la experiencia;una experiencia", "the experience;an experience;experience"],
+  ["el día;un día", "the day;a day;day"],
+  ["la aventura;una aventura", "the adventure;an adventure;adventure"],
+  ["la cámara;una cámara", "the camera;a camera"],
+  ["la carta;una carta", "the letter;a letter"]
 ]);

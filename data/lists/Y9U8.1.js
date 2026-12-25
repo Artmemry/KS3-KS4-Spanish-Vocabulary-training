@@ -29,5 +29,6 @@ BBA.list("Y9U8.1", [
   ["norte;el norte", "north"],
   ["sur;el sur", "south"],
   ["este;el este", "east"],
-  ["oeste;el oeste", "west"]
+  ["oeste;el oeste", "west"],
+  ["hay", "there is;there are"]
 ]);

@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U4.13", [
-  ["ver una película", "to watch a film;to see a movie"],
-  ["prefiero", "I prefer"],
+  ["ver una película", "to watch a film;to see a film;watch a film"],
+  ["prefiero", "I prefer;I prefer..."],
   ["muy", "very"],
   ["película de acción", "action film"],
   ["película de aventura", "adventure film"],
@@ -21,10 +21,8 @@ BBA.list("Y8U4.13", [
   ["genial", "great"],
   ["Hay una película de acción", "There's an action film"],
   ["La película empieza a las 2", "The film starts at 2"],
-  ["ver una película", "watch a movie"],
   ["será genial", "it will be great"],
   ["Prefiero el arte", "I prefer art"],
   ["la aventura;una aventura", "the adventure;an adventure;adventure"],
-  ["la calefacción;una calefacción", "the heating;a heating;heating"],
-  ["Prefiero...", "I prefer..."]
+  ["la calefacción;una calefacción", "the heating;a heating;heating"]
 ]);

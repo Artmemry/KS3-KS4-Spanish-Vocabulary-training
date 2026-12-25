@@ -32,5 +32,9 @@ BBA.list("Y9U8.10", [
   ["destruir", "to destroy"],
   ["destruye", "he destroys;it destroys;she destroys"],
   ["afecta a todos", "it affects everyone"],
-  ["afectan a todo el mundo", "they affect everyone"]
+  ["afectan a todo el mundo", "they affect everyone"],
+  ["salvo", "I save"],
+  ["salvamos", "we save"],
+  ["destruyo", "I destroy"],
+  ["destruimos", "we destroy"]
 ]);

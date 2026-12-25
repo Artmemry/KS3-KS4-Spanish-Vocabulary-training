@@ -20,5 +20,13 @@ BBA.list("Y8U4.18", [
   ["cerrar", "to close"],
   ["esta camiseta", "this t-shirt"],
   ["ese vestido", "that dress"],
-  ["la tarjeta de crédito;una tarjeta de crédito", "the credit card;a credit card;credit card"]
+  ["la tarjeta de crédito;una tarjeta de crédito", "the credit card;a credit card;credit card"],
+  ["gafas", "glasses"],
+  ["sombrero", "hat"],
+  ["calcetines", "socks"],
+  ["camisa", "shirt"],
+  ["falda", "skirt"],
+  ["jersey", "jumper"],
+  ["zapatillas de deporte", "trainers"],
+  ["talla pequeña", "small size"]
 ]);

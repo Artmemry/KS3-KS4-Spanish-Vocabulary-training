@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U4.17", [
-  ["la tienda", "shop;store"],
-  ["gris", "grey;gray"],
+  ["la tienda;una tienda", "shop;store;the shop;a shop"],
+  ["gris", "grey"],
   ["rojo", "red"],
   ["amarillo", "yellow"],
   ["blanco", "white"],
@@ -19,6 +19,5 @@ BBA.list("Y8U4.17", [
   ["bonito;bonita", "pretty;beautiful"],
   ["cómodo;cómoda", "comfortable;comfy"],
   ["incómodo;incómoda", "uncomfortable;uncomfy"],
-  ["la tienda;una tienda", "the shop;a shop;shop"],
   ["el zumo de naranja;un zumo de naranja", "the orange juice;an orange juice;orange juice"]
 ]);

@@ -16,9 +16,9 @@ BBA.list("Y7U2.6", [
   ["arriba", "upstairs"],
   ["encima", "above"],
   ["debajo", "below"],
-  ["sobre", "on"],
-  ["sobre", "above"],
+  ["sobre", "on;above"],
   ["estar", "to be location"],
-  ["está", "it is location"],
-  ["están", "they are location"]
+  ["está", "it is (location);it is;he is;she is"],
+  ["están", "they are location"],
+  ["al lado de", "next to"]
 ]);

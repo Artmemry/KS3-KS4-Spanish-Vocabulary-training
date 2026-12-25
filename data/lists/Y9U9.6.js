@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y9U9.6", [
-  ["el famoso;la famosa", "the celebrity m;the celebrity f;celebrity"],
-  ["el influencer;la influencer", "the influencer m;the influencer f;influencer"],
+  ["el famoso;la famosa", "the celebrity;celebrity"],
+  ["el influencer;la influencer", "the influencer;influencer"],
   ["la red social", "the social network;social network"],
   ["las redes sociales;los medios sociales", "the social media;social media"],
   ["el móvil;el teléfono", "the mobile phone;mobile phone"],
@@ -59,5 +59,7 @@ BBA.list("Y9U9.6", [
   ["bloquea", "he blocks;she blocks"],
   ["acosan", "they bully;they harass"],
   ["pasa demasiado tiempo", "he spends too much time;she spends too much time"],
-  ["adictivo;adictiva", "addictive"]
+  ["adictivo;adictiva", "addictive"],
+  ["publicar", "to post;to publish"],
+  ["publica", "he posts;she posts"]
 ]);

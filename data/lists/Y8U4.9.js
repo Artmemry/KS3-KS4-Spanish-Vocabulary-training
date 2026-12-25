@@ -10,7 +10,7 @@ BBA.list("Y8U4.9", [
   ["debes", "you must;you have to;you should"],
   ["debe", "he must;she must;it must;he has to;she has to;it has to;he should;she should;it should"],
   ["debemos", "we must;we have to;we should"],
-  ["deben", "they must;they have to;they should"],
+  ["deben", "they must;they have to;they should;they must (masc);they must (fem)"],
   ["¿Quieres ir al cine?", "Do you want to go to the cinema?"],
   ["Lo siento, no puedo", "Sorry, I can't"],
   ["Sábado por la tarde", "Saturday afternoon"],
@@ -25,10 +25,10 @@ BBA.list("Y8U4.9", [
   ["Lo siento, no me gusta el fútbol. Prefiero el baloncesto.", "I'm sorry, I don't like football. I prefer basketball."],
   ["¿Puedes venir conmigo?", "Can you come with me?"],
   ["¿Puedes salir mañana? No, lo siento, no puedo.", "Can we go out tomorrow? No, I am sorry, I can't."],
-  ["deben", "they must (masc);they must (fem);they must"],
   ["no, lo siento", "no, I'm sorry"],
   ["debo hacer mis deberes", "I must do my homework"],
   ["¡Sí! ¿Cuándo?", "Yes! When?"],
   ["Lo siento, no puedo venir contigo porque debo hacer mis deberes", "I'm sorry, I can't come with you because I must do my homework"],
-  ["¿Puedes ir sábado a las ocho?", "Can you go Saturday at eight?"]
+  ["¿Puedes ir sábado a las ocho?", "Can you go Saturday at eight?"],
+  ["debo estudiar", "I must study"]
 ]);

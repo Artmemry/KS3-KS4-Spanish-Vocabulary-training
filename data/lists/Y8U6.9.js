@@ -21,5 +21,12 @@ BBA.list("Y8U6.9", [
   ["a la derecha", "on the right;to the right;right"],
   ["a la izquierda", "on the left"],
   ["están sonriendo", "they are smiling"],
-  ["están trabajando", "they are working"]
+  ["están trabajando", "they are working"],
+  ["imagen", "image"],
+  ["foto", "photo"],
+  ["grupo", "group"],
+  ["equipo", "team"],
+  ["mesa", "table"],
+  ["ordenador", "computer"],
+  ["conversación", "conversation"]
 ]);

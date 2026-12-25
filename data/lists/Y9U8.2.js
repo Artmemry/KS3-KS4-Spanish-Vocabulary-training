@@ -24,5 +24,18 @@ BBA.list("Y9U8.2", [
   ["feo", "ugly"],
   ["lejos de", "far from"],
   ["cerca de", "near to;close to"],
-  ["alrededor de", "around"]
+  ["alrededor de", "around"],
+  ["el bosque", "the forest;woods"],
+  ["la naturaleza", "nature;the nature"],
+  ["la tierra", "the earth;land"],
+  ["el Reino Unido", "the United Kingdom"],
+  ["al lado de", "next to;beside"],
+  ["el continente", "the continent"],
+  ["la flor", "the flower"],
+  ["el espacio", "space"],
+  ["hay", "there is;there are"],
+  ["está", "is (location)"],
+  ["estamos", "we are (location)"],
+  ["grande", "big;large"],
+  ["pequeño;pequeña", "small;little"]
 ]);

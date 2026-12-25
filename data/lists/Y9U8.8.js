@@ -31,5 +31,8 @@ BBA.list("Y9U8.8", [
   ["tiro", "I throw away"],
   ["tira", "she throws away;he throws away"],
   ["tiramos", "we throw away"],
-  ["no tiro", "I do not throw away"]
+  ["no tiro", "I do not throw away"],
+  ["proteger", "to protect"],
+  ["protejo", "I protect"],
+  ["protegemos", "we protect"]
 ]);

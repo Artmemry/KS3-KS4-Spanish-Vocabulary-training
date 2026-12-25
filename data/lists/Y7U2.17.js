@@ -17,5 +17,6 @@ BBA.list("Y7U2.17", [
   ["hay una puerta por supuesto", "there is a door, of course"],
   ["el diseño", "the design"],
   ["el suelo", "the floor"],
-  ["la pared", "the wall"]
+  ["la pared", "the wall"],
+  ["la silla", "the chair"]
 ]);

@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y7U3.7", [
-  ["la pasión", "the passion"],
+  ["la pasión", "the passion;passion"],
   ["genial", "great"],
   ["las instalaciones", "the facilities"],
   ["el miembro", "the member"],

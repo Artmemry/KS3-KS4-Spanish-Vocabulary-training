@@ -31,5 +31,6 @@ BBA.list("Y9U9.9", [
   ["me emocionó", "it moved me;it was moving"],
   ["les encantó", "they loved it"],
   ["volvería a ir", "he would go again;she would go again"],
-  ["volverían a ir", "they would go again"]
+  ["volverían a ir", "they would go again"],
+  ["divertirse", "to have fun;to enjoy oneself"]
 ]);

@@ -8,8 +8,7 @@ BBA.list("Y7U2.2", [
   ["¿Dónde vives?", "Where do you live?"],
   ["vivo en", "I live in"],
   ["una ciudad", "a city"],
-  ["un pueblo", "a town"],
-  ["un pueblo", "a village"],
+  ["un pueblo", "a town;a village"],
   ["la costa", "the coast"],
   ["el campo", "the countryside"],
   ["la montaña", "the mountain"],
@@ -17,5 +16,6 @@ BBA.list("Y7U2.2", [
   ["el sur", "the south"],
   ["el este", "the east"],
   ["el oeste", "the west"],
-  ["el centro", "the centre"]
+  ["el centro", "the centre"],
+  ["la capital", "the capital"]
 ]);

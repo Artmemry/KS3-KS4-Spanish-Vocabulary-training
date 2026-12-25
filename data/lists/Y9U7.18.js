@@ -8,8 +8,8 @@ BBA.list("Y9U7.18", [
   ["¡ay!", "ouch!"],
   ["¿Qué te pasa?", "What’s wrong?"],
   ["la cita", "appointment"],
-  ["la farmacia", "pharmacy"],
-  ["la medicina", "medicine"],
+  ["la farmacia;farmacia", "pharmacy"],
+  ["la medicina;medicina", "medicine"],
   ["el hospital", "hospital"],
   ["el virus", "virus"],
   ["¿qué te duele?;qué te duele", "what hurts?"],
@@ -27,6 +27,7 @@ BBA.list("Y9U7.18", [
   ["desde cuándo", "since when"],
   ["desde hace dos días", "for two days"],
   ["Vale", "Okay"],
-  ["farmacia", "pharmacy"],
-  ["medicina", "medicine"]
+  ["me duele", "it hurts me"],
+  ["tengo;yo tengo", "I have"],
+  ["no tengo hambre", "I am not hungry"]
 ]);

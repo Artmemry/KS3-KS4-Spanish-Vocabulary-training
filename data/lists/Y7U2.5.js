@@ -21,7 +21,6 @@ BBA.list("Y7U2.5", [
   ["la tele", "the TV"],
   ["cómodo", "comfortable"],
   ["cómoda", "comfortable"],
-  ["bastante", "quite"],
-  ["bastante", "enough"],
+  ["bastante", "quite;enough"],
   ["muy", "very"]
 ]);

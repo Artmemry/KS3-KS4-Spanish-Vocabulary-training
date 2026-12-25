@@ -34,7 +34,7 @@ BBA.list("Y9U9.5", [
   ["se puede usar", "one can use;you can use"],
   ["la influencia", "the influence;influence"],
   ["la marca", "the brand;brand"],
-  ["el seguidor;la seguidora", "the follower m;the follower f;follower"],
+  ["el seguidor;la seguidora", "the follower;follower"],
   ["la suerte", "the luck;luck"],
   ["la verdad", "the truth;truth"],
   ["el contenido", "the content;content"],
@@ -56,5 +56,7 @@ BBA.list("Y9U9.5", [
   ["publica", "he posts;she posts;he publishes;she publishes"],
   ["publican", "they post;they publish"],
   ["comparte", "he shares;she shares"],
-  ["comparten", "they share"]
+  ["comparten", "they share"],
+  ["subir", "to upload"],
+  ["seguro;segura", "safe;secure"]
 ]);

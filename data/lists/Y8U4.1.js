@@ -27,5 +27,12 @@ BBA.list("Y8U4.1", [
   ["será divertido", "it will be fun"],
   ["será aburrido", "it will be boring"],
   ["Será muy divertido", "It will be very fun"],
-  ["estar bueno;buena", "to be good;tasty;nice"]
+  ["estar bueno;buena", "to be good;tasty;nice"],
+  ["el deportista", "sportsman;athlete"],
+  ["la deportista", "sportswoman;athlete"],
+  ["su cumpleaños es el quince", "her birthday is the;his birthday is the 15"],
+  ["de Marzo", "of March"],
+  ["No le gusta", "He doesn't like;She doesn't like"],
+  ["Le gusta", "She likes;he likes"],
+  ["A mi madre le encanta", "My mother loves"]
 ]);

@@ -21,7 +21,7 @@ BBA.list("Y9U7.6", [
   ["hago ejercicio", "I do exercise"],
   ["hace ejercicio", "he does exercise;she does exercise"],
   ["hacemos ejercicio", "we do exercise"],
-  ["practicar", "to practise;practice;to practice"],
+  ["practicar", "to practise;practice"],
   ["practico", "I practise"],
   ["practica", "she practises;he practises"],
   ["practicamos", "we practise"],
@@ -47,5 +47,6 @@ BBA.list("Y9U7.6", [
   ["el jueves", "Thursday"],
   ["el viernes", "Friday"],
   ["el sábado", "Saturday"],
-  ["el domingo", "Sunday"]
+  ["el domingo", "Sunday"],
+  ["activo;activa", "active"]
 ]);

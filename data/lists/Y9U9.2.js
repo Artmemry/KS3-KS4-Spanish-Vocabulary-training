@@ -12,7 +12,7 @@ BBA.list("Y9U9.2", [
   ["la uso para ver vídeos", "I use it to watch videos"],
   ["la uso para compartir fotos", "I use it to share photos"],
   ["la uso para pasar el tiempo", "I use it to pass time"],
-  ["la uso para organizar salidas", "I use it to organize outings"],
+  ["la uso para organizar salidas", "I use it to organise outings"],
   ["la uso para estar en contacto", "I use it to stay in contact"],
   ["la uso para bajar música", "I use it to download music"],
   ["la uso redes sociales", "I use social media"],
@@ -33,5 +33,6 @@ BBA.list("Y9U9.2", [
   ["subo vídeos", "I upload videos"],
   ["comparto fotos", "I share photos"],
   ["bajo música", "I download music"],
-  ["veo vídeos", "I watch videos"]
+  ["veo vídeos", "I watch videos"],
+  ["Me gusta", "I like"]
 ]);

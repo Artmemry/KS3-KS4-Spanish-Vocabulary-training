@@ -11,7 +11,7 @@ BBA.list("Y7U3.4", [
   ["un libro", "a book"],
   ["un bolígrafo", "a pen"],
   ["un lápiz", "a pencil"],
-  ["una goma", "an eraser"],
+  ["una goma", "a rubber"],
   ["un sacapuntas", "a pencil sharpener"],
   ["una regla", "a ruler"],
   ["el estuche", "the pencil case"],
@@ -32,5 +32,9 @@ BBA.list("Y7U3.4", [
   ["la fila", "the line"],
   ["la lista", "the list"],
   ["la presión", "the pressure"],
-  ["presente", "present"]
+  ["presente", "present"],
+  ["antiguo", "old"],
+  ["antigua", "old"],
+  ["moderno", "modern"],
+  ["moderna", "modern"]
 ]);

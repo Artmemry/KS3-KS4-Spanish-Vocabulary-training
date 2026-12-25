@@ -11,14 +11,11 @@ BBA.list("Y8U4.8", [
   ["podemos", "we can"],
   ["me encantan", "I love them"],
   ["me gustan", "I like them"],
-  ["escuchar música", "to listen to music"],
-  ["juntos", "together"],
-  ["escuchar música", "listen to music"],
+  ["escuchar música", "to listen to music;listen to music"],
+  ["juntos;juntas", "together;together (masc);together (fem)"],
   ["pueden", "they can"],
   ["ahora", "now"],
-  ["de acuerdo", "agreed"],
+  ["de acuerdo", "agreed;Okay"],
   ["jugar al baloncesto", "to play basketball"],
-  ["¿Puedes...?", "Can you...?"],
-  ["De acuerdo", "Okay;Agreed"],
-  ["juntos;juntas", "together (masc);together (fem)"]
+  ["¿Puedes...?", "Can you...?"]
 ]);

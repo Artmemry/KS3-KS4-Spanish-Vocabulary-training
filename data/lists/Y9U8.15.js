@@ -28,5 +28,6 @@ BBA.list("Y9U8.15", [
   ["investigo", "I investigate"],
   ["investiga", "he investigates;she investigates;it investigates"],
   ["investigamos", "we investigate"],
-  ["detener", "to detain;to stop"]
+  ["detener", "to detain;to stop"],
+  ["la violencia", "violence"]
 ]);

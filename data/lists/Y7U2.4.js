@@ -7,10 +7,8 @@
 BBA.list("Y7U2.4", [
   ["¿Cómo es tu casa?", "What is your house like?"],
   ["¿Cómo es tu piso?", "What is your flat like?"],
-  ["hay", "there is"],
-  ["hay", "there are"],
-  ["no hay", "there is not"],
-  ["no hay", "there are not"],
+  ["hay", "there is;there are"],
+  ["no hay", "there is not;there are not"],
   ["un salón", "a living room"],
   ["una cocina", "a kitchen"],
   ["un comedor", "a dining room"],
@@ -34,7 +32,5 @@ BBA.list("Y7U2.4", [
   ["antiguo", "old"],
   ["antigua", "old"],
   ["la dirección", "the address"],
-  ["también", "also"],
-  ["también", "as well"],
-  ["también", "too"]
+  ["también", "also;as well;too"]
 ]);

@@ -19,5 +19,20 @@ BBA.list("Y8U5.14", [
   ["a nombre de", "in the name of"],
   ["firmar", "to sign"],
   ["rellenar", "to fill in;to fill out"],
-  ["agradable", "pleasant;nice"]
+  ["agradable", "pleasant;nice"],
+  ["completo;completa", "full;complete"],
+  ["el nombre;un nombre", "the name;a name;name"],
+  ["británico", "British"],
+  ["¿cuánto cuesta?", "how much does it cost?"],
+  ["la recepción;una recepción", "the reception;a reception;reception"],
+  ["el recepcionista;un recepcionista;la recepcionista;una recepcionista", "the receptionist;a receptionist;receptionist"],
+  ["la llave;una llave", "the key;a key;key"],
+  ["el número;un número", "the number;a number;number"],
+  ["la planta;una planta", "the floor;storey;a floor;a storey;floor"],
+  ["la planta baja;una planta baja", "the ground floor;a ground floor;ground floor"],
+  ["el primer piso;un primer piso", "the first floor;a first floor;first floor"],
+  ["el formulario;un formulario", "the form;a form;form"],
+  ["la tarjeta de crédito;una tarjeta de crédito", "the credit card;a credit card;credit card"],
+  ["la estancia;una estancia", "the stay;a stay;stay"],
+  ["acogedor;acogedora", "cosy;welcoming"]
 ]);

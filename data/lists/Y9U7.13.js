@@ -18,5 +18,15 @@ BBA.list("Y9U7.13", [
   ["importar", "to matter"],
   ["importa", "it matters"],
   ["importamos", "we matter"],
-  ["relación", "relationship"]
+  ["relación", "relationship"],
+  ["la amistad", "friendship"],
+  ["importante", "important"],
+  ["bueno;buena", "good"],
+  ["malo;mala", "bad"],
+  ["divertido;divertida", "fun"],
+  ["aburrido;aburrida", "boring;bored"],
+  ["comprensivo;comprensiva", "understanding"],
+  ["leal", "loyal"],
+  ["amable", "kind"],
+  ["nos apoyamos", "we support each other"]
 ]);

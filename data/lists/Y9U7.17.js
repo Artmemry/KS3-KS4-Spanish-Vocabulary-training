@@ -20,5 +20,8 @@ BBA.list("Y9U7.17", [
   ["la espalda", "back"],
   ["la garganta", "throat"],
   ["el hombro;hombro", "shoulder"],
-  ["el oído", "ear"]
+  ["el oído", "ear"],
+  ["me duele", "it hurts me"],
+  ["el dedo", "finger;toe"],
+  ["la rodilla", "knee"]
 ]);

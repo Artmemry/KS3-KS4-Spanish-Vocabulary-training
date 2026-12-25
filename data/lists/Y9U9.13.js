@@ -32,5 +32,7 @@ BBA.list("Y9U9.13", [
   ["me resulta interesante", "I find it interesting"],
   ["me hace pensar en", "it makes me think of"],
   ["a primera vista", "at first glance"],
-  ["para mejorar mi descripción", "to improve my description"]
+  ["para mejorar mi descripción", "to improve my description"],
+  ["el ambiente", "the atmosphere;the setting;atmosphere;setting"],
+  ["en mi opinión", "in my opinion"]
 ]);

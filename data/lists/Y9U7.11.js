@@ -32,5 +32,6 @@ BBA.list("Y9U7.11", [
   ["contento;contentos;contentas;contenta", "content"],
   ["emocionado;emocionada;emocionados;emocionadas", "excited"],
   ["sonriente;sonrientes", "smiling"],
-  ["sin", "without"]
+  ["sin", "without"],
+  ["feliz;felices", "happy"]
 ]);

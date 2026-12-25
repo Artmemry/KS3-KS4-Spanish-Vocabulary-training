@@ -28,5 +28,6 @@ BBA.list("Y9U8.3", [
   ["aumenta", "it increases"],
   ["aumentamos", "we increase"],
   ["aumento", "I increase"],
-  ["aumentan", "they increase"]
+  ["aumentan", "they increase"],
+  ["la naturaleza", "nature"]
 ]);

@@ -8,7 +8,7 @@ BBA.list("Y9U9.7", [
   ["la televisión;la tele", "the television;television;TV"],
   ["el programa", "the programme;programme"],
   ["la serie", "the series"],
-  ["la película", "the film;the movie;film;movie"],
+  ["la película", "the film;film"],
   ["el documental", "the documentary;documentary"],
   ["las noticias", "the news"],
   ["la telenovela", "the soap opera;soap opera"],

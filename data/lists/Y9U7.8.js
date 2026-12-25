@@ -26,5 +26,6 @@ BBA.list("Y9U7.8", [
   ["es fácil", "it is easy"],
   ["es difícil", "it is difficult"],
   ["es divertido;es divertida", "it is fun"],
-  ["es sano", "it’s healthy;it is healthy;he is healthy"]
+  ["es sano", "it’s healthy;it is healthy;he is healthy"],
+  ["hablar", "to talk;to speak"]
 ]);

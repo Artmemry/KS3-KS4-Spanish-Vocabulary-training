@@ -9,7 +9,7 @@ BBA.list("Y8U6.1", [
   ["el colegio", "school"],
   ["la clase", "classroom"],
   ["el laboratorio", "laboratory"],
-  ["la biblioteca", "library"],
+  ["la biblioteca;una biblioteca", "library;the library;a library"],
   ["el gimnasio", "gymnasium;sports hall"],
   ["el patio", "playground"],
   ["el comedor", "canteen"],
@@ -20,12 +20,11 @@ BBA.list("Y8U6.1", [
   ["el club de teatro", "drama club"],
   ["los deberes", "homework"],
   ["moderno", "modern"],
-  ["antiguo", "antique;old"],
+  ["antiguo;antigua", "antique;old;ancient"],
   ["Mi colegio es grande", "My school is big"],
   ["Hay un gimnasio moderno", "There is a modern gym"],
   ["Tengo matemáticas los lunes", "I have maths on Mondays"],
   ["Voy al club de teatro", "I go to drama club"],
   ["mi hermano pequeño", "my little brother"],
-  ["la biblioteca;una biblioteca", "the library;a library;library"],
-  ["antiguo;antigua", "old;ancient"]
+  ["pequeño;pequeña", "small;little"]
 ]);

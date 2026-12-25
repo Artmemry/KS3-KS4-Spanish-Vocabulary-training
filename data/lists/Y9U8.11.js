@@ -26,5 +26,10 @@ BBA.list("Y9U8.11", [
   ["hablan", "they speak;they talk"],
   ["vive", "he lives;she lives;it lives"],
   ["viven", "they live"],
-  ["existe", "there is;exists;there exists"]
+  ["existe", "there is;exists;there exists"],
+  ["existen", "they exist;there are"],
+  ["la ciudad", "the city"],
+  ["la solución", "the solution"],
+  ["la tradición", "tradition"],
+  ["hay", "there is;there are"]
 ]);

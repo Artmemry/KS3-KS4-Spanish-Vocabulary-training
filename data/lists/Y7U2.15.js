@@ -32,5 +32,6 @@ BBA.list("Y7U2.15", [
   ["cerrada", "closed"],
   ["abierto", "open"],
   ["abierta", "open"],
-  ["quisiera", "I would like"]
+  ["quisiera", "I would like"],
+  ["¿Dónde está?", "Where is?"]
 ]);

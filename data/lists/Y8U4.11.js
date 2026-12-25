@@ -25,5 +25,7 @@ BBA.list("Y8U4.11", [
   ["prefiero quedarme en casa", "I prefer to stay at home"],
   ["¿Qué haces en verano?", "What do you do in summer?"],
   ["En verano, nado", "In summer, I swim"],
-  ["Odio cuando llueve", "I hate when it rains"]
+  ["Odio cuando llueve", "I hate when it rains"],
+  ["va a bañarse", "he is going to swim;she is going to swim"],
+  ["van a bañarse", "they are going to swim"]
 ]);

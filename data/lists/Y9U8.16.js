@@ -20,5 +20,15 @@ BBA.list("Y9U8.16", [
   ["participar", "to participate"],
   ["participo", "I participate"],
   ["participa", "she participates;he participates;it participates"],
-  ["participamos", "we participate"]
+  ["participamos", "we participate"],
+  ["luchar", "to fight"],
+  ["lucho", "I fight"],
+  ["lucha", "she fights;he fights;it fights"],
+  ["luchamos", "we fight"],
+  ["mejorar", "to improve"],
+  ["mejoro", "I improve"],
+  ["mejoramos", "we improve"],
+  ["cambiar", "to change"],
+  ["cambio", "I change"],
+  ["cambiamos", "we change"]
 ]);

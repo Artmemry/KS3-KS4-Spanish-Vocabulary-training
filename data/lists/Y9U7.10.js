@@ -33,5 +33,7 @@ BBA.list("Y9U7.10", [
   ["la amiga", "friend"],
   ["el año pasado", "last year"],
   ["el móvil", "mobile phone;mobile"],
-  ["la ropa", "clothes;clothing"]
+  ["la ropa", "clothes;clothing"],
+  ["celebra", "it celebrates;she celebrates;he celebrates"],
+  ["celebramos", "we celebrate;we celebrated"]
 ]);

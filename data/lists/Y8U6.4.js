@@ -15,9 +15,8 @@ BBA.list("Y8U6.4", [
   ["Voy al centro comercial", "I go to the shopping mall"],
   ["voy a", "I'm going to"],
   ["vas a", "you're going to"],
-  ["va a", "he's going to;she's going to"],
+  ["va a", "he's going to;she's going to;he's is going to"],
   ["vamos a", "we're going to"],
-  ["va a", "he's is going to;she's going to"],
   ["voy a ir", "I am going to go"],
   ["el año próximo voy a ir al club de ajedrez", "next year I am going to go to the chess club"],
   ["voy a aprender", "I am going to learn"],
@@ -46,5 +45,14 @@ BBA.list("Y8U6.4", [
   ["voy a ser abogado", "I am going to be a lawyer"],
   ["para tener éxito", "to be successful"],
   ["trabajar", "to work"],
-  ["Voy a la piscina", "I go to the pool"]
+  ["Voy a la piscina", "I go to the pool"],
+  ["el éxito;éxito", "success"],
+  ["el resultado", "result"],
+  ["tengo ganas de", "I feel like;I want"],
+  ["posible", "possible"],
+  ["el diploma", "diploma"],
+  ["la formación;formación", "training"],
+  ["espero", "I hope"],
+  ["un problema", "a problem"],
+  ["oportunidad", "opportunity"]
 ]);

@@ -39,5 +39,6 @@ BBA.list("Y9U7.12", [
   ["tiene el pelo negro", "he has black hair;she has black hair"],
   ["tiene los ojos marrones", "she has brown eyes;he has brown eyes"],
   ["positivo;positiva", "positive"],
-  ["triste", "sad"]
+  ["triste", "sad"],
+  ["me río;río", "I laugh"]
 ]);

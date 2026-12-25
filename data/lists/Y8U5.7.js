@@ -5,10 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U5.7", [
-  ["fui", "I went"],
-  ["ser;estar;to be", "to be;be"],
+  ["fui", "I went;I was"],
+  ["ser;estar", "to be;be"],
   ["fuiste", "you went;you were"],
-  ["fue", "he went;it was;she went;he was;she was"],
+  ["fue", "he went;it was;she went;he was;she was;it went"],
   ["fuimos", "we went;we were"],
   ["fueron", "they went;they were"],
   ["ir de vacaciones", "to go on holiday"],
@@ -33,5 +33,5 @@ BBA.list("Y8U5.7", [
   ["fue relajante", "it was relaxing"],
   ["fue emocionante", "it was exciting"],
   ["el año pasado", "last year"],
-  ["fue", "he/she/it went;he/she/it was"]
+  ["ir", "to go"]
 ]);

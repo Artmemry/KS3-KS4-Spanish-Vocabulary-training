@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y9U9.8", [
-  ["el cantante;la cantante", "the singer m;the singer f;singer"],
+  ["el cantante;la cantante", "the singer;singer"],
   ["el grupo;la banda", "the group;the band;group;band"],
   ["la canción", "the song;song"],
   ["la radio", "the radio;radio"],

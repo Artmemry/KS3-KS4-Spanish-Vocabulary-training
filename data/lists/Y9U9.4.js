@@ -55,9 +55,9 @@ BBA.list("Y9U9.4", [
   ["publicar", "To post;To publish"],
   ["Yo publico", "I post;I publish"],
   ["Tú publicas", "You post;You publish"],
-  ["Él publica", "He posts;He publishes"],
+  ["Él publica;ella publica", "He posts;He publishes;Posts;Publishes;She posts;She publishes"],
   ["Ella publica", "She posts;She publishes"],
-  ["él publica;ella publica", "Posts;Publishes"],
   ["Nosotros publicamos", "We post;We publish"],
-  ["Ellas publican;ellos publican", "They post;They publish"]
+  ["Ellas publican;ellos publican", "They post;They publish"],
+  ["Se puede", "One can;You can"]
 ]);

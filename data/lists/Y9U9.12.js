@@ -30,5 +30,6 @@ BBA.list("Y9U9.12", [
   ["está mirando", "he is looking at;she is looking at"],
   ["están mirando", "they are looking at"],
   ["me parece que", "it seems to me that;I think that"],
-  ["probablemente", "probably"]
+  ["probablemente", "probably"],
+  ["la foto;la fotografía", "the photo;the photograph;photo;photograph"]
 ]);

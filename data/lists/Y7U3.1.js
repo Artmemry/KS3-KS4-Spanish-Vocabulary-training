@@ -33,7 +33,7 @@ BBA.list("Y7U3.1", [
   ["¿Qué haces en clase de matemáticas?", "What do you do in maths lessons?"],
   ["en clase de matemáticas estudio geometría", "in maths class I study geometry"],
   ["el idioma", "the language"],
-  ["los idiomas", "the languages"],
+  ["los idiomas", "the languages;languages"],
   ["el alumno", "the pupil"],
   ["la alumna", "the pupil"]
 ]);

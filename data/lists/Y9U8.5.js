@@ -28,5 +28,8 @@ BBA.list("Y9U8.5", [
   ["eléctrico", "electric"],
   ["usar", "to use"],
   ["uso", "I use"],
-  ["usamos", "we use"]
+  ["usamos", "we use"],
+  ["común;comunes", "common"],
+  ["camino", "I walk"],
+  ["reciclar", "to recycle"]
 ]);

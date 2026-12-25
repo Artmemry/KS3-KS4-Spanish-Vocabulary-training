@@ -27,5 +27,8 @@ BBA.list("Y9U8.4", [
   ["nos parece", "it seems to us"],
   ["necesario", "necessary"],
   ["grave", "serious"],
-  ["común;comunes", "common"]
+  ["común;comunes", "common"],
+  ["creo", "I believe"],
+  ["creemos", "we believe"],
+  ["importante", "important"]
 ]);

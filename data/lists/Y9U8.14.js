@@ -28,5 +28,6 @@ BBA.list("Y9U8.14", [
   ["luchar", "to fight"],
   ["lucho", "I fight"],
   ["lucha", "she fights;it fights;he fights"],
-  ["luchamos", "we fight"]
+  ["luchamos", "we fight"],
+  ["el respeto", "respect"]
 ]);

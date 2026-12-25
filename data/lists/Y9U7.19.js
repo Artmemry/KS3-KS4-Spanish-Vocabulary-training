@@ -32,5 +32,10 @@ BBA.list("Y9U7.19", [
   ["gracias", "thank you;thanks"],
   ["antes de", "before"],
   ["ir", "to go"],
-  ["al hospital", "to the hospital"]
+  ["al hospital", "to the hospital"],
+  ["me he cortado;me corté", "I have cut myself"],
+  ["la mano;mano", "hand"],
+  ["la cabeza;cabeza", "head"],
+  ["jugar", "to play"],
+  ["llorar", "to cry"]
 ]);

@@ -24,5 +24,9 @@ BBA.list("Y9U8.7", [
   ["valoro", "I value"],
   ["valora", "she values;it values;he values"],
   ["valoramos", "we value"],
-  ["el futuro", "the future"]
+  ["el futuro", "the future"],
+  ["necesario", "necessary"],
+  ["es necesario", "it is necessary"],
+  ["la importancia", "importance"],
+  ["la vida", "life"]
 ]);

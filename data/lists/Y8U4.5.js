@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U4.5", [
-  ["hacer", "to do;to make"],
+  ["hacer", "to do;to make;do;make"],
   ["hago", "I do;I make"],
   ["haces", "you do;you make"],
   ["hace", "he does;she does;it does;he makes;she makes;it makes"],
@@ -13,9 +13,8 @@ BBA.list("Y8U4.5", [
   ["juega", "he plays;she plays;it plays"],
   ["jugamos", "we play;we played"],
   ["La tienda de deportes", "The sports shop"],
-  ["hacer", "do;make"],
-  ["practicar natación", "practice swimming"],
-  ["al centro de deportes", "to the sports center"],
+  ["practicar natación", "practise swimming"],
+  ["al centro de deportes", "to the sports centre"],
   ["hacer turismo", "to sightsee"],
   ["hacer una excursión", "to go on a trip"],
   ["hacer una formación", "to do training"],

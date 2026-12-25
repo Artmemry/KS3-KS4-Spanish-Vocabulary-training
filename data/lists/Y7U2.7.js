@@ -20,6 +20,10 @@ BBA.list("Y7U2.7", [
   ["nunca veo la tele porque es aburrido", "I never watch telly because it is boring"],
   ["la detesto", "I hate it"],
   ["lo detesto", "I hate it"],
-  ["los adoro", "I love them"],
-  ["las adoro", "I love them"]
+  ["los adoro;las adoro", "I love them"],
+  ["son", "they are"],
+  ["divertido", "fun"],
+  ["divertida", "fun"],
+  ["aburrido", "boring"],
+  ["aburrida", "boring"]
 ]);

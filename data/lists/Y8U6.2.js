@@ -6,9 +6,9 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U6.2", [
   ["A mi hermano le gusta escuchar música", "My brother likes listening to music"],
-  ["el teatro", "theater"],
+  ["el teatro;un teatro", "theatre;the theatre;a theatre"],
   ["por la mañana", "in the morning"],
-  ["por la tarde", "in the afternoon"],
+  ["por la tarde", "in the afternoon;in the evening"],
   ["mañana por la mañana", "tomorrow morning"],
   ["sábado por la mañana", "Saturday morning"],
   ["saber hablar español", "to know how to speak Spanish"],
@@ -19,7 +19,7 @@ BBA.list("Y8U6.2", [
   ["el inglés", "English"],
   ["la historia", "history"],
   ["la geografía", "geography"],
-  ["el arte", "art"],
+  ["el arte;un arte", "art;the art;an art"],
   ["la educación física", "PE;physical education"],
   ["la música", "music"],
   ["la religión", "RE"],
@@ -28,7 +28,13 @@ BBA.list("Y8U6.2", [
   ["Estudio historia", "I study history"],
   ["El inglés es más fácil", "English is easier"],
   ["Drama es peor que música", "Drama is worse than music"],
-  ["el arte;un arte", "the art;an art;art"],
   ["prefieres;¿prefieres?", "you prefer;do you prefer?"],
-  ["el teatro;un teatro", "the theatre;theater;a theatre;a theater;theatre"]
+  ["drama", "drama"],
+  ["estudio", "I study"],
+  ["estudias", "you study"],
+  ["estudia", "he studies;she studies"],
+  ["estudiamos", "we study"],
+  ["estudian", "they study"],
+  ["recibir malas notas", "to receive bad grades"],
+  ["no es difícil", "it is not difficult"]
 ]);

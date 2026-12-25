@@ -1,4 +1,4 @@
-/* Y8U4.16 — cuánto cuesta - practicing numbers and dialogue
+/* Y8U4.16 — cuánto cuesta - practising numbers and dialogue
    Year 8 · Unidad 4 — Mi modelo y mis pasatiempos — role models and free time
    One pair per line: ["Spanish", "English"]. Separate interchangeable
    forms with a semicolon — "el chico;un chico" / "the boy;a boy;boy".

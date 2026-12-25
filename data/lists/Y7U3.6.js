@@ -53,5 +53,11 @@ BBA.list("Y7U3.6", [
   ["la imagen", "the image"],
   ["la foto", "the photo"],
   ["en primer plano", "in the foreground"],
-  ["en segundo plano", "in the background"]
+  ["en segundo plano", "in the background"],
+  ["serio", "serious"],
+  ["seria", "serious"],
+  ["simpático", "nice"],
+  ["simpática", "nice"],
+  ["antipático", "unfriendly"],
+  ["antipática", "unfriendly"]
 ]);
