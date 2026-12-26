@@ -126,6 +126,7 @@ const T={
   selfOk:"Mi versión también vale", selfDone:"Aceptada ✓",
   phraseNear:"Right meaning — but the exact wording is the one below.",
   enTypo:"Right — small spelling slip.",
+  sameNote:v=>["Your answer “",v,"” is right too. In this list:"],
   altNote:v=>["Your answer “",v,"”"+" is also in your lists with this meaning — both count."],
   sibNote:"Also in your lists with this meaning: ",
   sessDone:"Sesión terminada", qs:"preguntas", right:"acertadas", prec:"precisión",
@@ -248,6 +249,7 @@ window.BBA = {
       byId[e.id]=e; out.push(e); indexEntry(e);
     });
     LISTS[lessonId]=out; LOADED[lessonId]=true;
+    if(out.length) tidyProgress(lessonId,out);
     const L = (UNITS[meta.unit]||{lessons:{}}).lessons[lessonId];
     if(L){ L.ids=out.map(e=>e.id); L.loaded=true;
            /* the count in index.js is a hint; the list itself is the truth */
@@ -256,6 +258,22 @@ window.BBA = {
     (PENDING[lessonId]||[]).forEach(fn=>fn()); delete PENDING[lessonId];
   }
 };
+/* A list can be corrected after a student has practised it. Progress saved for a word that
+   is no longer there goes to its new form ("autobús" → "el autobús") when there is one,
+   and is dropped when there is none, so that Review never asks for a word it cannot show. */
+const MOVED={};
+function tidyProgress(lid,out){
+  try{
+    const here={}, heir={}; out.forEach(e=>{ here[e.id]=1; });
+    out.forEach(e=>e[K].forEach(f=>[f,f.replace(CFG.artRe,"")].forEach(w=>{ const id=lid+":"+wordId(w); if(!here[id]) heir[id]=e.id; })));
+    let n=0;
+    Object.keys(S.srs).forEach(k=>{ if(k.indexOf(lid+":")!==0) return;
+      const i=k.lastIndexOf("|"), id=k.slice(0,i), d=k.slice(i); if(here[id]) return;
+      const h=heir[id]; if(h) MOVED[id]=h; if(h && !S.srs[h+d]) S.srs[h+d]=S.srs[k];
+      delete S.srs[k]; n++; });
+    if(n) save();
+  }catch(e){}
+}
 /* Fetch by <script> rather than fetch(), so the site still works when it is
    opened from a folder rather than served. A list that will not load is
    reported once and treated as empty, so one bad file cannot stop a lesson. */
@@ -855,6 +873,21 @@ function frTiers(raw, variants, allowFuzzy){
     return {q:3,msg:T.typoTier,cls:"good"};
   return null;
 }
+const FUT_IRR={tendr:"tener",podr:"poder",pondr:"poner",saldr:"salir",vendr:"venir",har:"hacer",dir:"decir",querr:"querer",sabr:"saber",habr:"haber",cabr:"caber",valdr:"valer"};
+/* one sentence, two good ways to say it: both sides are brought to the same form */
+function sameSaying(s){
+  let t=normFr(s).replace(/^(yo|tú|él|ella|usted|nosotros|nosotras|vosotros|vosotras|ellos|ellas|ustedes) (?=\S)/,"");
+  t=t.replace(/^(tengo que|debo) /,"MUST1 ").replace(/^(tenemos que|debemos) /,"MUST4 ").replace(/^(hay que|se debe|debes|tienes que|es necesario) /,"MUST ");
+  t=t.replace(/^(puedes|es posible) (?=\S+[aei]r)/,"se puede ").replace(/^(creo|opino|me parece) que /,"pienso que ").replace(/^(comenz|empiez|comienz)/,"empez");
+  const P={voy:1,vas:2,va:3,vamos:4,vais:5,van:6}, Q={"é":1,"ás":2,"á":3,emos:4,"éis":5,"án":6};
+  t=t.replace(/^(voy|vas|va|vamos|vais|van) a (\S+[aeií]r)(?=\s|$)/,(m,p,i)=>"FUT"+P[p]+" "+i);
+  t=t.replace(/^(\S+r)(éis|emos|é|ás|á|án)(?=\s|$)/,(m,st,e)=>"FUT"+Q[e]+" "+(FUT_IRR[st]||st));
+  return t;
+}
+/* data/synonyms.js, part "to": more answers for one English prompt */
+const TO_IDX={};
+const toKey=g=>{ const t=String(g).toLowerCase().trim(); return (/^to\s/.test(t)?"to ":"")+xCanonEn(t).replace(/[?!.]+$/,"").trim(); };
+Object.keys(_SY.to||{}).forEach(k=>{ const n=toKey(k); TO_IDX[n]=(TO_IDX[n]||[]).concat(_SY.to[k].split(";").map(x=>x.trim()).filter(Boolean)); });
 /* the same English word in lists that are not open (data/synonyms.js, part "x") */
 function xSibs(gloss, entry){
   const k=(/^to\s/i.test(gloss)?"to ":"")+xCanonEn(gloss), own=new Set(entry[K].map(normFr));
@@ -877,7 +910,11 @@ function checkFr(ans, entry, promptedGloss){
     if(gsib) return {...gsib, alt:s};
   }
   // curated synonym layer: any interchangeable form for this entry's sense
-  const syn=synVariants(entry);
+  const own4=entry[K].map(normFr);
+  const syn=[...new Set((TO_IDX[toKey(promptedGloss||entry.en[0])]||[]).filter(w=>!own4.includes(normFr(w))).concat(synVariants(entry)))];
+  /* near future for simple future, "on doit" for "il faut", "j'aime la ville" for "la ville me plaît"… */
+  const said=stripAcc(sameSaying(raw));
+  if(entry[K].some(v=>/\s|r(ai|as|a|ons|ez|ont|é|ás|á|emos|éis|án)$/.test(normFr(v)) && stripAcc(sameSaying(v))===said)) return {q:5,msg:T.exact,cls:"good",altTxt:ans.trim()};
   for(const w of syn){
     const hit=frTiers(raw, [w], false);
     if(hit) return {...hit, altTxt:w};
@@ -901,8 +938,7 @@ function checkFr(ans, entry, promptedGloss){
     let best={r:0,p:0,n:0};
     entry[K].concat(syn).forEach(v=>{ const t=tgToks(v); const s=overlap(tgToks(ans),t);
       if(s.r>best.r||(s.r===best.r&&s.p>best.p)) best={...s,n:t.length}; });
-    const bar=phraseBars(best.n);
-    if(best.r>=bar.part && best.p>=0.25) return {q:3,msg:T.phraseNear,cls:"good"};
+    if(best.r>=(best.n<=4?1:0.8) && best.p>=0.6) return {q:3,msg:T.phraseNear,cls:"good"};
   }
   return {q:1,msg:T.wrong,cls:"bad"};
 }
@@ -1554,7 +1590,10 @@ function renderRevisionConfig(){
       el("div",{class:"btn-row"},el("button",{class:"btn primary",onclick:()=>{
         sess={queue:due.slice(0,revLen),i:0,ok:0,wrong:[],back:renderRevisionConfig,label:T.reviewLabel,view:"#view-revision",lid:"rev",silent:false};
         busy($("#view-revision"));
-        loadLists(sess.queue.map(x=>lessonOf(x.id))).then(renderQ);
+        loadLists(sess.queue.map(x=>lessonOf(x.id))).then(()=>{
+          sess.queue=sess.queue.map(x=>MOVED[x.id]?{id:MOVED[x.id],dir:x.dir}:x).filter(x=>byId[x.id]);
+          if(sess.queue.length) renderQ(); else renderRevisionConfig();
+        });
       }},T.start))):document.createComment("sin repaso pendiente"));
 }
 
@@ -1592,6 +1631,7 @@ function renderExamConfig(){
 function renderQ(){
   const v=$(sess.view);
   hidePad();
+  while(sess.i<sess.queue.length && !byId[sess.queue[sess.i].id]) sess.queue.splice(sess.i,1);   // a word that has left its list
   if(sess.i>=sess.queue.length)return sess.silent?examEnd(v):sessionEnd(v);
   v.innerHTML="";
   const p=pct(sess.i,sess.queue.length);
@@ -1648,7 +1688,7 @@ function renderQ(){
     const fb=el("div",{class:"feedback "+res.cls},res.msg,
         sibs? el("span",{class:"note"},T.sibNote,sibs):null,
         res.alt? el("span",{class:"note"},...T.altNote(res.alt[K][0])):
-        res.altTxt? el("span",{class:"note"},...T.altNote(res.altTxt)):null,
+        res.altTxt? el("span",{class:"note"},...T.sameNote(res.altTxt)):null,
         el("span",{class:"note"},
           el("b",null,e[K].join(" ; "))," ",speakBtn(e[K][0],true)," — ",e.en.join(" ; ")));
     /* Translation of a phrase has many valid renderings; where the automatic
