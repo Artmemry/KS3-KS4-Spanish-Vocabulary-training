@@ -11,7 +11,7 @@ BBA.list("Y10U1.1", [
   ["no mucho", "not much"],
   ["la comedia", "comedy"],
   ["el documental", "documentary"],
-  ["la realidad;la telerrealidad", "reality;reality TV"],
+  ["la realidad", "reality"],
   ["las noticias", "news"],
   ["el programa", "programme"],
   ["la serie", "series"],
