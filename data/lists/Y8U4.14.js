@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U4.14", [
-  ["a la piscina", "to the pool;piscina is a feminine noun"],
+  ["a la piscina", "to the pool"],
   ["la piscina;piscina;una piscina", "swimming pool;pool;the swimming pool;a swimming pool"],
   ["el café;un café", "café;cafe;the café;a café;a cafe;the coffee;a coffee;coffee"],
   ["ir al cine", "to go to the cinema"],

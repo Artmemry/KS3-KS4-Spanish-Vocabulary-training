@@ -28,7 +28,6 @@ BBA.list("Y8UX.8", [
   ["el oeste;un oeste", "the west;a west;west"],
   ["la costa;una costa", "the coast;a coast;coast"],
   ["famoso", "famous"],
-  ["Spanish", "British English"],
   ["el monumento;un monumento", "the monument;a monument;monument"],
   ["el sitio;un sitio", "the place;site;a place;a site;place"],
   ["el recuerdo;un recuerdo", "the souvenir;memory;a souvenir;a memory;souvenir"],

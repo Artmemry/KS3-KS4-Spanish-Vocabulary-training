@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U4.19", [
-  ["al parque", "to the park;parque is a feminine noun"],
+  ["al parque", "to the park"],
   ["el centro comercial;centro comercial", "shopping centre;mall"],
   ["al centro comercial", "to the shopping centre;to the shopping mall;to the mall"],
   ["el estadio;un estadio", "stadium;the stadium;a stadium"],
