@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocab Practice · Spanish · Years 7–11 · BBA</title>
+<meta name="description" content="Spanish vocabulary for Years 7 to 11 at BBA: the word list from every lesson, typed answers in both directions, progress you can send to your teacher.">
+<link rel="stylesheet" href="style.css">
+<style>#bba-theme-btn{left:auto!important;right:12px!important}</style>
+</head>
+<body>
+<header class="site">
+  <div class="site-inner">
+    <div>
+      <div class="brand">Vocab Practice</div>
+      <div class="brand-sub">Spanish · Years 7–11 · BBA</div>
+    </div>
+    <nav class="tabs" aria-label="Main navigation">
+      <button id="tab-accueil" aria-selected="true">Home</button>
+      <button id="tab-revision" aria-selected="false">Review</button>
+      <button id="tab-examen" aria-selected="false">Self-check</button>
+      <button id="tab-suivi" aria-selected="false">Progress</button>
+    </nav>
+  </div>
+</header>
+
+<div id="sendbar" class="sendbar hidden" role="status"></div>
+<div id="taskbar" class="sendbar hidden" role="status"></div>
+
+<main>
+  <section id="view-accueil"></section>
+  <section id="view-revision" class="hidden"></section>
+  <section id="view-examen" class="hidden"></section>
+  <section id="view-suivi" class="hidden"></section>
+</main>
+
+<footer class="site">
+  <span>Vocab Practice — every word list from your Spanish lessons, in one place.</span>
+  · Progress is saved on this device.
+  · <a href="https://artmemry.github.io/A-Level-French-BBA/teacher.html" class="teacher-link" rel="noopener">Teacher area</a>
+</footer>
+
+<script src="bba-theme.js"></script>
+<script src="data/index.js"></script>
+<script src="data/synonyms.js"></script>
+<script src="data/genero.js"></script>
+<script src="assignments.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
