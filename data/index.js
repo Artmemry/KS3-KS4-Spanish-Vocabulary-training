@@ -596,47 +596,47 @@ window.BBA_INDEX = {
     },
     {
      "l": "Y9U7.11",
-     "t": "(Lesson 12 in sequence): SP Y9 Unit 7 — Photocard description of a wedding",
+     "t": "Photocard: describing a wedding",
      "n": 29
     },
     {
      "l": "Y9U7.12",
-     "t": "(Lesson 13 in sequence): SP Y9 Unit 7 — How to talk about best friend",
+     "t": "Talking about your best friend",
      "n": 36
     },
     {
      "l": "Y9U7.13",
-     "t": "(Lesson 14 in sequence): SP Y9 Unit 7 — How to talk about friendships",
+     "t": "Talking about friendships",
      "n": 24
     },
     {
      "l": "Y9U7.14",
-     "t": "(Lesson 15 in sequence): SP Y9 Unit 7 — Introduction of some social issues",
+     "t": "Social issues: introduction",
      "n": 25
     },
     {
      "l": "Y9U7.15",
-     "t": "(Lesson 16 in sequence): SP Y9 Unit 7 — Introduce some adjectives related to identity",
+     "t": "Identity: adjectives",
      "n": 26
     },
     {
      "l": "Y9U7.16",
-     "t": "(Lesson 17 in sequence): SP Y9 Unit 7 — Introduce body parts",
+     "t": "Body parts",
      "n": 27
     },
     {
      "l": "Y9U7.17",
-     "t": "(Lesson 18 in sequence): SP Y9 Unit 7 — How to say something hurts / injuries",
+     "t": "Saying something hurts / injuries",
      "n": 19
     },
     {
      "l": "Y9U7.18",
-     "t": "(Lesson 21 in sequence): SP Y9 Unit 7 — Role-play - at the doctor/pharmacy",
+     "t": "Role play: at the doctor / pharmacy",
      "n": 25
     },
     {
      "l": "Y9U7.19",
-     "t": "(Lesson 22 in sequence): SP Y9 Unit 7 — How to describe an accident",
+     "t": "Describing an accident",
      "n": 33
     }
    ]
@@ -785,7 +785,7 @@ window.BBA_INDEX = {
     },
     {
      "l": "Y9U9.11",
-     "t": "El Imperfecto — Textos más Lagos",
+     "t": "El Imperfecto — Textos más Largos",
      "n": 24
     },
     {
@@ -1071,7 +1071,7 @@ window.BBA_INDEX = {
     },
     {
      "l": "Y10U3.15",
-     "t": "3.1 · 2.6 What sports did you use to do when you were younger? Tu faisais du sport quand tu étais petit.e?",
+     "t": "3.1 · 2.6 What sports did you use to do when you were younger? ¿Qué deportes hacías cuando eras más joven?",
      "n": 9
     },
     {
