@@ -14,7 +14,7 @@ BBA.list("Y7U1.2", [
   ["lee", "read"],
   ["habla", "speak"],
   ["en silencio", "in silence"],
-  ["saca tu libro", "take out your book"],
+  ["saca tu libro", "take your book out;take out your book;get your book out"],
   ["guarda tu libro", "put away your book"],
   ["mira la pizarra", "look at the board"],
   ["repite", "repeat"]

@@ -25,7 +25,7 @@ BBA.list("Y8U6.6", [
   ["trabajamos", "we work"],
   ["el empleado", "the employee"],
   ["la reunión", "the meeting"],
-  ["el horario", "the schedule"],
+  ["el horario", "the timetable;the schedule;timetable;schedule"],
   ["el contrato", "the contract"],
   ["el puesto", "the position"],
   ["la entrevista", "the interview"],

@@ -5,18 +5,18 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8UX.3", [
-  ["practicas", "you practice"],
+  ["practicas", "you practise;you practice"],
   ["baila", "he dances;she dances"],
   ["canta", "he sings;she sings"],
-  ["practica", "he practices;she practices"],
+  ["practica", "he practises;she practises;he practices;she practices"],
   ["toca", "he plays (instrument);she plays (instrument);he plays;she plays"],
   ["bailamos", "we dance"],
   ["cantamos", "we sing"],
-  ["practicamos", "we practice"],
+  ["practicamos", "we practise;we practice"],
   ["tocamos", "we play (instruments)"],
   ["bailan", "they dance"],
   ["cantan", "they sing"],
-  ["practican", "they practice"],
+  ["practican", "they practise;they practice"],
   ["tocan", "they play (instruments)"],
   ["el equipo", "the team"],
   ["el deporte", "the sport"],

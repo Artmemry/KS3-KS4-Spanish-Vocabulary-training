@@ -16,7 +16,7 @@ BBA.list("Y8U4.12", [
   ["cantar", "sing"],
   ["bailar", "dance"],
   ["jugar", "play;to play"],
-  ["practicar", "practice"],
+  ["practicar", "to practise;practise;practice"],
   ["sí, vamos", "yes, let's go;yes let's go"],
   ["Vamos juntos", "Let's go together"]
 ]);

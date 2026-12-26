@@ -13,7 +13,7 @@ BBA.list("Y10U4.11", [
   ["pronto", "soon"],
   ["temprano", "early"],
   ["escuela", "school"],
-  ["instituto", "high school"],
+  ["instituto", "secondary school;high school;school"],
   ["comienzo", "start"],
   ["colegio;el colegio", "school"],
   ["lunes", "Monday"],

@@ -34,7 +34,7 @@ BBA.list("Y9U9.4", [
   ["Comprar en línea", "Buy online"],
   ["Hacer amigos", "Make friends"],
   ["Perder el tiempo", "Waste time"],
-  ["Estoy seguro;estoy segura", "I am safe"],
+  ["Estoy seguro;estoy segura", "I am sure;I am certain;I am safe"],
   ["estar seguro;estar segura", "to be safe"],
   ["Tener acceso a", "Have access to"],
   ["Compartir información", "Share information"],
