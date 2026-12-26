@@ -855,6 +855,11 @@ function frTiers(raw, variants, allowFuzzy){
     return {q:3,msg:T.typoTier,cls:"good"};
   return null;
 }
+/* the same English word in lists that are not open (data/synonyms.js, part "x") */
+function xSibs(gloss, entry){
+  const k=(/^to\s/i.test(gloss)?"to ":"")+xCanonEn(gloss), own=new Set(entry[K].map(normFr));
+  return ((_SY.x||{})[k]||"").split(";").filter(f=>f&&!own.has(normFr(f))).map(f=>({id:"x:"+f,[K]:[f],en:[gloss]}));
+}
 function checkFr(ans, entry, promptedGloss){
   const raw=normFr(ans); if(!raw)return null;
   const rawForm=stripAcc(stripArt(raw));
@@ -864,7 +869,7 @@ function checkFr(ans, entry, promptedGloss){
   const gen=genderTier(raw, entry[K], entry);
   if(gen && (!own || own.q<4)) return gen;
   if(own) return own;
-  const sibs=(GLOSS_TO_ENTRIES[xCanonEn(promptedGloss||entry.en[0])]||[]).filter(x=>x.id!==entry.id);
+  const sibs=(GLOSS_TO_ENTRIES[xCanonEn(promptedGloss||entry.en[0])]||[]).filter(x=>x.id!==entry.id).concat(xSibs(promptedGloss||entry.en[0], entry));
   for(const s of sibs){
     const hit=frTiers(raw, s[K], false);
     if(hit) return {...hit, alt:s};
