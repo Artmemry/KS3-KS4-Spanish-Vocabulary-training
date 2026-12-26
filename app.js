@@ -386,7 +386,45 @@ function expandEn(s){
    .replace(/\b(\w+)'re\b/g,"$1 are")
    .replace(/\b(\w+)'d\b/g,"$1 would");
 }
-function normEn(s){return expandEn(s.toLowerCase().replace(/’/g,"'")).replace(/-/g," ").replace(/(\w)iz(e[sdr]?|ing|ation)\b/g,"$1is$2").replace(/\s*\([^)]*\)/g,"").replace(/\.{3}$/,"").replace(/[!?.]+$/,"").replace(/\s+/g," ").trim()}
+/* The same English word in other clothes: bike / bicycle, mum / mother, I have got / I have,
+   center / centre. Both the expected answer and the student's go through it. */
+const EN_SAME=[[/\b(have|has|had) got\b/g,"$1"],[/\b(he|she|it|who) is got\b/g,"$1 has"],[/\bok\b/g,"okay"],[/\balright\b/g,"all right"],
+ [/\b(mum|mom|mummy)\b/g,"mother"],[/\b(dad|daddy)\b/g,"father"],[/\b(step)(mum|mom)\b/g,"stepmother"],[/\bstepdad\b/g,"stepfather"],
+ [/\b(grandma|granny|gran|nan|nana)\b/g,"grandmother"],[/\b(grandad|granddad|grandpa)\b/g,"grandfather"],[/\bgrandmothers? and grandfathers?\b/g,"grandparents"],
+ [/\bkid(s?)\b/g,(m,p)=>p?"children":"child"],[/\bbrothers and sisters\b/g,"siblings"],
+ [/\bbike(s?)\b/g,"bicycle$1"],[/\b(tv|telly)(s?)\b/g,"television$2"],[/\bphotograph(s?)\b/g,"photo$1"],[/\bmovie(s?)\b/g,"film$1"],
+ [/\bexercise book(s?)\b/g,"notebook$1"],[/\bmath(ematics)?\b/g,"maths"],[/\bsoccer\b/g,"football"],[/\bpractice/g,"practise"],
+ [/\bbegin(s?)\b/g,"start$1"],[/\bfinish(es)?\b/g,(m,p)=>p?"ends":"end"],[/\blarge\b/g,"big"],[/\b(close|near) to\b/g,"near"],
+ [/\b(detest|cannot stand|can not stand)\b/g,"hate"],[/\bnobody\b/g,"no one"],[/\b(every|some|any)body\b/g,"$1one"],
+ [/\bon the weekend\b/g,"at the weekend"],
+ [/\b(colo|favo|neighbo|flavo|hono|humo)r(?=\b|s\b|ite|ful|hood|ed)/g,"$1ur"],[/\bcenter(s?)\b/g,"centre$1"],[/\btheater(s?)\b/g,"theatre$1"],
+ [/\bgray\b/g,"grey"],[/\btravel(ed|ing|er)\b/g,"travell$1"],[/\bairplane(s?)\b/g,"aeroplane$1"],[/\bsidewalk(s?)\b/g,"pavement$1"],[/\belevator(s?)\b/g,"lift$1"]];
+/* Short and long forms of one verb: stand / stand up, sit / sit down, throw / throw away.
+   Only pairs where the little word changes nothing: "get up", "put on", "go out",
+   "look for", "ask for" and "give back" are never shortened. */
+EN_SAME.push([/\b(st[ao]nd\w*|stood|w[ao]ke\w*|waking|hurr\w+|tid\w+|clean\w*|split\w*|meet\w*|met|sav\w+|gr[oe]w\w*|fill\w*|add\w*|finish\w*|join\w*) up\b/g,"$1"],
+ [/\b(sit\w*|sat|fall\w*|fell|writ\w+|wrote|slow\w*|calm\w*) down\b/g,"$1"],[/\b(thr[oe]w\w*) (away|out)\b/g,"$1"],[/\b(fill\w*) (in|out)\b/g,"$1"],[/\bprint(s|ed|ing)? out\b/g,"print$1"],
+ [/\b(look(?:s|ed|ing)?) at\b/g,"$1"],[/\b(listen(?:s|ed|ing)?) to\b/g,"$1"],[/\b(search(?:es|ed|ing)?) for\b/g,"$1"],[/\b(wait(?:s|ed|ing)?) for\b/g,"$1"],[/\b(pay(?:s|ing)?|paid) for\b/g,"$1"],
+ [/\bswitch(es|ed|ing)? (off|on)\b/g,(m,e,p)=>"turn"+(e==="es"?"s":e||"")+" "+p],[/\bshut(s?)\b/g,"close$1"],[/\btalk(s|ing)?\b/g,"speak$1"],
+ [/\bfinished\b/g,"ended"],[/\bfinishing\b/g,"ending"],[/\beach\b/g,"every"],[/\beveryday\b/g,"every day"],
+ [/\b(outdoor )?swimming pool(s?)\b/g,"$1pool$2"],[/\bstore(s?)\b/g,"shop$1"],[/\bhad to\b/g,"had to"],
+ [/\b(do|does|did) (my|your|his|her|our|their|the) homework\b/g,"$1 homework"]);
+/* "como" is "I eat" and "I am eating": the -ing form is right for any plain present.
+   It is not accepted the other way round for "estoy comiendo". */
+const PROG=/^(i|you|he|she|it|we|they) (?:am|are|is) (?!going to )(\w{2,}ing)\b/;
+const PAST_FORM=CFG.key==="es"?/^(yo |tú |él |ella )?(puse|pusiste|puso|pusimos|pusieron|leí|leíste|leyó|leyeron|corté|cortaste|cortó|cortaron)\b/
+  :/^(j'ai|tu as|il a|elle a|on a|nous avons|vous avez|ils ont|elles ont) \S/;
+function plainPresent(raw, entry){
+  const m=raw.match(PROG); if(!m||entry[K].some(f=>PAST_FORM.test(normFr(f)))) return [];
+  const st=m[2].slice(0,-3), rest=raw.slice(m[0].length), c=[st,st+"e"];
+  if(/([a-z])\1$/.test(st)) c.push(st.slice(0,-1));
+  if(/y$/.test(st)) c.push(st.slice(0,-1)+"ie");
+  const out=[]; c.forEach(b=>{ if(/^(he|she|it)$/.test(m[1])){ ["s","es"].forEach(x=>out.push(m[1]+" "+b+x+rest)); if(/y$/.test(b)) out.push(m[1]+" "+b.slice(0,-1)+"ies"+rest); } else out.push(m[1]+" "+b+rest); });
+  return out;
+}
+function sameEn(s){ EN_SAME.forEach(p=>{ s=s.replace(p[0],p[1]); }); return s; }
+function normEn(s){return sameEn(normEn0(s)).replace(/\s+/g," ").trim()}
+function normEn0(s){return expandEn(s.toLowerCase().replace(/’/g,"'")).replace(/-/g," ").replace(/(\w)iz(e[sdr]?|ing|ation)\b/g,"$1is$2").replace(/\s*\([^)]*\)/g,"").replace(/\.{3}$/,"").replace(/[!?.]+$/,"").replace(/\s+/g," ").trim()}
 
 /* ───────── phrase marking ─────────
    Items of 4+ words (quotations, expressions) are marked on MEANING, not wording:
@@ -468,7 +506,7 @@ function bestOverlap(ans, list, tokFn){
   list.forEach(x=>{ const s=overlap(tokFn(ans), tokFn(x)); if(s.r>best.r||(s.r===best.r&&s.p>best.p)) best=s; });
   return best;
 }
-function stripEnLead(s){return s.replace(/^(the |a |an |to )/,"")}
+function stripEnLead(s){return s.replace(/^(a pair of |some |the |a |an |to )/,"")}
 /* Two English words are the same word if stripping a regular inflection from
    each leaves a shared stem of at least three letters. This accepts
    unify/unified/unifies/unifying and refuses manage/manager, person/personal. */
@@ -534,7 +572,7 @@ function nearMiss(a,b){ // grammar-safe: suffix zone (last 2 chars of each word)
     if(Math.max(wa.length,wb.length)<5) return false;
     if(wa.slice(-2)!==wb.slice(-2)) return false;
     const d=levDist(wa.slice(0,-2), wb.slice(0,-2), 2);
-    if(d>2) return false;
+    if(d>2 || (d>1 && Math.max(wa.length,wb.length)<8)) return false;   // mother is not a slip for father
     edits+=d; if(edits>phraseTol) return false;
   }
   return edits>0 && edits<=phraseTol;
@@ -600,6 +638,20 @@ function gateOk(gate, entry){
   if(!gate||!gate.length) return true;
   const gl=entry.en.map(xCanonEn);
   return gate.some(g=>gl.some(x=>x===g||new RegExp("(^|\\s)"+g.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|\\s)").test(x)));
+}
+/* "es" / "fr" part of the layer: English answers tied to one Spanish or French word */
+const _MORE=_SY.es||_SY.fr||{};
+const ALSO={}, ALSO_EXACT={};
+Object.keys(_MORE).forEach(k=>{
+  const v=_MORE[k].split(";").map(x=>x.trim()).filter(Boolean);
+  if(k[0]==="!"){ ALSO_EXACT[normFr(k.slice(1))]=v; return; }
+  const forms=/o\/a$/.test(k)?["o","a","os","as"].map(e=>k.slice(0,-3)+e):k.split(";").map(x=>x.trim());
+  forms.forEach(f=>{ const n=stripArt(normFr(f)); ALSO[n]=(ALSO[n]||[]).concat(v); });
+});
+function alsoEn(entry){
+  let out=[];
+  entry[K].forEach(f=>{ const n=normFr(f); if(/^lo /.test(n)) return; out=out.concat(ALSO_EXACT[n]||ALSO[stripArt(n)]||[]); });
+  return out;
 }
 function synVariants(entry){
   const own=new Set(entry[K].map(synNorm)), out=[];
@@ -857,6 +909,12 @@ function checkEn(ans, entry){
   const vars=[...pool].map(normEn);
   if(vars.includes(raw)||vars.map(stripEnLead).includes(stripEnLead(raw)))
     return {q:5,msg:T.exact,cls:"good"};
+  /* the hand-made alternatives: the word itself or a slip in it, but a word that
+     is taught elsewhere is never read as a slip (lively is not lovely) */
+  const also=alsoEn(entry).map(g=>stripEnLead(normEn(g))), rawBare=stripEnLead(raw);
+  if(also.includes(rawBare)) return {q:5,msg:T.exact,cls:"good"};
+  const now=plainPresent(raw,entry); if(now.length && vars.concat(also).some(v=>now.includes(v))) return {q:5,msg:T.exact,cls:"good"};
+  if(!GLOSS_TO_ENTRIES[xCanonEn(ans)] && also.some(v=>nearMiss(v,rawBare))) return {q:4,msg:T.enTypo,cls:"good"};
   if(vars.some(v=>nearMiss(stripEnLead(v),stripEnLead(raw))))
     return {q:4,msg:T.enTypo,cls:"good"};
   /* Same word, another form: unify / unifies / unified / unifying. Only real
