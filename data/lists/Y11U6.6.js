@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.6", [
   ["urbano", "urban;city;town"],
-  ["el tráfico;un tráfico;tráfico", "the traffic;the congestion;traffic"],
+  ["el tráfico;tráfico", "the traffic;the congestion;traffic"],
   ["nos encontramos con", "we met up with"],
   ["el camino;camino", "path;way;route;road"],
   ["encontramos", "we found"],

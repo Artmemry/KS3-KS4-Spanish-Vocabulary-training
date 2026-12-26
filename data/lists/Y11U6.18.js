@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.18", [
   ["el conflicto;un conflicto", "the conflict;a conflict;the dispute;a dispute"],
-  ["el hambre;un hambre", "the hunger;hunger;the famine;famine;starvation"],
+  ["el hambre", "the hunger;hunger;the famine;famine;starvation"],
   ["¿Qué?", "What?"],
   ["¿Cuál?", "Which...?"],
   ["común;comunes", "common"],

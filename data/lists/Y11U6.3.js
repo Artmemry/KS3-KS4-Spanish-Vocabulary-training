@@ -6,11 +6,11 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.3", [
   ["climático", "climate;climatic"],
-  ["el aire;un aire", "the air;air"],
+  ["el aire", "the air;air"],
   ["la temperatura;una temperatura", "the temperature;a temperature"],
   ["el clima;un clima", "the climate;a climate"],
   ["la primavera;una primavera", "the spring;a spring;spring"],
-  ["la nieve;una nieve", "the snow;snow"],
+  ["la nieve", "the snow;snow"],
   ["el otoño;un otoño", "the autumn;an autumn"],
   ["el norte", "the north"],
   ["el sur", "the south;south"],

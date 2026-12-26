@@ -5,9 +5,9 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8UX.9", [
-  ["el turismo;un turismo", "the tourism;a tourism;tourism"],
+  ["el turismo", "the tourism;tourism"],
   ["el turista;un turista;la turista;una turista", "the tourist;a tourist;tourist"],
-  ["la arquitectura;una arquitectura", "the architecture;an architecture;architecture"],
+  ["la arquitectura", "the architecture;architecture"],
   ["la cultura;una cultura", "the culture;a culture;culture"],
   ["fantástico", "fantastic"],
   ["maravilloso;maravillosa", "marvellous;marvelous;wonderful"],

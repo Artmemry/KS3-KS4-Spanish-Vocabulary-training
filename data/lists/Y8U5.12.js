@@ -34,7 +34,7 @@ BBA.list("Y8U5.12", [
   ["la llegada;una llegada", "the arrival;an arrival;arrival"],
   ["el retraso;un retraso", "the delay;a delay;delay"],
   ["el pasajero;un pasajero;la pasajera;una pasajera", "the passenger;a passenger;passenger"],
-  ["el equipaje de mano;un equipaje de mano", "the hand luggage;a hand luggage;hand luggage"],
+  ["el equipaje de mano", "the hand luggage;hand luggage"],
   ["billete", "ticket"],
   ["estación", "station"],
   ["aeropuerto", "airport"],

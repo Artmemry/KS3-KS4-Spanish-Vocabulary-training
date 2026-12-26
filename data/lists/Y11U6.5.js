@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.5", [
-  ["la arena;una arena", "the sand;sand"],
+  ["la arena", "the sand;sand"],
   ["el paisaje;un paisaje", "the landscape;a landscape;the scenery;the countryside"],
   ["la isla;una isla", "the island;an island"],
   ["limpio", "clean;pure;i clean"],

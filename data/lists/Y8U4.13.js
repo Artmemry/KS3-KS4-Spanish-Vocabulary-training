@@ -24,5 +24,5 @@ BBA.list("Y8U4.13", [
   ["será genial", "it will be great"],
   ["Prefiero el arte", "I prefer art"],
   ["la aventura;una aventura", "the adventure;an adventure;adventure"],
-  ["la calefacción;una calefacción", "the heating;a heating;heating"]
+  ["la calefacción", "the heating;heating"]
 ]);

@@ -18,7 +18,7 @@ BBA.list("Y8UX.11", [
   ["la llegada;una llegada", "the arrival;an arrival;arrival"],
   ["el retraso;un retraso", "the delay;a delay;delay"],
   ["el pasajero;un pasajero;la pasajera;una pasajera", "the passenger;a passenger;passenger"],
-  ["el equipaje de mano;un equipaje de mano", "the hand luggage;a hand luggage;hand luggage"],
+  ["el equipaje de mano", "the hand luggage;hand luggage"],
   ["perfecto", "perfect"],
   ["privado", "private"],
   ["el camping;un camping", "the campsite;camping;a campsite;a camping;campsite"],
@@ -31,8 +31,8 @@ BBA.list("Y8UX.11", [
   ["el baño;un baño", "the bathroom;a bathroom;bathroom"],
   ["la ducha;una ducha", "the shower;a shower;shower"],
   ["el balcón;un balcón", "the balcony;a balcony;balcony"],
-  ["el aire acondicionado;un aire acondicionado", "the air conditioning;an air conditioning;air conditioning"],
+  ["el aire acondicionado", "the air conditioning;air conditioning"],
   ["el ascensor;un ascensor", "the lift;elevator;a lift;an elevator;lift"],
-  ["el wifi;un wifi", "the wifi;a wifi;wifi"],
+  ["el wifi", "the wifi;wifi"],
   ["completo;completa", "full;complete"]
 ]);

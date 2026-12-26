@@ -46,5 +46,5 @@ BBA.list("Y8U5.11", [
   ["la llegada;una llegada", "the arrival;an arrival"],
   ["el retraso;un retraso", "the delay;a delay"],
   ["el pasajero;un pasajero;la pasajera;una pasajera", "the passenger;a passenger"],
-  ["el equipaje de mano;un equipaje de mano", "the hand luggage;a hand luggage"]
+  ["el equipaje de mano", "the hand luggage"]
 ]);

@@ -11,7 +11,7 @@ BBA.list("Y8UX.10", [
   ["el día;un día", "the day;a day;day"],
   ["la cámara;una cámara", "the camera;a camera;camera"],
   ["la carta;una carta", "the letter;a letter;letter"],
-  ["el equipaje;un equipaje", "the luggage;baggage;a luggage;a baggage;luggage"],
+  ["el equipaje", "the luggage;baggage;luggage"],
   ["la llave;una llave", "the key;a key;key"],
   ["el pasaporte;un pasaporte", "the passport;a passport;passport"],
   ["ligero", "light"],

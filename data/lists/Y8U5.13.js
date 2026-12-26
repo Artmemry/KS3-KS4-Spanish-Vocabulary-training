@@ -28,10 +28,10 @@ BBA.list("Y8U5.13", [
   ["la ducha;una ducha", "the shower;a shower;shower"],
   ["el balcón;un balcón", "the balcony;a balcony;balcony"],
   ["la piscina;una piscina", "the swimming pool;a swimming pool;swimming pool"],
-  ["el aire acondicionado;un aire acondicionado", "the air conditioning;an air conditioning;air conditioning"],
-  ["la calefacción;una calefacción", "the heating;a heating;heating"],
+  ["el aire acondicionado", "the air conditioning;air conditioning"],
+  ["la calefacción", "the heating;heating"],
   ["el ascensor;un ascensor", "the lift;lift;a lift"],
-  ["el wifi;un wifi", "the wifi;a wifi;wifi"],
+  ["el wifi", "the wifi;wifi"],
   ["incluido", "included"],
   ["cómodo", "comfortable"],
   ["completo;completa", "full;complete"]

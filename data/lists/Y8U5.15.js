@@ -35,6 +35,6 @@ BBA.list("Y8U5.15", [
   ["frío", "cold"],
   ["la toalla;una toalla", "the towel;a towel;towel"],
   ["el jabón;un jabón", "the soap;a soap;soap"],
-  ["el papel higiénico;un papel higiénico", "the toilet paper;a toilet paper;toilet paper"],
+  ["el papel higiénico", "the toilet paper;toilet paper"],
   ["lo siento", "I'm sorry"]
 ]);

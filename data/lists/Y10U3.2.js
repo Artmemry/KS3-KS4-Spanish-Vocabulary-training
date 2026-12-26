@@ -13,7 +13,7 @@ BBA.list("Y10U3.2", [
   ["igual", "equal;the same"],
   ["incluido;incluida", "included;including"],
   ["el derecho;un derecho", "right (entitlement);right;law"],
-  ["el desarrollo;un desarrollo", "development"],
+  ["el desarrollo", "development"],
   ["la responsabilidad;una responsabilidad", "responsibility"],
   ["la sociedad;una sociedad", "society"],
   ["humano;humana", "human"],

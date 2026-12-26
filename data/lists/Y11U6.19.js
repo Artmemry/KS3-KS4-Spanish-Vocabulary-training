@@ -9,7 +9,7 @@ BBA.list("Y11U6.19", [
   ["proteger;defender", "to protect;to defend;to safeguard"],
   ["el planeta;un planeta", "the planet;a planet"],
   ["reciclar", "to recycle"],
-  ["el reciclaje;un reciclaje;reciclaje", "the recycling;recycling"],
+  ["el reciclaje;reciclaje", "the recycling;recycling"],
   ["inmediatamente", "immediately"],
   ["rápidamente", "quickly;rapidly"],
   ["protección", "protection"],

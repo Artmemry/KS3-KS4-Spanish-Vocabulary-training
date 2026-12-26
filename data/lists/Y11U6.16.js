@@ -7,8 +7,8 @@
 BBA.list("Y11U6.16", [
   ["la emergencia;una emergencia;la crisis;una crisis", "the emergency;an emergency;the crisis;a crisis"],
   ["la crisis;una crisis;la emergencia;una emergencia", "the crisis;a crisis;the emergency;an emergency"],
-  ["el plástico;un plástico", "the plastic;plastic"],
-  ["el medio ambiente;un medio ambiente", "the environment;an environment"],
-  ["la polución;una polución;la contaminación;una contaminación", "the pollution;pollution;the contamination;contamination"],
+  ["el plástico", "the plastic;plastic"],
+  ["el medio ambiente", "the environment"],
+  ["la polución;la contaminación", "the pollution;pollution;the contamination;contamination"],
   ["la basura", "the rubbish;the litter"]
 ]);

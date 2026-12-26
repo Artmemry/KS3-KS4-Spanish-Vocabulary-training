@@ -25,7 +25,7 @@ BBA.list("Y8U5.3", [
   ["la información", "the information;information"],
   ["el turismo", "the tourism;tourism"],
   ["el turista;un turista;la turista;una turista", "the tourist;a tourist;tourist"],
-  ["la arquitectura;una arquitectura", "the architecture;an architecture;architecture"],
+  ["la arquitectura", "the architecture;architecture"],
   ["el arte;un arte", "the art;an art;art"],
   ["la cultura;una cultura", "the culture;a culture;culture"],
   ["fantástico", "fantastic"],

@@ -10,7 +10,7 @@ BBA.list("Y11UX.2", [
   ["la bolsa;una bolsa", "the bag;a bag"],
   ["prohibir", "to forbid;to ban;to prohibit"],
   ["caliente", "hot;warm"],
-  ["la sed;una sed", "the thirst;thirst"],
+  ["la sed", "the thirst;thirst"],
   ["el agua", "water"],
   ["la desetificación", "desertification"],
   ["árido;áridd", "arid;barren;without water"],
