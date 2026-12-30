@@ -10,7 +10,7 @@
 const CFG={
   key:"es",                       // corpus field with target-language variants
   ls:"lexico-ks-v1",              // its own storage: KS3–KS4 progress never mixes with A-Level
-  prefix:"LEXKSES2.",             // export code prefix — the dashboard sorts by this
+  prefix:"LEXKSES3.",             // export code prefix — the dashboard sorts by this
   ttsLang:"es-ES",
   artRe:/^(el |la |los |las |un |una |unos |unas |lo )/,
   accents:["á","é","í","ó","ú","ñ","ü","¡","¿"],
@@ -343,6 +343,7 @@ function srsGet(k){ return S.srs[k]||(S.srs[k]={ef:2.5,int:0,reps:0,due:0,seen:0
 function srsGrade(id,dir,q){
   const r=srsGet(rk(id,dir));
   r.seen++; if(q>=3)r.ok++;
+  setTimeout(()=>noteFinished(id),0);
   if(q<3){ r.reps=0; r.int=0; r.lapses++; r.due=Date.now(); }
   else{ r.reps++;
     if(r.reps===1)r.int=1; else if(r.reps===2)r.int=6; else r.int=Math.round(r.int*r.ef);
@@ -1907,6 +1908,58 @@ function renderSuivi(){
           if(confirm(T.resetConfirm)){localStorage.removeItem(CFG.ls);S=load();renderSuivi()}
         }},T.reset))));
 }
+/* LZ78-style text compression, after lz-string by Pieroxy (MIT licence), writing only
+   letters, digits, - and _ so that a code can travel in a form's address unchanged. */
+var CODE64="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
+function squeeze(s){
+  var dict={}, fresh={}, w="", enlarge=2, size=3, bits=2, out="", val=0, pos=0;
+  function put(n,v){ for(var i=0;i<n;i++){ val=(val<<1)|(v&1); if(++pos===6){ out+=CODE64.charAt(val); pos=0; val=0; } v>>=1; } }
+  function grow(){ if(--enlarge===0){ enlarge=Math.pow(2,bits); bits++; } }
+  function emit(){
+    if(Object.prototype.hasOwnProperty.call(fresh,w)){
+      var c=w.charCodeAt(0);
+      if(c<256){ put(bits,0); put(8,c); } else { put(bits,1); put(16,c); }
+      grow(); delete fresh[w];
+    } else put(bits,dict[w]);
+    grow();
+  }
+  for(var i=0;i<s.length;i++){
+    var c=s.charAt(i);
+    if(!Object.prototype.hasOwnProperty.call(dict,c)){ dict[c]=size++; fresh[c]=true; }
+    if(Object.prototype.hasOwnProperty.call(dict,w+c)) w+=c;
+    else { emit(); dict[w+c]=size++; w=c; }
+  }
+  if(w!=="") emit();
+  put(bits,2);
+  while(pos) put(1,0);
+  return out;
+}
+/* The day a list was first completed: every word practised. */
+function listFinished(lid){
+  const L=(UNITS[lid.split(".")[0]]||{lessons:{}}).lessons[lid];
+  return !!L && L.n>0 && aggL(lid).nSeen>=L.n;
+}
+function noteFinished(id){
+  try{
+    const e=byId[id], lid=e&&e.lesson; if(!lid) return;
+    S.fin=S.fin||{};
+    if(!S.fin[lid] && listFinished(lid)){ S.fin[lid]=Math.floor(Date.now()/DAY); save(); }
+  }catch(err){}
+}
+/* lists completed before this was kept: the last day they were worked on */
+function finishedDays(){
+  S.fin=S.fin||{};
+  UNIT_ORDER.forEach(uid=>UNITS[uid].lessonOrder.forEach(lid=>{
+    if(S.fin[lid] || !listFinished(lid)) return;
+    let d=0;
+    Object.keys(S.ans||{}).forEach(k=>{ if(S.ans[k][lid] && +k>d) d=+k; });
+    (S.sessions||[]).forEach(x=>{ if(x.lid===lid && x.t/DAY>d) d=Math.floor(x.t/DAY); });
+    if(d) S.fin[lid]=d;
+  }));
+  save();
+  const out={}; Object.keys(S.fin).forEach(lid=>{ if(listFinished(lid)) out[lid]=S.fin[lid]; });
+  return out;
+}
 function buildExportCode(){
   const u={};
   UNIT_ORDER.forEach(uid=>{
@@ -1914,7 +1967,7 @@ function buildExportCode(){
     if(!t.nSeen)return;
     u[uid]=[t.nSeen,UNITS[uid].n,t.nMast,pct(t.ok,t.tries)];
   });
-  let l=[];
+  const l=[];
   UNIT_ORDER.forEach(uid=>UNITS[uid].lessonOrder.forEach(lid=>{
     const t=aggL(lid); if(!t.nSeen)return;
     l.push([lid,t.nSeen,UNITS[uid].lessons[lid].n,pct(t.ok,t.tries)]);
@@ -1928,18 +1981,9 @@ function buildExportCode(){
     o:{seen:aggAll().nSeen,total:CORPUS_TOTAL,
        mast:aggAll().nMast,sess:S.sessions.length,lee:leeches().length},
     u,l,x, a:a2?{lab:a2.label,done:a2.done}:null};
-  let code=CFG.prefix+btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
-  if(code.length>3800){ // MS Forms long-answer safety: keep weakest 30 lessons
-    payload.l=l.slice().sort((p,q2)=>p[3]-q2[3]).slice(0,30);
-    payload.lt=true;
-    code=CFG.prefix+btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
-  }
-  /* Still long: the claims are the next thing to go, keep the most recent few. */
-  if(code.length>3800 && payload.c && payload.c.length>8){
-    payload.c=payload.c.slice(-8);
-    code=CFG.prefix+btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
-  }
-  return code;
+  /* for the homework tracker: when each list was first completed */
+  payload.fin=finishedDays();
+  return CFG.prefix+squeeze(JSON.stringify(payload));
 }
 function downloadBackup(){
   const blob=new Blob([JSON.stringify(S)],{type:"application/json"});
