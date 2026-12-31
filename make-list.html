@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make your own list · Vocab Practice · Spanish</title>
+<meta name="description" content="Drop an Excel or Word table of Spanish and English words, check it, and get a link your students can practise from.">
+<link rel="stylesheet" href="style.css">
+<script src="bba-theme.js"></script>
+<style>
+main{max-width:1000px}
+#drop{border:2px dashed var(--bleu);border-radius:10px;background:var(--bleu-pale);padding:14px 16px;margin-top:10px}
+#drop.over{border-style:solid}
+#drop textarea{width:100%;min-height:120px;margin-top:10px;font:400 1rem/1.5 var(--font-body);border:1.5px solid var(--line-strong);border-radius:8px;padding:10px 12px;background:var(--card);color:var(--ink);resize:vertical}
+#rows{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:10px}
+#rows th{text-align:left;font-size:.85rem;padding:4px 6px;color:var(--ink-soft)}
+#rows td{padding:3px 4px;vertical-align:top;border-bottom:1px solid var(--line)}
+#rows input{width:100%;font:400 1rem/1.4 var(--font-body);border:1px solid var(--line-strong);border-radius:6px;padding:6px 8px;background:var(--card);color:var(--ink)}
+#rows td.n{width:34px;text-align:right;color:var(--muted);font-size:.85rem;padding-top:11px}
+#rows td.x{width:40px}
+#rows .tip{font-size:.86rem;color:var(--ink-soft);margin:3px 2px 4px}
+#rows .tip button{font-size:.86rem;margin-left:6px}
+#rows tr.bad input{border-color:var(--rouge)}
+.msg{margin:10px 0 0;font-size:.95rem}
+.msg.err{color:var(--rouge);font-weight:600}
+#link{width:100%;font:400 .85rem/1.4 var(--font-mono);border:1.5px solid var(--line-strong);border-radius:8px;padding:10px;background:var(--card);color:var(--ink);word-break:break-all;min-height:70px}
+.saved{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid var(--line)}
+label.f{font-weight:600;display:block;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="site"><div class="site-inner"><div><div class="brand">Vocab Practice</div><div class="brand-sub">Make your own list</div></div>
+<nav class="tabs" aria-label="Main navigation"><button onclick="location.href='index.html'">← Back to the site</button></nav></div></header>
+<main>
+<h2>Make your own list</h2>
+<p class="lede">Drop a table of Spanish and English words, check it, and send the link. Your students practise it here exactly like the lists of the site.</p>
+
+<div class="card">
+  <h3>1 · Bring in your words</h3>
+  <div id="drop">
+    <b>Drop an Excel or Word file here</b>, or <button class="btn small" id="pick" type="button">choose a file</button><input type="file" id="file" accept=".xlsx,.xlsm,.docx,.csv,.txt,.tsv" hidden>
+    <div style="margin-top:8px">Or copy the table in Excel or Word and paste it below. You can also type, one word per line: <i>el paro ; el desempleo = unemployment</i></div>
+    <textarea id="paste" lang="es" spellcheck="false" aria-label="Paste or type your words here"></textarea>
+    <div class="btn-row" style="margin-top:6px"><button class="btn primary" id="read" type="button">Use these words</button></div>
+  </div>
+  <p class="msg" id="msg" role="status"></p>
+  <div class="msg" id="sheets"></div>
+  <div class="msg" id="heads"></div>
+</div>
+
+<div class="card" id="step2" hidden style="margin-top:14px">
+  <h3>2 · Check the list</h3>
+  <p class="lede" style="font-size:.95rem;margin:2px 0">Put <b>;</b> between words that are both right: <i>el paro ; el desempleo</i>. Every one of them will be accepted.</p>
+  <p class="msg" id="sum"></p>
+  <p class="msg" id="notes" style="color:var(--ink-soft)"></p>
+  <div class="btn-row" style="margin:8px 0 0"><button class="btn small" id="fixall" type="button" hidden></button><button class="btn small ghost" id="swap" type="button">Swap the two columns</button></div>
+  <table id="rows"><thead><tr><th style="width:34px"></th><th>Spanish</th><th>English</th><th style="width:52px"></th></tr></thead><tbody></tbody></table>
+  <div class="btn-row"><button class="btn small" id="more" type="button">Add a word</button></div>
+</div>
+
+<div class="card" id="step3" hidden style="margin-top:14px">
+  <h3>3 · Get the link</h3>
+  <label class="f" for="title">Title your students will see</label>
+  <input class="typed" id="title" style="margin-top:6px" maxlength="70" placeholder="e.g. Unit 3: tourism in Mallorca">
+  <div class="btn-row"><button class="btn primary" id="make" type="button">Create the link</button><button class="btn" id="divide" type="button" hidden></button><button class="btn" id="try" type="button">Try it myself</button></div>
+  <div id="out" hidden>
+    <p class="msg" id="made"></p>
+    <textarea id="link" readonly aria-label="Link to your list"></textarea>
+    <div class="btn-row"><button class="btn primary" id="copy" type="button">Copy the link</button></div>
+    <p class="msg">Paste it into Teams or an email. The words are inside the link: nothing is stored on a server. If you correct the list later, create the link again and send the new one. Students keep the progress they have made.</p>
+  </div>
+  <p class="msg" style="color:var(--ink-soft);font-size:.88rem">You are responsible for the words you share. Please do not copy lists from a textbook. The progress code that students send to their teacher includes your lists, under the title you give them: please do not write a name in the title.</p>
+</div>
+
+<div class="card" id="mine" hidden style="margin-top:14px"><h3>Lists on this device</h3><div id="saved"></div></div>
+</main>
+<div class="accent-pad hidden" id="pad" role="toolbar" aria-label="Accents"></div>
+<script>window.OWN_MAKER=true</script>
+<script src="known-words.js?v=20261231h"></script>
+<script src="own-lists.js?v=20261231h" data-lang="es" data-site="ks"></script>
+<script src="list-reader.js?v=20261231h"></script>
+<script>
+(function(){
+"use strict";
+var $=function(s){return document.querySelector(s)}, O=window.OWN, K=O.K, rows=[], cur=null;
+var R=window.READER, ART=R.ART, na=R.na, bare=R.bare, FORMS=R.FORMS;
+
+/* ── reading files ── */
+var SHEETS=[];
+function inflate(b){ return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer().then(function(x){ return new Uint8Array(x); }); }
+function unzip(buf){                                  /* → {name: function returning a promise of text} */
+  var d=new DataView(buf), b=new Uint8Array(buf), i=b.length-22; while(i>=0&&d.getUint32(i,true)!==0x06054b50) i--;
+  if(i<0) throw new Error("zip");
+  var n=d.getUint16(i+10,true), p=d.getUint32(i+16,true), out={};
+  for(var j=0;j<n;j++){
+    var m=d.getUint16(p+10,true), cs=d.getUint32(p+20,true), nl=d.getUint16(p+28,true), xl=d.getUint16(p+30,true), cl=d.getUint16(p+32,true), at=d.getUint32(p+42,true);
+    (function(name,m,cs,at){ out[name]=function(){ var s=at+30+d.getUint16(at+26,true)+d.getUint16(at+28,true), part=b.slice(s,s+cs);
+      return (m===0?Promise.resolve(part):inflate(part)).then(function(u){ return new TextDecoder("utf-8").decode(u); }); }; })(new TextDecoder("utf-8").decode(b.subarray(p+46,p+46+nl)),m,cs,at);
+    p+=46+nl+xl+cl;
+  }
+  return out;
+}
+function xml(t){ return new DOMParser().parseFromString(t,"application/xml"); }
+function tags(n,t){ return Array.prototype.slice.call(n.getElementsByTagNameNS("*",t)); }
+function phon(t){ for(var p=t.parentNode;p;p=p.parentNode) if(p.localName==="rPh") return true; return false; }
+function cellText(n){ return tags(n,"t").filter(function(t){ return !phon(t); }).map(function(t){ return t.textContent; }).join(""); }
+async function readXlsx(z){
+  var ss=z["xl/sharedStrings.xml"]?tags(xml(await z["xl/sharedStrings.xml"]()),"si").map(cellText):[];
+  var names=Object.keys(z).filter(function(n){ return /^xl\/worksheets\/[^\/]+\.xml$/.test(n); }).sort(function(a,b){ return (parseInt(a.replace(/\D/g,""),10)||0)-(parseInt(b.replace(/\D/g,""),10)||0); });
+  var best=[], wb=z["xl/workbook.xml"]?tags(xml(await z["xl/workbook.xml"]()),"sheet").map(function(x){ return x.getAttribute("name"); }):[]; SHEETS=[];
+  for(var q=0;q<names.length;q++){
+    var g=[];
+    tags(xml(await z[names[q]]()),"row").forEach(function(r){ var line=[], next=0;
+      tags(r,"c").forEach(function(c){ var ref=(c.getAttribute("r")||"").replace(/\d/g,""), col=next;
+        if(ref){ col=0; for(var i=0;i<ref.length;i++) col=col*26+ref.charCodeAt(i)-64; col--; }
+        next=col+1; var t=c.getAttribute("t"), v=tags(c,"v")[0];
+        line[col]= t==="s"?(ss[+(v?v.textContent:-1)]||""): t==="inlineStr"?cellText(c): v?v.textContent:""; });
+      for(var k=0;k<line.length;k++) if(line[k]==null) line[k]="";
+      if(line.some(function(x){ return x.trim(); })) g.push(line); });
+    if(usable(g)) SHEETS.push({n:names.length===wb.length?wb[q]:"Sheet "+(q+1),g:g});
+  }
+  if(SHEETS.length>1){ var real=SHEETS.filter(function(x){ return !/^(index|índice|indice|contents|sommaire|summary)$/i.test(x.n.trim()); }); if(real.length) SHEETS=real; }
+  return SHEETS.length?SHEETS[0].g:best;
+}
+function usable(g){ return g.filter(function(r){ return r.filter(function(x){ return /[^\d\s.,]/.test(x); }).length>=2; }).length>=1; }
+async function readDocx(z){                            /* every table, one after the other; without a table, the lines of text */
+  var d=xml(await z["word/document.xml"]());
+  function line(p){ var o=""; tags(p,"r").forEach(function(r){ Array.prototype.forEach.call(r.childNodes,function(c){ if(c.localName==="t") o+=c.textContent; else if(c.localName==="tab") o+="\t"; else if(c.localName==="br") o+="\n"; }); }); return o; }
+  function P(n){ return tags(n,"p").map(line).filter(function(x){ return x.trim(); }); }
+  var T=tags(d,"tbl").map(function(t){ return tags(t,"tr").map(function(r){ return tags(r,"tc").map(function(c){ return P(c).join("\n"); }); }); }).filter(usable), big=T.reduce(function(m,g){ return Math.max(m,g.length); },0);
+  T=T.filter(function(g){ return g.length>=3||g.length===big; });
+  return T.length?T:R.text(P(d).join("\n"));
+}
+function readCsv(t){
+  var first=t.split(/\r?\n/)[0]||"", sep=first.indexOf("\t")>=0?"\t":(first.split(",").length>=2?",":";");
+  if(sep==="\t") return R.text(t);
+  return t.split(/\r?\n/).filter(function(x){ return x.trim(); }).map(function(l){ var o=[], c="", q=false;
+    for(var i=0;i<l.length;i++){ var h=l.charAt(i); if(h==='"'){ if(q&&l.charAt(i+1)==='"'){ c+=h; i++; } else q=!q; } else if(h===sep&&!q){ o.push(c); c=""; } else c+=h; }
+    o.push(c); return o; });
+}
+
+/* ── checking ── */
+function same(a,b){ return na(a)===na(b)||((!ART.test(a)||!ART.test(b))&&bare(a)===bare(b)); }      /* "playa" and "la playa" are one word; "el capital" and "la capital" are two */
+var SEEN=null;                                         /* where each word first appears; rebuilt once per check */
+function firstAt(f,i){ if(!SEEN){ SEEN={}; rows.forEach(function(r,j){ if(!r[0]||!r[1]) return; var g=O.split(r[0])[0]||r[0], b=bare(g); (SEEN[b]=SEEN[b]||[]).push([j,g]); }); }
+  var hit=(SEEN[bare(f)]||[]).filter(function(x){ return x[0]<i&&same(x[1],f); })[0]; return hit?hit[0]:-1; }
+function advice(r,i){
+  if(!r[0]||!r[1]) return {bad:1, t:!r[0]&&!r[1]?"Empty line: it will be left out.":!r[0]?"The Spanish is missing: this line will be left out.":"The English is missing: this line will be left out."};
+  var f=O.split(r[0])[0]||r[0], k=na(f), dup=firstAt(f,i);
+  if(dup>=0) return {bad:1, t:"The same word as line "+(dup+1)+": this line will be left out. Put its meaning there instead."};
+  var known=FORMS[bare(f)]||[], sameSense=known.filter(function(x){ return x.en.some(function(g){ return O.split(r[1]).some(function(h){ return na(g).replace(/^(to|the|a|an) /,"")===na(h).replace(/^(to|the|a|an) /,""); }); }); });
+  if(known.length&&!known.some(function(x){ return x.f.toLowerCase()===f.toLowerCase(); })){
+    var src=sameSense.length?sameSense:[], hit=src.filter(function(x){ return x.f.toLowerCase().replace(ART,"")===f.toLowerCase().replace(ART,"")||na(x.f)===k||bare(x.f)===bare(f); })[0];
+    if(hit&&hit.f.toLowerCase()!==f.toLowerCase()){
+      if(ART.test(hit.f)&&!ART.test(f)) return {fix:hit.f, t:"The article is missing. The site has “"+hit.f+"”.", b:"Use it"};
+      if(na(hit.f)===k) return {fix:hit.f, t:"Check the accent. The site has “"+hit.f+"”.", b:"Use it"};
+      if(ART.test(hit.f)&&ART.test(f)&&!/^un/i.test(f)&&!/^un/i.test(hit.f)&&R.artOf(hit.f)!==R.artOf(f)) return {fix:hit.f, t:"Check the article. The site has “"+hit.f+"”.", b:"Use it"};
+    }
+  }
+  if(/,/.test(r[0])||(/,/.test(r[1])&&O.split(r[1]).length===1&&r[1].split(",").length<=4&&r[1].length<60)) return {t:"If the words after the comma are other right answers, separate them with ;", fix2:1, b:"Do it"};
+  if(!ART.test(f)&&O.split(r[0]).length<2&&!/^to /i.test(r[1])&&!known.length&&f.replace(/\s*\([^)]*\)/g,"").split(" ").length<2&&!/((ar|er|ir|ír)(se)?|ad[oa]|id[oa]|nte|ble|al|iv[oa]|[íi]c[oa]|os[oa])$/i.test(f.replace(/\s*\([^)]*\)/g,""))&&!/[¿?¡!]/.test(f)) return {t:"If this is a noun, add el or la, so that students learn its gender."};
+  return null;
+}
+function apply(i,a){ if(a.fix){ var p=O.split(rows[i][0]); p[0]=a.fix; rows[i][0]=p.join(" ; "); } if(a.fix2) [0,1].forEach(function(c){ rows[i][c]=rows[i][c].split(/\s*[,;]\s*/).filter(Boolean).join(" ; "); }); }
+function good(){ SEEN=null; return rows.filter(function(r,i){ return r[0].trim()&&r[1].trim()&&firstAt(O.split(r[0])[0]||r[0],i)<0; }); }
+function tips(){
+  var n=good().length, fx=0;
+  Array.prototype.forEach.call($("#rows tbody").children,function(tr,i){ var a=advice(rows[i],i), t=tr.querySelector(".tip"); t.textContent=""; tr.className=a&&a.bad?"bad":"";
+    if(a){ t.textContent=a.t; if(a.fix) fx++; if(a.b){ var b=document.createElement("button"); b.type="button"; b.className="btn small"; b.textContent=a.b; b.onclick=function(){ apply(i,a); draw(); }; t.appendChild(b); } } });
+  $("#sum").textContent=n+(n===1?" word":" words")+" ready."+(rows.length>n?" "+(rows.length-n)+" to complete or leave out.":"")+(n>40?" That is long for one homework: "+(tooMany()?"choose one heading above.":"in step 3 you can divide it into "+parts().length+" shorter lists."):"");
+  $("#fixall").hidden=fx<2; $("#fixall").textContent="Correct all "+fx+" articles and accents";
+  $("#step3").hidden=!rows.length||(n>O.MAX&&tooMany());
+  $("#out").hidden=true; var P=n>40?parts():[]; $("#divide").hidden=!P.length||tooMany(); $("#make").hidden=n>O.MAX; $("#divide").textContent="Create "+P.length+" shorter lists"; $("#divide").className="btn"+(n>O.MAX?" primary":"");
+}
+/* a long table is divided where its alphabet starts again (several lists one under the other), then into lists of 30 words or so */
+function tooMany(){ return rows.some(function(r){ return r[2]!==rows[0][2]; })&&parts().length>20; }
+function brief(h){ return h.length<=68?h:"… "+h.slice(-64).replace(/^\S*\s/,""); }      /* the end of a long heading says more than its start */
+function parts(){
+  var g=good(), blocks=[[]], last="", named=g.some(function(r){ return r[2]!==g[0][2]; });
+  if(named){ var by={}; blocks=[]; g.forEach(function(r){ var k="h"+(r[2]||""); if(!by[k]) blocks.push(by[k]=[]); by[k].push(r); }); }
+  else g.forEach(function(r){ var c=bare(O.split(r[0])[0]).replace(/[^a-z]/g,"").charAt(0); if(last&&c&&last.charCodeAt(0)-c.charCodeAt(0)>=10) blocks.push([]); blocks[blocks.length-1].push(r); if(c) last=c; });
+  if(!named&&blocks.length>1&&g.length/blocks.length<12) blocks=[g];
+  var out=[]; blocks.forEach(function(b){ var k=Math.max(1,Math.ceil(b.length/35)), i=0; for(var j=0;j<k;j++){ var m=Math.ceil((b.length-i)/(k-j)); out.push(b.slice(i,i+m)); i+=m; } });
+  for(var q=out.length-1;q>0;q--) if(!named&&out[q].length<8&&out[q-1].length+out[q].length<=40){ out[q-1]=out[q-1].concat(out[q]); out.splice(q,1); }
+  return out;
+}
+function draw(){
+  var tb=$("#rows tbody"); tb.textContent="";
+  rows.forEach(function(r,i){ var tr=document.createElement("tr"); tr.innerHTML='<td class="n"></td><td><input lang="es" spellcheck="false" autocapitalize="off"><div class="tip"></div></td><td><input lang="en" autocapitalize="off"></td><td class="x"><button type="button" class="btn small ghost" aria-label="Remove this line" title="Remove this line">✕</button></td>';
+    tr.children[0].textContent=i+1; var I=tr.querySelectorAll("input"); I[0].setAttribute("aria-label","Spanish, line "+(i+1)); I[1].setAttribute("aria-label","English, line "+(i+1));
+    I[0].value=r[0]; I[1].value=r[1];
+    [0,1].forEach(function(c){ I[c].oninput=function(){ rows[i][c]=I[c].value; tips(); }; });
+    I[0].onfocus=function(){ showPad(I[0]); };I[1].onfocus=hidePad;
+    tr.querySelector(".x button").onclick=function(){ rows.splice(i,1); draw(); }; tb.appendChild(tr); });
+  $("#step2").hidden=$("#step3").hidden=!rows.length; tips();
+}
+function say(t,err){ $("#msg").textContent=t; $("#msg").className="msg"+(err?" err":""); }
+var ALL=[], NOTES=[], FROM="";
+/* grid = one table, or several (Word) */
+function bring(grid,from){
+  var many=grid.length&&Array.isArray(grid[0])&&Array.isArray(grid[0][0]), out=[], notes=[];
+  (many?grid:[grid]).forEach(function(g){ var t=R.table(g); out=out.concat(t.rows); notes=notes.concat(t.notes); });
+  if(!out.length){ say("No table with two columns was found"+(from?" in “"+from+"”":"")+". Copy the two columns and paste them in the box instead.",1); return; }
+  ALL=out; NOTES=notes; FROM=from||""; heads(); show("");
+}
+/* headings inside the table: the teacher can take one part only */
+function heads(){
+  var H=$("#heads"), order=[], n={}; H.textContent=""; ALL.forEach(function(r){ var k=r[2]||""; if(n[k]==null){ n[k]=0; order.push(k); } n[k]++; });
+  if(order.length<2) return;
+  var l=document.createElement("label"); l.textContent="This table has headings. Take: "; l.style.fontWeight="600"; var S=document.createElement("select"); S.id="headsel"; S.className="typed"; S.style.cssText="margin:6px 0 0;font-size:1rem";
+  [["","The whole table ("+ALL.length+" lines)"]].concat(order.map(function(k,i){ return [String(i+1),(k||"Before the first heading")+" ("+n[k]+")"]; })).forEach(function(o){ var e=document.createElement("option"); e.value=o[0]; e.textContent=o[1]; S.appendChild(e); });
+  S.onchange=function(){ show(S.value,order[+S.value-1]); }; l.appendChild(S); H.appendChild(l);
+}
+var LINES=600;
+function show(v,k){
+  var pick=v?ALL.filter(function(r){ return (r[2]||"")===k; }):ALL, cutoff=pick.length>LINES;
+  rows=pick.slice(0,LINES).map(function(r){ return r.slice(); }); cur=null;
+  if(v) $("#title").value=brief(k||FROM.replace(/\.[^.]+$/,"")); else if(FROM&&(!$("#title").value||AUTO===$("#title").value)) $("#title").value=FROM.replace(/\.[^.]+$/,"").slice(0,70);
+  AUTO=$("#title").value; draw();
+  say(pick.length+(pick.length===1?" line":" lines")+" read"+(FROM?" from “"+FROM+"”":"")+"."+(cutoff?" Only the first "+LINES+" are shown: "+($("#headsel")?"choose one heading.":"bring in the table in smaller parts."):" Check them below."));
+  $("#notes").textContent=NOTES.length?"Tidied: "+NOTES.join("; ")+".":"";
+  $("#step2").scrollIntoView({behavior:"smooth",block:"start"});
+}
+var AUTO="";
+function sheets(name){ var S=$("#sheets"); S.textContent=""; if(SHEETS.length<2) return; S.appendChild(document.createTextNode("This file has "+SHEETS.length+" sheets with words. Choose: "));
+  SHEETS.forEach(function(x){ var b=document.createElement("button"); b.type="button"; b.className="btn small"; b.style.margin="0 6px 6px 0"; b.textContent=x.n; b.onclick=function(){ $("#title").value=""; bring(x.g,x.n); }; S.appendChild(b); }); }
+async function file(f){
+  if(!f) return; SHEETS=[]; $("#sheets").textContent=$("#heads").textContent=""; say("Reading “"+f.name+"”…");
+  try{
+    if(/\.(xlsx|xlsm|docx)$/i.test(f.name)){ var z=unzip(await f.arrayBuffer()); bring(/docx$/i.test(f.name)?await readDocx(z):await readXlsx(z),f.name); sheets(f.name); }
+    else if(/\.(csv|txt|tsv)$/i.test(f.name)){ var u=new Uint8Array(await f.arrayBuffer()), t; if(u[0]===255&&u[1]===254) t=new TextDecoder("utf-16le").decode(u); else { try{ t=new TextDecoder("utf-8",{fatal:true}).decode(u); }catch(e){ t=new TextDecoder("windows-1252").decode(u); } }      /* Excel on Windows saves .csv in the old alphabet */
+      bring(/csv$/i.test(f.name)?readCsv(t):R.text(t),f.name); }
+    else say("This kind of file cannot be read here. Open it, copy the two columns, and paste them in the box.",1);
+  }catch(e){ say("“"+f.name+"” could not be read. Open it, copy the two columns, and paste them in the box.",1); }
+}
+var D=$("#drop");
+["dragover","dragenter"].forEach(function(n){ window.addEventListener(n,function(e){ e.preventDefault(); D.classList.add("over"); }); });
+window.addEventListener("dragleave",function(e){ if(!e.relatedTarget) D.classList.remove("over"); });
+window.addEventListener("drop",function(e){ e.preventDefault(); D.classList.remove("over"); var t=e.dataTransfer; if(t.files&&t.files.length) file(t.files[0]); else { var x=t.getData("text/plain"); if(x){ $("#paste").value=x; bring(R.text(x)); } } });
+$("#pick").onclick=function(){ $("#file").click(); }; $("#file").onchange=function(){ file(this.files[0]); this.value=""; };
+$("#paste").addEventListener("paste",function(){ setTimeout(function(){ if(/\t/.test($("#paste").value)){ $("#sheets").textContent=""; bring(R.text($("#paste").value)); } },30); });
+$("#paste").onfocus=function(){ showPad(this); };
+$("#read").onclick=function(){ var v=$("#paste").value; if(v.trim()) bring(R.text(v)); else say("The box is empty: paste your two columns, or type a word.",1); };
+$("#more").onclick=function(){ rows.push(["",""]); draw(); var I=$("#rows tbody").lastChild.querySelector("input"); I.focus(); };
+$("#swap").onclick=function(){ rows=rows.map(function(r){ return [r[1],r[0],r[2]]; }); draw(); };
+$("#fixall").onclick=function(){ rows.forEach(function(r,i){ var a=advice(r,i); if(a&&a.fix) apply(i,a); }); draw(); };
+$("#title").oninput=function(){ $("#out").hidden=true; };
+function build(){ var g=good(); if(!g.length){ return null; }
+  cur=cur||O.newId(); var t=$("#title").value.trim()||"My list, "+new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long"});
+  $("#title").value=t; var l=O.put({i:cur,t:t,w:g}); saved(); return l; }
+$("#make").onclick=function(){ var l=build(); if(!l) return; var u=O.link(l); $("#link").value=u; $("#link").style.minHeight=""; $("#out").hidden=false;
+  $("#made").textContent="“"+l.t+"”: "+l.w.length+" words. The link has "+u.length+" characters."+(u.length>2000?" Some email programs cut links longer than 2,000: use Teams, or make two lists.":""); $("#copy").textContent="Copy the link"; };
+function named(w,P){ return !!w[0][2]&&P.some(function(q){ return q[0][2]!==w[0][2]; }); }
+$("#divide").onclick=function(){ var P=parts(), t=$("#title").value.trim()||"My list"; $("#title").value=t; cur=null;
+  var L=P.map(function(w,i){ var h=named(w,P)?w[0][2]:"", twice=h&&P.filter(function(q){ return q[0][2]===h; }), k=twice?twice.indexOf(w)+1:0; return {i:O.newId(),t:h?brief(h)+(twice.length>1?" · "+k:""):t.slice(0,68)+" · part "+(i+1),w:w}; }); L.slice().reverse().forEach(O.put); saved();
+  $("#link").value=L.map(function(l){ return l.t+" ("+l.w.length+" words)\n"+O.link(l); }).join("\n\n"); $("#link").style.minHeight="260px"; $("#out").hidden=false;
+  $("#made").textContent=L.length+" lists, one link each. Post them one at a time, or all together."; $("#copy").textContent="Copy all the links"; };
+$("#copy").onclick=async function(){ var a=$("#link"), w=this; try{ await navigator.clipboard.writeText(a.value); }catch(e){ a.select(); document.execCommand("copy"); } w.textContent="Copied ✓"; };
+$("#try").onclick=function(){ if(good().length>O.MAX){ $("#divide").click(); location.href=O.link(O.all()[0]); return; } var l=build(); if(l) location.href=O.link(l); };
+function saved(){ var L=O.all(), S=$("#saved"); S.textContent=""; $("#mine").hidden=!L.length;
+  L.forEach(function(l){ var d=document.createElement("div"); d.className="saved"; var s=document.createElement("span"); s.style.flex="1"; s.textContent=l.t+" ("+l.w.length+" words)"; d.appendChild(s);
+    [["Open to change it",function(){ rows=l.w.map(function(r){ return r.slice(); }); cur=l.i; $("#title").value=l.t; draw(); $("#step2").scrollIntoView({behavior:"smooth"}); }],
+     ["Remove",function(){ if(confirm("Remove “"+l.t+"” from this device? Links you have sent will still work.")){ O.drop(l.i); if(cur===l.i) cur=null; saved(); } }]].forEach(function(x){ var b=document.createElement("button"); b.type="button"; b.className="btn small ghost"; b.textContent=x[0]; b.onclick=x[1]; d.appendChild(b); });
+    S.appendChild(d); }); }
+/* accent pad */
+var P=$("#pad"), T=null; "áéíóúüñ¿¡".split("").forEach(function(c){ var b=document.createElement("button"); b.type="button"; b.tabIndex=-1; b.textContent=c; b.onmousedown=function(e){ e.preventDefault(); }; b.onclick=function(){ if(!T) return; T.setRangeText(c,T.selectionStart,T.selectionEnd,"end"); T.dispatchEvent(new Event("input",{bubbles:true})); T.focus(); }; P.appendChild(b); });
+function showPad(i){ T=i; P.classList.remove("hidden"); document.body.classList.add("pad-on"); }
+function hidePad(){ T=null; P.classList.add("hidden"); document.body.classList.remove("pad-on"); }
+document.addEventListener("focusin",function(e){ if(!/^(INPUT|TEXTAREA)$/.test(e.target.tagName)||e.target.id==="title"||e.target.id==="link") hidePad(); });
+$("#rows").addEventListener("change",function(){ rows.forEach(function(r){ r[0]=r[0].trim(); r[1]=r[1].trim(); }); });
+saved();
+})();
+</script>
+</body>
+</html>

@@ -89,9 +89,9 @@ const T={
   unitsLabel:"Units",
   /* What they have done, never what they have not: a column of zeros on the
      first screen reads as a verdict. Counts appear once there is one. */
-  unitMeta:(l,w,s,m)=>`${l} lecciones · ${w} palabras`+(m?` · ${m} dominadas`:"")+(s&&!m?` · ${s} vistas`:""),
+  unitMeta:(l,w,s,m)=>`${l} ${l===1?"lección":"lecciones"} · ${w} palabras`+(m?` · ${m} dominadas`:"")+(s&&!m?` · ${s} vistas`:""),
   yearEmpty:"No lists for that year yet.",
-  lessonLine:(n,t,c)=>`Lección ${n} — ${t} (${c} palabras)`,
+  lessonLine:(n,t,c)=>+n>999?`${t} (${c} palabras)`:(`Lección ${n} — ${t} (${c} palabras)`),
   lessonMeta:(s,m)=>m?`${m} dominadas`:(s?`${s} vistas`:""),
   accSuffix:" % de precisión",
   list:"Lista", practise:"Practicar",
@@ -154,7 +154,7 @@ const T={
   thUnit:"Unidad", thSeen:"Vistas", thMast:"Dominadas", thAcc:"Precisión",
   weakLessons:"Lecciones por reforzar",
   weakEmpty:"Not enough yet — practise a few lessons.",
-  weakLine:(u,n)=>`${u} · Lección ${n}`,
+  weakLine:(u,n)=>+n>999?"Own list":`${u} · Lección ${n}`,
   examsHist:"Tus exámenes",
   sendTitle:"Enviar al profesor",
   sendFormsTxt:"Press “Enviar por MS Forms”: the form opens with your name and your code already filled in — you just press Submit. The code holds your statistics and the name you typed on Inicio, nothing else.",
@@ -167,7 +167,7 @@ const T={
   restored:"Backup restored.", badFile:"File not recognised — choose a backup exported from this site.",
   noName:"(sin nombre)",
   backupFile:"spanish-vocab-progress.json",
-  sessionLabel:(u,n)=>`${u} · Lección ${n}`, reviewLabel:"Repaso", examLabel:"Examen"
+  sessionLabel:(u,n)=>+n>999?((UNITS[u]&&UNITS[u].lessons[u+"."+n]||{}).title||"Own list"):`${u} · Lección ${n}`, reviewLabel:"Repaso", examLabel:"Examen"
 };
 /*T-END*/
 
@@ -204,6 +204,9 @@ function save(){
    number, so a list can be added to, cut and reordered without moving
    anyone's progress onto a different word.
    ═══════════════════════════════════════════════════════════════════ */
+/* lists brought in by a link (own-lists.js): practised like the others; in the code sent to the teacher they have a part of their own */
+const OWNU=(window.OWN&&window.OWN.UNIT)||"\u0000";
+const isOwn=x=>String(x||"").indexOf(OWNU+".")===0;
 const K=CFG.key;
 const IDX = (typeof window!=="undefined" && window.BBA_INDEX) ? window.BBA_INDEX : {years:[],units:[]};
 const YEARS = IDX.years || [];
@@ -219,6 +222,7 @@ const UNITS={}, UNIT_ORDER=[], LESSON_META={};
   });
 });
 const CORPUS_TOTAL = UNIT_ORDER.reduce((t,uid)=>t+UNITS[uid].n, 0);
+const SITE_TOTAL = UNIT_ORDER.filter(x=>x!==OWNU).reduce((t,uid)=>t+UNITS[uid].n, 0);
 const lessonOf = id => { const i=id.indexOf(":"); return i<0 ? "" : id.slice(0,i); };
 const unitOfLesson = lid => (LESSON_META[lid]||{}).unit || "";
 
@@ -284,6 +288,7 @@ function loadLists(ids){
     (PENDING[l]=PENDING[l]||[]).push(res);
     if(REQUESTED[l]) return;
     REQUESTED[l]=1;
+    if(window.OWN&&window.OWN.data&&window.OWN.data[l]){ window.BBA.list(l, window.OWN.data[l]); return; }      /* came in by a link: nothing to fetch */
     const sc=document.createElement("script");
     sc.src="data/lists/"+encodeURIComponent(l)+".js";
     sc.onerror=()=>{ if(!LOADED[l]){ MISSING.push(l); window.BBA.list(l, []); } };
@@ -324,13 +329,13 @@ function aggU(uid){
   u.lessonOrder.forEach(l=>{const a=aggL(l); t.nSeen+=a.nSeen; t.nMast+=a.nMast; t.due+=a.due; t.ok+=a.ok; t.tries+=a.tries;});
   return t;
 }
-function aggAll(){
+function aggAll(siteOnly){                       /* siteOnly: without the lists that came in by a link */
   const t={nSeen:0,nMast:0,due:0,ok:0,tries:0,fOk:0,fTries:0,rOk:0,rTries:0};
   const a=agg();
-  for(const l in a){ if(!LESSON_META[l]) continue; t.nSeen+=a[l].nSeen; t.nMast+=a[l].nMast; t.due+=a[l].due; t.ok+=a[l].ok; t.tries+=a[l].tries; }
+  for(const l in a){ if(!LESSON_META[l] || (siteOnly&&isOwn(l))) continue; t.nSeen+=a[l].nSeen; t.nMast+=a[l].nMast; t.due+=a[l].due; t.ok+=a[l].ok; t.tries+=a[l].tries; }
   for(const k in S.srs){
     const i=k.lastIndexOf("|"), id=k.slice(0,i), d=k.slice(i+1), r=S.srs[k];
-    if(!r || !LESSON_META[lessonOf(id)]) continue;
+    if(!r || !LESSON_META[lessonOf(id)] || (siteOnly&&isOwn(id))) continue;
     if(d==="f"){ t.fOk+=r.ok; t.fTries+=r.seen; } else { t.rOk+=r.ok; t.rTries+=r.seen; }
   }
   return t;
@@ -870,7 +875,9 @@ function frTiers(raw, variants, allowFuzzy){
     if(rawHasArt && !varHasArt) return {q:5,msg:T.exact,cls:"good"};
     return {q:3,msg:T.artTier,cls:"good"};
   }
-  if(allowFuzzy && vars.some(v=>nearMiss(stripAcc(stripArt(v)),stripAcc(stripArt(raw)))))
+  /* a doubled letter in the wrong place ("occurir") is a spelling slip, in words of six letters or more */
+  const undouble=x=>x.replace(/([a-z])\1/g,"$1"), slip=(x,y)=>x.length>=6 && y.length>=6 && undouble(x)===undouble(y);
+  if(allowFuzzy && vars.some(v=>nearMiss(stripAcc(stripArt(v)),stripAcc(stripArt(raw))) || slip(stripAcc(stripArt(v)),stripAcc(stripArt(raw)))))
     return {q:3,msg:T.typoTier,cls:"good"};
   return null;
 }
@@ -904,9 +911,11 @@ function checkFr(ans, entry, promptedGloss){
   if(gen && (!own || own.q<4)) return gen;
   if(own) return own;
   const sibs=(GLOSS_TO_ENTRIES[xCanonEn(promptedGloss||entry.en[0])]||[]).filter(x=>x.id!==entry.id).concat(xSibs(promptedGloss||entry.en[0], entry));
+  let badHit=null;
   for(const s of sibs){
     const hit=frTiers(raw, s[K], false);
-    if(hit) return {...hit, alt:s};
+    if(hit && hit.q>=3) return {...hit, alt:s};
+    if(hit && !badHit) badHit={...hit, alt:s};      /* wrong article for this word: another may still fit */
     const gsib=genderTier(raw, s[K], s);
     if(gsib) return {...gsib, alt:s};
   }
@@ -918,8 +927,10 @@ function checkFr(ans, entry, promptedGloss){
   if(entry[K].some(v=>/\s|r(ai|as|a|ons|ez|ont|é|ás|á|emos|éis|án)$/.test(normFr(v)) && stripAcc(sameSaying(v))===said)) return {q:5,msg:T.exact,cls:"good",altTxt:ans.trim()};
   for(const w of syn){
     const hit=frTiers(raw, [w], false);
-    if(hit) return {...hit, altTxt:w};
+    if(hit && hit.q>=3) return {...hit, altTxt:w};
+    if(hit && !badHit) badHit={...hit, altTxt:w};
   }
+  if(badHit) return badHit;
   const inPool=[entry].concat(sibs).some(x=>x[K].some(v=>stripAcc(stripArt(normFr(v)))===rawForm))
     || syn.some(w=>stripAcc(stripArt(normFr(w)))===rawForm);
   const allowFuzzy=inPool || !ANSWER_FORMS.has(rawForm);
@@ -1475,8 +1486,10 @@ function renderAccueil(){
     onclick:()=>{ yearFilter="__all"; renderAccueil(); }}, T.yearAll));
   v.append(yearBar);
 
+  if(window.OWN&&window.OWN.broken) v.append(el("div",{class:"card",style:"margin-top:14px;border-color:var(--rouge)"},
+    el("p",{style:"margin:0"},"The list in this link could not be read: part of the link is probably missing. Copy the whole link again, or ask your teacher to resend it.")));
   v.append(el("div",{class:"section-label"},T.unitsLabel));
-  const visible = UNIT_ORDER.filter(uid => !shownYear || shownYear==="__all" || UNITS[uid].year===shownYear);
+  const visible = UNIT_ORDER.filter(uid => uid===OWNU || !shownYear || shownYear==="__all" || UNITS[uid].year===shownYear);
   if(!visible.length) v.append(el("p",{class:"lede"},T.yearEmpty));
   visible.forEach(uid=>{
     const u=UNITS[uid];
@@ -1505,6 +1518,9 @@ function renderAccueil(){
       v.append(wrap);
     }
   });
+  if(window.OWN) v.append(el("div",{class:"card",style:"margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"},
+    el("div",{style:"flex:1;min-width:220px"},el("b",null,"Your own words"),el("div",{class:"u-meta"},"Drop an Excel table of Spanish and English words, practise it here, and share it as a link.")),
+    el("button",{class:"btn",onclick:()=>{location.href="make-list.html"}},"Make your own list")));
 }
 
 /* — liste (printable) — */
@@ -1518,7 +1534,7 @@ async function renderListe(uid,lid){
       el("button",{class:"btn small ghost",onclick:renderAccueil},T.backUnits),
       el("button",{class:"btn small ghost",style:"margin-left:auto",onclick:()=>window.print()},T.print),
       el("button",{class:"btn small primary",onclick:()=>startLesson(uid,lid)},T.practiseThis)),
-    el("h2",null,`${uid} ${u.name} · `+T.lessonLine(lid.split(".")[1],L.title,L.ids.length)));
+    el("h2",null,(uid===OWNU?"":`${uid} ${u.name} · `)+T.lessonLine(lid.split(".")[1],L.title,L.ids.length)));
   const tbl=el("table",{class:"stats"},
     el("thead",null,el("tr",null,el("th",null,T.colTarget),el("th",null,T.colEn),el("th",{class:"no-print",style:"width:70px"},T.colStatus))));
   const tb=el("tbody");
@@ -1734,7 +1750,7 @@ function nextBtn(){
    A student pressing "my version counts too" is telling the teacher the list
    is wrong. That has to reach the teacher without waiting for them to hand a
    code in, so the claims are batched and sent once, at the end of the lesson. */
-function pendingClaims(){ return (S.claims||[]).filter(c=>!c.s); }
+function pendingClaims(){ return (S.claims||[]).filter(c=>!c.s && !isOwn(c.id)); }
 function markClaimsSent(){ (S.claims||[]).forEach(c=>c.s=1); save(); }
 function claimLine(c){
   const e=byId[c.id];
@@ -1783,10 +1799,11 @@ addEventListener("pagehide", ()=>{ try{ pushAlert(); }catch(e){} });
 function sessionEnd(v){
   hidePad();
   v.innerHTML="";
-  S.sessions.push({t:Date.now(),n:sess.queue.length,ok:sess.ok,label:sess.label,lid:sess.lid});save();
+  S.sessions.push({t:Date.now(),n:sess.queue.length,ok:sess.ok,label:sess.label,lid:sess.lid});
+  save();
   /* Several of these are null when there is nothing to show, and DOM append
      turns null into the text "null". */
-  v.append(
+  v.append(...[
     el("h2",null,T.sessDone),
     el("div",{class:"kpi-row"},
       kpi(sess.queue.length,T.qs), kpi(sess.ok,T.right), kpi(pct(sess.ok,sess.queue.length)+" %",T.prec)),
@@ -1801,8 +1818,26 @@ function sessionEnd(v){
     claimPanel(),
     el("div",{class:"btn-row"},
       el("button",{class:"btn primary",onclick:sess.back},T.cont),
-      el("button",{class:"btn",onclick:()=>go("suivi")},T.seeProgress)));
+      el("button",{class:"btn",onclick:()=>go("suivi")},T.seeProgress))].filter(Boolean));
   renderSendBar();
+}
+/* self-check: an answer marked wrong can be claimed here too, as in practice.
+   The claim corrects the score and is reported so that the list can be widened. */
+function examClaim(a,e){
+  const b=el("button",{class:"btn small ghost",style:"margin-top:6px",onclick:()=>{
+    if(b.disabled) return;
+    const r=srsGet(rk(e.id,a.dir)); r.seen--; 
+    srsGrade(e.id,a.dir,4); 
+    a.q=4; sess.ok++; const i=sess.wrong.lastIndexOf(e.id); if(i>=0) sess.wrong.splice(i,1);
+    
+    const p=pct(sess.ok,sess.queue.length), X=S.exams[S.exams.length-1], Y=S.sessions[S.sessions.length-1];
+    if(X){ X.ok=sess.ok; X.pct=p; } if(Y) Y.ok=sess.ok;
+    S.claims=S.claims||[]; S.claims.push({id:e.id,d:a.dir,a:String(a.given).slice(0,60),g:e.en[0],t:Date.now()});
+    if(S.claims.length>60) S.claims=S.claims.slice(-60);
+    save(); b.disabled=true; b.textContent=T.selfDone;
+    const k=$("#view-examen .kpi-row"); if(k) k.replaceWith(el("div",{class:"kpi-row"},kpi(sess.queue.length,T.qs),kpi(sess.ok,T.right),kpi(p+" %",T.examScore)));
+  }},T.selfOk);
+  return b;
 }
 function examEnd(v){
   hidePad(); v.innerHTML="";
@@ -1821,7 +1856,8 @@ function examEnd(v){
       const e=byId[a.id];
       card.append(el("div",{style:"padding:6px 0;border-bottom:1px solid var(--line)"},
         el("div",null,el("b",null,e[K].join(" ; "))," ",speakBtn(e[K][0],true)," — ",e.en.join(" ; ")),
-        el("div",{style:"font-size:.85rem;color:var(--rouge)"},T.examGiven+": "+(a.given||T.examNone))));
+        el("div",{style:"font-size:.85rem;color:var(--rouge)"},T.examGiven+": "+(a.given||T.examNone)),
+        a.given? examClaim(a,e) : null));
     });
     v.append(card);
   }
@@ -1957,32 +1993,46 @@ function finishedDays(){
     if(d) S.fin[lid]=d;
   }));
   save();
-  const out={}; Object.keys(S.fin).forEach(lid=>{ if(listFinished(lid)) out[lid]=S.fin[lid]; });
+  const out={}; Object.keys(S.fin).forEach(lid=>{ if(!isOwn(lid) && listFinished(lid)) out[lid]=S.fin[lid]; });
   return out;
 }
+/* the lists a teacher made (own-lists.js): [id, title, words practised, words, % right, answers, words written, written right, day finished].
+   The most recent twelve. The homework tracker and the dashboard show them as "Own list: title". */
+function ownPart(){
+  const U=UNITS[OWNU]; if(!U) return [];
+  finishedDays();
+  return U.lessonOrder.map(lid=>{
+    const L=U.lessons[lid], c=typeof listCounts==="function"?listCounts(lid,0):null;
+    let seen=0,ok=0,n=0; const got={};
+    Object.keys(S.srs).forEach(k=>{ if(k.indexOf(lid+":")!==0) return; const r=S.srs[k]; if(!(r.seen>0)) return; n+=r.seen; ok+=r.ok; got[k.slice(0,k.lastIndexOf("|"))]=1; });
+    seen=Object.keys(got).length;
+    return [lid,L.title,Math.min(seen,L.n),L.n,pct(ok,n),n,c?c.tried:0,c?c.right:0,(S.fin||{})[lid]||0];
+  }).filter(x=>x[2]>0).slice(0,12);
+}
 function buildExportCode(){
-  const u={};
-  UNIT_ORDER.forEach(uid=>{
+  const u={}, ORDER=UNIT_ORDER.filter(x=>x!==OWNU);
+  ORDER.forEach(uid=>{
     const t=aggU(uid);
     if(!t.nSeen)return;
     u[uid]=[t.nSeen,UNITS[uid].n,t.nMast,pct(t.ok,t.tries)];
   });
   const l=[];
-  UNIT_ORDER.forEach(uid=>UNITS[uid].lessonOrder.forEach(lid=>{
+  ORDER.forEach(uid=>UNITS[uid].lessonOrder.forEach(lid=>{
     const t=aggL(lid); if(!t.nSeen)return;
     l.push([lid,t.nSeen,UNITS[uid].lessons[lid].n,pct(t.ok,t.tries)]);
   }));
   const x=S.exams.slice(-5).map(e2=>[Math.round(e2.t/DAY),e2.pct,e2.n]);
   const a2=assignment();
   /* answers the student claimed were also right — the teacher decides */
-  const cl=(S.claims||[]).slice(-25).map(c=>[c.id,c.a,c.g]);
+  const cl=(S.claims||[]).filter(c=>!isOwn(c.id)).slice(-25).map(c=>[c.id,c.a,c.g]);
   const payload={v:2,n:S.name||T.noName,t:Date.now(),k:S.cls||"",
     c:cl,
-    o:{seen:aggAll().nSeen,total:CORPUS_TOTAL,
-       mast:aggAll().nMast,sess:S.sessions.length,lee:leeches().length},
+    o:{seen:aggAll(true).nSeen,total:SITE_TOTAL,
+       mast:aggAll(true).nMast,sess:S.sessions.filter(x=>!isOwn(x.lid)).length,lee:leeches().filter(x=>!isOwn(x.id)).length},
     u,l,x, a:a2?{lab:a2.label,done:a2.done}:null};
   /* for the homework tracker: when each list was first completed */
   payload.fin=finishedDays();
+  const mine=ownPart(); if(mine.length) payload.own=mine;
   return CFG.prefix+squeeze(JSON.stringify(payload));
 }
 function downloadBackup(){
