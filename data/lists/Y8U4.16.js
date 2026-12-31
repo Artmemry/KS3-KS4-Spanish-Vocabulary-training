@@ -15,7 +15,7 @@ BBA.list("Y8U4.16", [
   ["mil", "one thousand"],
   ["Hola", "Hello;hi"],
   ["Quiero comprar", "I want to buy"],
-  ["Entradas para la película", "Tickets for the film"],
+  ["las entradas para la película", "tickets for the film"],
   ["¿Cuánto cuesta?", "How much does it cost?;how much is it?"],
   ["¿Cuántas entradas?", "How many tickets?"],
   ["por favor", "please"],

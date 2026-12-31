@@ -19,7 +19,7 @@ BBA.list("Y10U4.2", [
   ["estás", "you are"],
   ["el idioma", "language"],
   ["el profesor", "teacher"],
-  ["profesora;la profesora", "teacher"],
+  ["la profesora", "teacher"],
   ["esa", "that"],
   ["ese", "that"],
   ["esos", "those"],

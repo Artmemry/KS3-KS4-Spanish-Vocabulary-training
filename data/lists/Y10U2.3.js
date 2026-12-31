@@ -12,5 +12,5 @@ BBA.list("Y10U2.3", [
   ["desafortunadamente", "unfortunately"],
   ["por supuesto", "indeed;of course"],
   ["sin embargo", "however;nevertheless"],
-  ["opinión", "opinion"]
+  ["la opinión", "opinion"]
 ]);

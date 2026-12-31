@@ -16,6 +16,6 @@ BBA.list("Y10U2.5", [
   ["corto", "short;brief"],
   ["mediano", "medium-sized"],
   ["alto", "tall;high;loud"],
-  ["aspecto", "aspect;appearance"],
+  ["el aspecto", "aspect;appearance"],
   ["tengo malas notas", "I get bad grades"]
 ]);

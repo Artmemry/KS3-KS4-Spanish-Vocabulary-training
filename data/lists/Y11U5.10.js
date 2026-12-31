@@ -17,5 +17,5 @@ BBA.list("Y11U5.10", [
   ["me preparé", "I got ready"],
   ["reservé", "I booked"],
   ["el pasaporte", "the passport"],
-  ["billete;el billete", "ticket;the ticket"]
+  ["el billete", "ticket;the ticket"]
 ]);

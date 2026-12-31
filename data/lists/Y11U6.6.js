@@ -13,11 +13,11 @@ BBA.list("Y11U6.6", [
   ["económico;económica;económicos;económicas", "economical;cheap"],
   ["lento", "slow"],
   ["rápido;rápida;rápidos;rápidas", "fast;quick"],
-  ["carretera", "road;highway"],
+  ["la carretera", "road;highway"],
   ["contra", "against"],
   ["sentarse", "to sit down;to sit"],
-  ["ruta", "route"],
+  ["la ruta", "route"],
   ["breve;breves", "brief;short"],
-  ["señal", "sign;signal"],
+  ["la señal", "sign;signal"],
   ["recorrer", "to travel;to cover distance"]
 ]);

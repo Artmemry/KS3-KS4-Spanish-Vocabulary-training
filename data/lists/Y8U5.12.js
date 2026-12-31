@@ -35,12 +35,12 @@ BBA.list("Y8U5.12", [
   ["el retraso;un retraso", "the delay;a delay;delay"],
   ["el pasajero;un pasajero;la pasajera;una pasajera", "the passenger;a passenger;passenger"],
   ["el equipaje de mano", "the hand luggage;hand luggage"],
-  ["billete", "ticket"],
-  ["estación", "station"],
-  ["aeropuerto", "airport"],
+  ["el billete", "ticket"],
+  ["la estación", "station"],
+  ["el aeropuerto", "airport"],
   ["en bicicleta", "by bicycle"],
-  ["maleta", "suitcase"],
-  ["pasaporte", "passport"],
-  ["mapa", "map"],
-  ["vistas", "views"]
+  ["la maleta", "suitcase"],
+  ["el pasaporte", "passport"],
+  ["el mapa", "map"],
+  ["las vistas", "views"]
 ]);

@@ -5,13 +5,13 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.12", [
-  ["acuerdo", "agreement;in agreement"],
+  ["el acuerdo", "agreement;in agreement"],
   ["el calor", "heat;warmth"],
-  ["dolor", "pain;ache"],
-  ["droga", "drug"],
-  ["farmacia", "pharmacy"],
-  ["fiebre", "fever"],
-  ["sed", "thirst"],
-  ["virus", "virus"],
+  ["el dolor", "pain;ache"],
+  ["la droga", "drug"],
+  ["la farmacia", "pharmacy"],
+  ["la fiebre", "fever"],
+  ["la sed", "thirst"],
+  ["el virus", "virus"],
   ["frío", "cold"]
 ]);

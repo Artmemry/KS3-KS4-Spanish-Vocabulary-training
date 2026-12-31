@@ -10,7 +10,7 @@ BBA.list("Y8U4.1", [
   ["Mi modelo se llama Dani", "My model is called Dani"],
   ["Tiene el pelo negro", "He has black hair;She has black hair"],
   ["y los ojos marrones", "and brown eyes"],
-  ["Modelo de comportamiento", "Role model"],
+  ["el modelo de comportamiento", "role model"],
   ["corto", "short"],
   ["rubio", "blond;blonde"],
   ["castaño", "brown;brown for hair"],

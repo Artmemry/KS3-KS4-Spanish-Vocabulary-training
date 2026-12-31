@@ -6,13 +6,13 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.19", [
   ["caliente", "hot"],
-  ["cantidad", "quantity;amount"],
-  ["copa", "cup"],
-  ["cuchara", "spoon"],
-  ["cuchillo", "knife"],
-  ["error", "mistake;error"],
+  ["la cantidad", "quantity;amount"],
+  ["la copa", "cup"],
+  ["la cuchara", "spoon"],
+  ["el cuchillo", "knife"],
+  ["el error", "mistake;error"],
   ["perdón", "I am sorry"],
-  ["tenedor", "fork"],
-  ["variedad", "variety"],
-  ["vaso", "glass"]
+  ["el tenedor", "fork"],
+  ["la variedad", "variety"],
+  ["el vaso", "glass"]
 ]);

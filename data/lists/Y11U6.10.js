@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.10", [
-  ["separar (se)", "to separate;to sort;to split up"],
+  ["separarse;separar", "to separate;to sort;to split up"],
   ["el vuelo;un vuelo;vuelo", "the flight;a flight;flight"],
   ["al aire libre", "outdoors;in the open air;outside"],
   ["la distancia;distancia", "distance;the distance"],
@@ -13,14 +13,14 @@ BBA.list("Y11U6.10", [
   ["la estación;estación;la estación de tren", "season;station;train station;bus station;the train station;the station"],
   ["directo", "direct"],
   ["directamente", "directly"],
-  ["frecuencia;la frecuencia", "frequency;the frequency"],
-  ["viaje;el viaje", "journey;trip;the journey;the trip"],
+  ["la frecuencia", "frequency;the frequency"],
+  ["el viaje", "journey;trip;the journey;the trip"],
   ["llegar;llegar a", "to arrive;to get to;to arrive at"],
   ["pararse", "to stop"],
   ["libre;libres", "free;available"],
-  ["billete de ida;el billete de ida", "single ticket;one-way ticket;the single ticket;the one-way ticket"],
-  ["billete de ida y vuelta;el billete de ida y vuelta", "return ticket;round-trip ticket;the return ticket;the round-trip ticket"],
-  ["vuelta", "return;turn"],
+  ["el billete de ida", "single ticket;one-way ticket;the single ticket;the one-way ticket"],
+  ["el billete de ida y vuelta", "return ticket;round-trip ticket;the return ticket;the round-trip ticket"],
+  ["la vuelta", "return;turn"],
   ["el andén", "the platform"],
   ["parar", "to stop"],
   ["¿Con qué frecuencia?", "How often?"],

@@ -10,6 +10,6 @@ BBA.list("Y10U2.16", [
   ["pues", "so;well;well then"],
   ["durante", "during"],
   ["hasta", "until;up to"],
-  ["cosa", "thing"],
+  ["la cosa", "thing"],
   ["divertirse", "to enjoy oneself;enjoying oneself"]
 ]);

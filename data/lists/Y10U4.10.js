@@ -5,13 +5,13 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.10", [
-  ["hora", "hour"],
+  ["la hora", "hour"],
   ["cuarto", "quarter"],
   ["y media", "half past;and a half"],
   ["cuarenta", "forty;40"],
   ["cincuenta", "fifty;50"],
-  ["mediodía", "midday"],
+  ["el mediodía", "midday"],
   ["segundo", "second"],
-  ["minuto", "minute"],
-  ["clases;las clases", "lessons;class rooms"]
+  ["el minuto", "minute"],
+  ["las clases", "lessons;class rooms"]
 ]);

@@ -12,7 +12,7 @@ BBA.list("Y11U5.5", [
   ["la capital", "the capital;the capital city"],
   ["el castillo", "the castle;castle"],
   ["disfrutar", "to enjoy"],
-  ["Lugares de interés", "Places of interest"],
+  ["los lugares de interés", "places of interest"],
   ["ver", "to see;to watch"],
   ["la turista", "the tourist"]
 ]);

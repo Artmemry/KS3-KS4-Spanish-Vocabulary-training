@@ -27,7 +27,7 @@ BBA.list("Y11UX.3", [
   ["castellano", "Castilian;Spanish language"],
   ["hispanohablante", "Spanish speaker;Spanish-speaking"],
   ["Reino Unido", "United Kingdom;uk"],
-  ["frontera", "border;frontier"],
+  ["la frontera", "border;frontier"],
   ["atraer", "to attract;attract"],
   ["real;reales", "royal;real"],
   ["aprovechar", "to take advantage of;to make the most of"],

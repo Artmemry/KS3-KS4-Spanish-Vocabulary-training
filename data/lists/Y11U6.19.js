@@ -12,8 +12,8 @@ BBA.list("Y11U6.19", [
   ["el reciclaje;reciclaje", "the recycling;recycling"],
   ["inmediatamente", "immediately"],
   ["rápidamente", "quickly;rapidly"],
-  ["protección", "protection"],
-  ["solución;la solución", "solution;the solution"],
+  ["la protección", "protection"],
+  ["la solución", "solution;the solution"],
   ["evitar", "to avoid"],
   ["ahorrar", "to save money;to save up;energy;to conserve;to save"]
 ]);

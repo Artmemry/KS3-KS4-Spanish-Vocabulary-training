@@ -54,5 +54,5 @@ BBA.list("Y8U6.4", [
   ["la formación;formación", "training"],
   ["espero", "I hope"],
   ["un problema", "a problem"],
-  ["oportunidad", "opportunity"]
+  ["la oportunidad", "opportunity"]
 ]);

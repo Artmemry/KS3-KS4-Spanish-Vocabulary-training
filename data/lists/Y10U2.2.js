@@ -5,10 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.2", [
-  ["año", "year"],
-  ["edad", "age"],
-  ["fecha", "date"],
-  ["mes", "month"],
+  ["el año", "year"],
+  ["la edad", "age"],
+  ["la fecha", "date"],
+  ["el mes", "month"],
   ["tienes", "you have"],
   ["llevarse con", "to get on with;get on"],
   ["uno", "one;1"],

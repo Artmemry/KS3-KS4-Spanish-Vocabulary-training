@@ -6,13 +6,13 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y8UX.2", [
   ["fácil", "easy"],
-  ["jefa peor", "worse boss"],
-  ["salario peor", "worse salary"],
+  ["la jefa peor", "worse boss"],
+  ["el salario peor", "worse salary"],
   ["más salario que", "more salary than"],
   ["tan responsable como", "as responsible as"],
-  ["formación", "training"],
-  ["éxito", "success"],
-  ["deporte", "sport;sports"],
+  ["la formación", "training"],
+  ["el éxito", "success"],
+  ["el deporte", "sport;sports"],
   ["va", "he goes;she goes"],
   ["hoy", "today"],
   ["¡Sí!", "Yes!"]

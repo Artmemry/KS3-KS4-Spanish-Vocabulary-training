@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y9U8.2", [
   ["la contaminación;la polución", "pollution;contamination;the pollution;the contamination"],
-  ["medio ambiente;el medio ambiente;medioambiente", "environment;the environment"],
+  ["el medio ambiente;medioambiente", "environment;the environment"],
   ["reciclar", "to recycle;recycle"],
   ["reciclamos botellas de plástico", "we recycle plastic bottles"],
   ["tiramos", "we throw"],

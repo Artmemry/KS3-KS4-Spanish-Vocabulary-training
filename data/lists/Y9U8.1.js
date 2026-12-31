@@ -26,9 +26,9 @@ BBA.list("Y9U8.1", [
   ["está", "is (location);it is;he is;she is"],
   ["estamos", "we are (location);we are at the moment;we are"],
   ["al lado de", "next to;beside"],
-  ["norte;el norte", "north"],
-  ["sur;el sur", "south"],
-  ["este;el este", "east"],
-  ["oeste;el oeste", "west"],
+  ["el norte", "north"],
+  ["el sur", "south"],
+  ["el este", "east"],
+  ["el oeste", "west"],
   ["hay", "there is;there are"]
 ]);

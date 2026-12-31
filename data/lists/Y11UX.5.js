@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y11UX.5", [
-  ["Nochevieja", "New Year's Eve"],
+  ["la Nochevieja;Nochevieja", "New Year's Eve"],
   ["era", "he was;I was;she was;it was;you were"],
   ["alojamos", "we rent;we rented"],
   ["alquilar", "to rent;to hire"],
@@ -17,7 +17,7 @@ BBA.list("Y11UX.5", [
   ["meter", "to put in"],
   ["nos preparamos", "we got ready"],
   ["olvidé", "I forgot"],
-  ["euro", "Euro"],
+  ["el euro", "euro"],
   ["la vista", "the view"],
   ["el saludo", "the greeting"],
   ["cambiar", "to change"],

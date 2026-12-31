@@ -5,10 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U5.11", [
-  ["autobús;el autobús;un autobús", "bus;the bus;coach;a bus;a coach"],
-  ["tren;el tren;un tren", "train;the train;a train"],
-  ["coche;el coche;un coche", "car;the car;a car"],
-  ["taxi;el taxi;un taxi", "taxi;the taxi;a taxi"],
+  ["el autobús;un autobús", "bus;the bus;coach;a bus;a coach"],
+  ["el tren;un tren", "train;the train;a train"],
+  ["el coche;un coche", "car;the car;a car"],
+  ["el taxi;un taxi", "taxi;the taxi;a taxi"],
   ["a pie", "on foot;by foot"],
   ["el avión;un avión", "the plane;aeroplane;a plane;an aeroplane;plane"],
   ["el barco;un barco", "the boat;ship;a boat;a ship;boat"],

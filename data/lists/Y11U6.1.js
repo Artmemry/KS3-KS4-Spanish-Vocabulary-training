@@ -15,8 +15,8 @@ BBA.list("Y11U6.1", [
   ["viajar", "to travel;travel"],
   ["eléctrico;eléctrica;eléctricos;eléctricas", "electric;electrical"],
   ["público", "public"],
-  ["bicicleta", "bicycle;bike"],
-  ["metro", "underground;metro"],
-  ["transporte", "transport"],
+  ["la bicicleta", "bicycle;bike"],
+  ["el metro", "underground;metro"],
+  ["el transporte", "transport"],
   ["coger", "to catch;to take;to get"]
 ]);

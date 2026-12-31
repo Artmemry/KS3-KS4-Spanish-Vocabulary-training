@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.11", [
   ["hay", "there is;there are"],
-  ["habitación", "room;bedroom"],
+  ["la habitación", "room;bedroom"],
   ["donde;¿dónde?", "where"],
   ["vivir", "to live"],
   ["nuestro;nuestra;nuestros;nuestras", "our"],

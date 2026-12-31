@@ -11,7 +11,7 @@ BBA.list("Y8U4.17", [
   ["amarillo", "yellow"],
   ["blanco", "white"],
   ["rosa", "pink;rose"],
-  ["naranja", "orange"],
+  ["la naranja;naranja", "orange"],
   ["esas", "those (fem)"],
   ["esos", "those (masc)"],
   ["Me gusta esa camiseta roja", "I like that red t-shirt"],

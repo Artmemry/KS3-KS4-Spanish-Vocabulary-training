@@ -6,16 +6,16 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.11", [
   ["¡Buenas noches!", "Good evening!"],
-  ["día", "day;daytime"],
-  ["tarde", "afternoon;evening;late"],
+  ["el día", "day;daytime"],
+  ["la tarde;tarde", "afternoon;evening;late"],
   ["escolar", "school;school-related"],
   ["durar", "to last"],
   ["pronto", "soon"],
   ["temprano", "early"],
-  ["escuela", "school"],
-  ["instituto", "secondary school;high school;school"],
-  ["comienzo", "start"],
-  ["colegio;el colegio", "school"],
+  ["la escuela", "school"],
+  ["el instituto", "secondary school;high school;school"],
+  ["el comienzo", "start"],
+  ["el colegio", "school"],
   ["lunes", "Monday"],
   ["martes", "Tuesday"],
   ["miércoles", "Wednesday"],
@@ -25,7 +25,7 @@ BBA.list("Y10U4.11", [
   ["domingo", "Sunday"],
   ["empezar", "to start;to begin"],
   ["sonar", "to ring"],
-  ["horario", "timetable"],
-  ["principio", "beginning"],
+  ["el horario", "timetable"],
+  ["el principio", "beginning"],
   ["la escuela primaria", "primary school"]
 ]);

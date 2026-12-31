@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U5.4", [
-  ["parque nacional", "national park"],
-  ["jefe principal", "main boss"],
+  ["el parque nacional", "national park"],
+  ["el jefe principal", "main boss"],
   ["central", "central"],
   ["cultural", "cultural"],
   ["local", "local"],

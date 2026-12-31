@@ -24,7 +24,7 @@ BBA.list("Y10U1.17", [
   ["terminar", "to finish"],
   ["el actor", "the actor"],
   ["la actriz", "the actress"],
-  ["adulto", "adult"],
+  ["el adulto;la adulta", "adult"],
   ["el dinero", "the money;money"],
   ["comprar", "to buy"],
   ["hoy", "today"],

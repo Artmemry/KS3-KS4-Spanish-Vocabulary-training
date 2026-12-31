@@ -5,12 +5,12 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.11", [
-  ["caer (se)", "to fall"],
+  ["caerse;caer", "to fall"],
   ["cayó", "he fell"],
-  ["cortar (se)", "to cut oneself"],
+  ["cortarse;cortar", "to cut oneself"],
   ["doler", "to hurt"],
-  ["quemar (se)", "to burn oneself"],
-  ["romper (se)", "break (to)"],
+  ["quemarse;quemar", "to burn oneself"],
+  ["romperse;romper", "to break"],
   ["roto", "broken"],
   ["cansado", "tired;tiring"],
   ["enfermo", "ill;sick"],

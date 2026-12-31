@@ -28,10 +28,10 @@ BBA.list("Y8U4.19", [
   ["van a", "they are going to"],
   ["con mi familia", "with my family"],
   ["ver los monumentos", "to see the monuments"],
-  ["playa", "beach"],
-  ["excursión", "excursion;trip"],
+  ["la playa", "beach"],
+  ["la excursión", "excursion;trip"],
   ["dar un paseo", "to go for a walk"],
   ["descansar", "to rest;to relax"],
   ["quedarse en un hotel", "to stay in a hotel"],
-  ["camping", "campsite"]
+  ["el camping", "campsite"]
 ]);

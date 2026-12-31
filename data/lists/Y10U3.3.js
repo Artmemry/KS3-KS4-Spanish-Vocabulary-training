@@ -5,15 +5,15 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.3", [
-  ["baloncesto", "basketball"],
-  ["caballo", "horse"],
-  ["ciclismo", "cycling"],
-  ["deporte", "sport"],
-  ["estadio", "stadium"],
-  ["fútbol", "football"],
-  ["natación", "swimming"],
-  ["piscina", "swimming pool"],
-  ["tenis", "tennis"],
-  ["vóleibol", "volleyball"],
+  ["el baloncesto", "basketball"],
+  ["el caballo", "horse"],
+  ["el ciclismo", "cycling"],
+  ["el deporte", "sport"],
+  ["el estadio", "stadium"],
+  ["el fútbol", "football"],
+  ["la natación", "swimming"],
+  ["la piscina", "swimming pool"],
+  ["el tenis", "tennis"],
+  ["el vóleibol", "volleyball"],
   ["correr", "to run;run;running"]
 ]);

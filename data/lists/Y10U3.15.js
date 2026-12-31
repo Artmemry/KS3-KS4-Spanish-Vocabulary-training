@@ -9,7 +9,7 @@ BBA.list("Y10U3.15", [
   ["ver", "to see;to watch"],
   ["pequeño", "small;little;young"],
   ["salir", "to leave;to depart;to go out;leaving;departing;going out"],
-  ["joven", "young person"],
+  ["el joven;la joven;joven", "young person"],
   ["actualmente", "currently"],
   ["hoy", "today"],
   ["comer", "to eat"],

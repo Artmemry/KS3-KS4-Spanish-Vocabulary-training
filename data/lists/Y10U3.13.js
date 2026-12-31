@@ -6,7 +6,7 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U3.13", [
   ["hacer", "to do;to make;do;doing;make;making"],
-  ["mañana", "morning;tomorrow"],
+  ["la mañana;mañana", "morning;tomorrow"],
   ["montar", "to ride;ride;riding"],
   ["deber", "to have to;must"],
   ["querer", "to want;to love"],

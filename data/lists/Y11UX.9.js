@@ -9,7 +9,7 @@ BBA.list("Y11UX.9", [
   ["elegí", "I chose"],
   ["cerrado", "closed"],
   ["¿cuándo cierra?", "when does it close?;when do you close?"],
-  ["venta", "sale"],
+  ["la venta", "sale"],
   ["me puede attender por favor", "can you help me?"],
   ["quiero", "I want"],
   ["¿quiere ...?", "do you want?"],

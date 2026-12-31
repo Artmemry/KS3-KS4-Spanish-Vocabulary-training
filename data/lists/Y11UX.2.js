@@ -14,7 +14,7 @@ BBA.list("Y11UX.2", [
   ["el agua", "water"],
   ["la desetificación", "desertification"],
   ["árido;áridd", "arid;barren;without water"],
-  ["escacez", "shortage"],
+  ["la escasez", "shortage;scarcity"],
   ["el castellano;el español", "the Castilian;the Spanish language"],
   ["hispanohablante", "Spanish-speaking"],
   ["el Reino Unido", "the United Kingdom"],

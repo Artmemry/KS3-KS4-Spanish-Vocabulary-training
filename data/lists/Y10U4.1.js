@@ -28,6 +28,6 @@ BBA.list("Y10U4.1", [
   ["el inglés", "English"],
   ["las matemáticas", "maths;Mathematics"],
   ["educativo", "educational"],
-  ["diseño", "design"],
+  ["el diseño", "design"],
   ["las asignaturas", "subjects"]
 ]);

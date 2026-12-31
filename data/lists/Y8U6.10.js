@@ -6,19 +6,19 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y8U6.10", [
   ["trabajador", "hardworking;worker"],
-  ["doctor principal", "main doctor"],
-  ["doctora responsable", "responsible doctor"],
-  ["doctor independiente", "independent doctor"],
-  ["doctor", "doctor"],
-  ["científico", "scientist"],
+  ["el doctor principal", "main doctor"],
+  ["la doctora responsable", "responsible doctor"],
+  ["el doctor independiente", "independent doctor"],
+  ["el doctor", "doctor"],
+  ["el científico;la científica", "scientist"],
   ["cuidar de;cuidar", "to care for;to look after"],
   ["salvar", "to save"],
   ["enseñar", "to teach"],
   ["responsable", "responsible"],
-  ["objetivo", "goal;objective"],
-  ["gente", "people"],
-  ["sociedad", "society"],
-  ["familia", "family"],
-  ["niño", "child"],
-  ["medicina", "medicine"]
+  ["el objetivo", "goal;objective"],
+  ["la gente", "people"],
+  ["la sociedad", "society"],
+  ["la familia", "family"],
+  ["el niño", "child"],
+  ["la medicina", "medicine"]
 ]);

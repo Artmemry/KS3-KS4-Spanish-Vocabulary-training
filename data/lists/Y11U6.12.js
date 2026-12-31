@@ -6,16 +6,16 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y11U6.12", [
   ["Quisiera cambiar", "I would like to change"],
-  ["número", "number;size"],
-  ["producto", "product"],
-  ["oferta", "offer;special offer"],
-  ["tamaño", "size"],
+  ["el número", "number;size"],
+  ["el producto", "product"],
+  ["la oferta", "offer;special offer"],
+  ["el tamaño", "size"],
   ["abrir", "to open"],
-  ["talla", "size clothing"],
+  ["la talla", "size;clothing size"],
   ["ajustado;ajustada;ajustados;ajustadas", "tight;fitted"],
   ["amplio;amplia;amplios;amplias", "wide;spacious"],
-  ["rebajas", "sales;reductions"],
-  ["vidrio", "glass"],
+  ["las rebajas", "sales;reductions"],
+  ["el vidrio", "glass"],
   ["atender", "to serve;to attend to"],
   ["quisiera", "I would like;he would like;she would like"],
   ["quisiéramos", "we would like"]

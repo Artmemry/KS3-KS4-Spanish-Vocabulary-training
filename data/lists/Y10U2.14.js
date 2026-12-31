@@ -7,8 +7,8 @@
 BBA.list("Y10U2.14", [
   ["dar", "to give;giving"],
   ["reciente", "recent"],
-  ["regalo", "present;gift"],
-  ["fiesta", "party;bank holiday;festival"],
+  ["el regalo", "present;gift"],
+  ["la fiesta", "party;bank holiday;festival"],
   ["la tradición;una tradición", "tradition"],
   ["la comunidad;una comunidad", "community"],
   ["la religión;una religión", "religion"],

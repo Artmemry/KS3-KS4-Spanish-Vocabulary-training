@@ -26,7 +26,7 @@ BBA.list("Y9U9.3", [
   ["Jugué al fútbol en línea", "I played football online"],
   ["Jugamos al fútbol en línea", "We played football online;We play football online"],
   ["Bajé música", "I downloaded music"],
-  ["Bajamos un archivo", "We downloaded music"],
+  ["Bajamos un archivo", "We downloaded a file"],
   ["Escuché un podcast", "I listened to a podcast"],
   ["Escuchamos un podcast", "We listened to a podcast"],
   ["Usé Instagram", "I used Instagram"],

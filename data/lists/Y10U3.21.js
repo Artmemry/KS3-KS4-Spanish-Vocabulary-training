@@ -11,7 +11,7 @@ BBA.list("Y10U3.21", [
   ["corrías", "you ran;you used to run;you were running"],
   ["jugaba", "I played;I used to play;she played;she used to play;he played;he used to play;one played;one used to play"],
   ["jugabas", "you used to play;you played"],
-  ["doctor", "doctor"],
+  ["el doctor", "doctor"],
   ["jugué", "I played"],
   ["jugaste", "you played"],
   ["el patio", "playground"]

@@ -29,7 +29,7 @@ BBA.list("Y8U6.2", [
   ["El inglés es más fácil", "English is easier"],
   ["Drama es peor que música", "Drama is worse than music"],
   ["prefieres;¿prefieres?", "you prefer;do you prefer?"],
-  ["drama", "drama"],
+  ["el drama", "drama"],
   ["estudio", "I study"],
   ["estudias", "you study"],
   ["estudia", "he studies;she studies"],

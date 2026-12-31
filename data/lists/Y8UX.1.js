@@ -25,7 +25,7 @@ BBA.list("Y8UX.1", [
   ["a veces", "sometimes;at times"],
   ["nunca", "never"],
   ["este", "this (masc)"],
-  ["precio", "price"],
+  ["el precio", "price"],
   ["probar", "to try"],
   ["disfrutar", "to enjoy"],
   ["pasarlo bien", "to have a good time"],

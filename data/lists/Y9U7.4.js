@@ -17,7 +17,7 @@ BBA.list("Y9U7.4", [
   ["enfadado;enfadada", "angry"],
   ["feliz", "happy"],
   ["propio;propia", "own"],
-  ["discusión", "argument;discussion"],
+  ["la discusión", "argument;discussion"],
   ["estoy", "I am"],
   ["estás", "you are"],
   ["está", "he is;she is"],

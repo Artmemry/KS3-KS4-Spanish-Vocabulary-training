@@ -11,7 +11,7 @@ BBA.list("Y10U1.10", [
   ["en línea", "online"],
   ["bajar", "to download"],
   ["la aplicación", "app;application;the application;the app"],
-  ["Internet;el Internet", "Internet;the Internet"],
+  ["el Internet", "Internet;the Internet"],
   ["el streaming", "streaming;the streaming"],
   ["la tableta", "tablet;the tablet"],
   ["el vídeo", "video;the video"],

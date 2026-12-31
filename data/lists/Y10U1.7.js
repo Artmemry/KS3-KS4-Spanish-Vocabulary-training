@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U1.7", [
-  ["aficionado", "fan"],
+  ["el aficionado;la aficionada", "fan"],
   ["famoso", "famous"],
   ["el actor;la actriz", "actor;actress"],
   ["la cadena", "channel"],

@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U4.12", [
-  ["curso", "school year"],
+  ["el curso", "school year"],
   ["el director", "headteacher"],
   ["la directora", "headteacher"],
   ["los compañeros", "classmates"],

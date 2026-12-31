@@ -7,7 +7,7 @@
 BBA.list("Y10U2.7", [
   ["el fin de semana", "weekend;the weekend"],
   ["antes de ir", "before going"],
-  ["noche", "night;evening"],
+  ["la noche", "night;evening"],
   ["exactamente", "exactly"],
   ["juntos", "together"],
   ["mismo", "same"],

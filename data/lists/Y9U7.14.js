@@ -20,7 +20,7 @@ BBA.list("Y9U7.14", [
   ["la violencia", "violence"],
   ["la pobreza", "poverty"],
   ["el hambre", "hunger;famine"],
-  ["sin casa", "homelessness"],
+  ["sin casa", "homeless"],
   ["los derechos", "rights"],
   ["el desarrollo", "development"],
   ["la migración", "migration"],

@@ -6,17 +6,17 @@
    progress as long as its Spanish stays the same. */
 BBA.list("Y10U2.8", [
   ["el asiento", "seat"],
-  ["relación", "relationship;relation"],
-  ["problema", "problem"],
+  ["la relación", "relationship;relation"],
+  ["el problema", "problem"],
   ["según", "according to"],
-  ["cariño", "affection love"],
-  ["comportamiento", "behaviour"],
-  ["comunicación", "communication"],
-  ["conflicto", "conflict"],
-  ["conversación", "conversation"],
-  ["discusión", "discussion argument"],
-  ["respeto", "respect"],
-  ["sentimiento", "feeling"],
-  ["sesión", "session"],
+  ["el cariño", "affection;love"],
+  ["el comportamiento", "behaviour"],
+  ["la comunicación", "communication"],
+  ["el conflicto", "conflict"],
+  ["la conversación", "conversation"],
+  ["la discusión", "discussion;argument"],
+  ["el respeto", "respect"],
+  ["el sentimiento", "feeling"],
+  ["la sesión", "session"],
   ["la excursión", "trip"]
 ]);

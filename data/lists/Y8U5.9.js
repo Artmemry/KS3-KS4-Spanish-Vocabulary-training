@@ -28,7 +28,7 @@ BBA.list("Y8U5.9", [
   ["valió la pena", "it was worth it;worthwhile"],
   ["recomiendo", "I recommend"],
   ["el mejor día", "the best day"],
-  ["pasado;pasada;el pasado;un pasado", "past;last;the past;a past"],
+  ["el pasado;pasado;pasada;un pasado", "past;last;the past;a past"],
   ["ayer", "yesterday"],
   ["fue inolvidable", "it was unforgettable"],
   ["el viaje;un viaje", "the trip;journey;a trip;a journey;trip"],

@@ -18,7 +18,7 @@ BBA.list("Y9U7.12", [
   ["sonrío", "I smile"],
   ["sonríe", "she smiles;he smiles"],
   ["sonreímos", "we smile"],
-  ["mejor amigo;mejor amiga", "best friend"],
+  ["el mejor amigo;mejor amiga", "best friend"],
   ["desde hace", "since;for (time)"],
   ["la amistad", "friendship"],
   ["amable", "kind"],
