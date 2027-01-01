@@ -1437,7 +1437,7 @@ function renderAccueil(){
       const L=UNITS[uid]&&UNITS[uid].lessons[lid];
       if(!L)return;
       card.append(el("div",{style:"display:flex;gap:10px;align-items:center;padding:4px 0"},
-        el("span",{style:"flex:1"},T.lessonLine(lid.split(".")[1],L.title,L.ids.length)),
+        el("span",{style:"flex:1"},T.lessonLine(lid.split(".")[1],L.title,L.n||L.ids.length)),
         el("span",{class:"session-count",style:a.done[i]?"color:var(--vert)":"color:var(--rouge)"},a.done[i]?T.taskDone:T.taskPending),
         el("button",{class:"btn small primary",onclick:()=>startLesson(uid,lid)},T.practise)));
     });
